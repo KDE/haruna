@@ -38,6 +38,7 @@ Loader {
     required property MpvItem mpvItem
     required property PlaylistsManager playlistsManager
 
+    property bool canSortManually: playlistsManager.visiblePlaylist.sortPreset === PlaylistSortProxyModel.Manual
     property bool highlighted: root.isPlaying || root.isSelected || root.isLastPlayed
     property bool removeAnimationRunning: false
     property int fontSizeAdjustment: PlaylistSettings.bigFontFullscreen ? 5 : 0
@@ -364,6 +365,7 @@ Loader {
         Layout.rightMargin: Kirigami.Units.largeSpacing
 
         Behavior on Layout.preferredWidth {
+            enabled: root.canSortManually
             NumberAnimation {
                 duration: Kirigami.Units.longDuration
                 easing.type: Easing.OutCubic
@@ -374,9 +376,10 @@ Loader {
             width: numberAndDragHandleComponent.Layout.preferredWidth
             height: parent.height
             spacing: 0
-            x: numberAndDragHandleComponent.delegate.hovered ? 0 : -width
+            x: root.canSortManually && numberAndDragHandleComponent.delegate.hovered ? 0 : -width
 
             Behavior on x {
+                enabled: root.canSortManually
                 NumberAnimation {
                     duration: Kirigami.Units.longDuration
                     easing.type: Easing.OutCubic
