@@ -191,6 +191,12 @@ PlaylistSortProxyModel::PlaylistSortProxyModel(QObject *parent)
     m_availableSortProperties->appendSortProperty(sortProperty);
     m_availableGroups->appendSortProperty(sortProperty);
 
+    sortProperty.text = i18nc("@label:button manual sorting", "Manual");
+    sortProperty.sort = static_cast<int>(SortAndGroupFields::Manual);
+    sortProperty.category = Category::All;
+    sortProperty.type = SortProperty::Type::IntType;
+    m_availableSortProperties->appendSortProperty(sortProperty);
+
     connect(m_activeGroups.get(), &PlaylistSortPropertyModel::propertiesChanged, this, &PlaylistSortProxyModel::onActiveGroupsChanged);
     connect(m_activeSortProperties.get(), &PlaylistSortPropertyModel::propertiesChanged, this, &PlaylistSortProxyModel::onActiveSortPropertiesChanged);
 }
@@ -385,10 +391,10 @@ void PlaylistSortProxyModel::onActiveSortPropertiesChanged()
         case SortAndGroupFields::Title:
         case SortAndGroupFields::TrackNo:
         case SortAndGroupFields::SampleRate:
-        case SortAndGroupFields::Bitrate: {
-            m_sortPreset = SortAndGroupFields(preset);
+        case SortAndGroupFields::Bitrate:
+        case SortAndGroupFields::Manual:
+            m_sortPreset = static_cast<SortAndGroupFields>(preset);
             break;
-        }
         default:
             m_sortPreset = SortAndGroupFields::Custom;
             break;

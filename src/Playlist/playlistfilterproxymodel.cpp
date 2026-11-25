@@ -370,6 +370,11 @@ bool PlaylistFilterProxyModel::isLastItem(uint row)
 
 void PlaylistFilterProxyModel::moveItems(uint row, uint destinationRow)
 {
+    // Only allow manual sorting when the manual preset was chosen by the user
+    if (m_playlistSortProxyModel->sortPreset() != PlaylistSortProxyModel::SortAndGroupFields::Manual) {
+        return;
+    }
+
     // Prevent an invalid move
     if (destinationRow == row) {
         return;
@@ -378,8 +383,6 @@ void PlaylistFilterProxyModel::moveItems(uint row, uint destinationRow)
     if (static_cast<int>(row) > rowCount() || static_cast<int>(destinationRow) > rowCount()) {
         return;
     }
-
-    beginFilterChange();
 
     QModelIndexList selection = selectedRows();
 
@@ -492,8 +495,6 @@ void PlaylistFilterProxyModel::moveItems(uint row, uint destinationRow)
         updatedSelection.select(index(row, 0), index(row, 0));
     }
     m_selectionModel.select(updatedSelection, QItemSelectionModel::SelectionFlag::Select | QItemSelectionModel::SelectionFlag::Clear);
-
-    endFilterChange();
 
     if (!selection.isEmpty()) {
         const auto firstSelectionRow = static_cast<uint>(selection.first().row());

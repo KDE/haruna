@@ -361,6 +361,17 @@ ResizeablePage {
 
                         Kirigami.Action {
                             checkable: true
+                            checked: root.manager.visiblePlaylist.sortPreset === PlaylistSortProxyModel.Manual
+                            text: KI18n.i18nc("@action:button", "Manual")
+
+                            onTriggered: {
+                                root.manager.visiblePlaylist.sortPreset = PlaylistSortProxyModel.Manual
+                            }
+                            ActionGroup.group: sortPresetGroup
+                        }
+
+                        Kirigami.Action {
+                            checkable: true
                             checked: root.manager.visiblePlaylist.sortPreset === PlaylistSortProxyModel.Custom
                             text: KI18n.i18nc("@action:button", "Custom…")
 

@@ -37,6 +37,7 @@ public:
         Bitrate     = PlaylistModel::Roles::BitrateRole,
         // Custom role, indicates a combination of multiple sort roles or at least one group role
         Custom,
+        Manual,
         Folder      = PlaylistModel::Roles::DirNameRole,
         FileType    = PlaylistModel::Roles::TypeRole,
         Extension   = PlaylistModel::Roles::ExtensionRole,
