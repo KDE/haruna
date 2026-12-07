@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: haruna\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-25 01:24+0000\n"
-"PO-Revision-Date: 2026-08-26 11:39+0300\n"
+"PO-Revision-Date: 2026-11-18 23:02+0200\n"
 "Last-Translator: Tommi Nieminen <translator@legisign.org>\n"
 "Language-Team: Finnish <kde-i18n-doc@kde.org>\n"
 "Language: fi\n"
@@ -70,6 +70,10 @@ msgid ""
 "lower than the version of the database file (%2). Changes are not persisted. "
 "Either update to the latest version of delete/rename the database file (%3)."
 msgstr ""
+"Käytetään muistin tietokantaan, koska sovelluksen tietokantaversio (%1) on "
+"vanhempi kuin tietokantatiedoston versio (%2). Muutokset eivät pysy. Päivitä "
+"joko viimeisimpään versioon, poista tietokantatiedosto (%3) tai muuta sen "
+"nimeä."
 
 #: src/lockmanager.cpp:49
 #, kde-format
@@ -121,61 +125,52 @@ msgid "Settings"
 msgstr "Asetukset"
 
 #: src/models/actionsmodel.cpp:80
-#, fuzzy, kde-format
-#| msgid "Haruna Settings"
+#, kde-format
 msgctxt "@action"
 msgid "Open General Settings"
-msgstr "Harunan asetukset"
+msgstr "Avaa yleisasetukset"
 
 #: src/models/actionsmodel.cpp:88
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Settings"
+#, kde-format
 msgctxt "@action"
 msgid "Open Osd Settings"
-msgstr "Asetukset"
+msgstr "Avaa ruutunäyttöasetukset"
 
 #: src/models/actionsmodel.cpp:96
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Open Playlist"
+#, kde-format
 msgctxt "@action"
 msgid "Open Playback Settings"
-msgstr "Avaa soittolista"
+msgstr "Avaa toistoasetukset"
 
 #: src/models/actionsmodel.cpp:104
 #, kde-format
 msgctxt "@action"
 msgid "Open Video Settings"
-msgstr ""
+msgstr "Avaa videoasetukset"
 
 #: src/models/actionsmodel.cpp:112
 #, kde-format
 msgctxt "@action"
 msgid "Open Audio Settings"
-msgstr ""
+msgstr "Avaa ääniasetukset"
 
 #: src/models/actionsmodel.cpp:120
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Subtitles on"
+#, kde-format
 msgctxt "@action"
 msgid "Open Subtitles Settings"
-msgstr "Tekstitys käytössä"
+msgstr "Avaa tekstitysasetukset"
 
 #: src/models/actionsmodel.cpp:128
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Open Playlist"
+#, kde-format
 msgctxt "@action"
 msgid "Open Playlist Settings"
-msgstr "Avaa soittolista"
+msgstr "Avaa soittolista-asetukset"
 
 #: src/models/actionsmodel.cpp:136
 #, kde-format
 msgctxt "@action"
 msgid "Open Mouse Settings"
-msgstr ""
+msgstr "Avaa hiiriasetukset"
 
 #: src/models/actionsmodel.cpp:144
 #, kde-format
@@ -184,24 +179,22 @@ msgid "Configure Keyboard Shortcuts"
 msgstr "Aseta pikanäppäimet"
 
 #: src/models/actionsmodel.cpp:152
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Open custom commands config file"
+#, kde-format
 msgctxt "@action"
 msgid "Open Custom Commands Settings"
-msgstr "Avaa mukautettujen komentojen asetustiedosto"
+msgstr "Avaa omien komentojen asetukset"
 
 #: src/models/actionsmodel.cpp:160
 #, kde-format
 msgctxt "@action"
 msgid "Open Database Settings"
-msgstr ""
+msgstr "Avaa tietokanta-asetukset"
 
 #: src/models/actionsmodel.cpp:168
 #, kde-format
 msgctxt "@action"
 msgid "Open Debug Settings"
-msgstr ""
+msgstr "Avaa virheenpaikannusasetukset"
 
 #: src/models/actionsmodel.cpp:176
 #, kde-format
@@ -252,12 +245,10 @@ msgid "Open File"
 msgstr "Avaa tiedosto"
 
 #: src/models/actionsmodel.cpp:232
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Open File"
+#, kde-format
 msgctxt "@action"
 msgid "Open Folder"
-msgstr "Avaa tiedosto"
+msgstr "Avaa kansio"
 
 #: src/models/actionsmodel.cpp:240
 #, kde-format
@@ -848,9 +839,6 @@ msgid "Add…"
 msgstr "Lisää…"
 
 #: src/Playlist/Playlist.qml:159
-#, fuzzy
-#| msgctxt "@label:button folder"
-#| msgid "Folder"
 msgctxt "@action:button"
 msgid "Folder"
 msgstr "Kansio"
@@ -1822,7 +1810,7 @@ msgstr "Perusasetukset"
 #: src/qml/Menus/SettingsMenu.qml:23
 msgctxt "@action:inmenu"
 msgid "Osd"
-msgstr ""
+msgstr "Ruutunäyttö"
 
 #: src/qml/Menus/Global/GlobalSettingsMenu.qml:30
 #: src/qml/Menus/SettingsMenu.qml:27
@@ -1874,9 +1862,6 @@ msgstr "Mukautetut komennot"
 
 #: src/qml/Menus/Global/GlobalSettingsMenu.qml:79
 #: src/qml/Menus/SettingsMenu.qml:59
-#, fuzzy
-#| msgctxt "@action"
-#| msgid "Database"
 msgctxt "@action:inmenu"
 msgid "Database"
 msgstr "Tietokanta"
@@ -2621,7 +2606,7 @@ msgstr "Ruutunäytön fonttikoko"
 #: src/Settings/OsdPage.qml:43
 msgctxt "@title"
 msgid "Choose when to show osd"
-msgstr ""
+msgstr "Valitse, milloin ruutunäyttö näytetään"
 
 #: src/Settings/PlaybackPage.qml:27
 msgctxt "@label:spinbox"
@@ -3019,7 +3004,7 @@ msgstr "Perusasetukset"
 #: src/Settings/SettingsWindow.qml:99
 msgctxt "@action"
 msgid "Osd"
-msgstr ""
+msgstr "Ruutunäyttö"
 
 #: src/Settings/SettingsWindow.qml:108
 msgctxt "@action"
@@ -3114,7 +3099,7 @@ msgstr "Fonttiperhe"
 #: src/Settings/SubtitlesPage.qml:230
 msgctxt "@info:tooltip"
 msgid "Click to change font"
-msgstr ""
+msgstr "Vaihda fonttia napsauttamalla"
 
 #: src/Settings/SubtitlesPage.qml:256
 msgctxt "@label:spinbox"
@@ -3316,9 +3301,7 @@ msgid "Middle click on the sliders to reset them"
 msgstr "Palauta säädin hiiren keskipainikkeen napsautuksella"
 
 #: src/Transcript/subtitleparser.cpp:96
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu all"
-#| msgid "All"
+#, kde-format
 msgctxt "@item:listbox combobox option to show all ASS subtitle styles"
 msgid "All"
 msgstr "Kaikki"
@@ -3329,21 +3312,14 @@ msgid "Select subtitle"
 msgstr "Valitse tekstitys"
 
 #: src/Transcript/Transcript.qml:191
-#, fuzzy
-#| msgctxt "@title"
-#| msgid "Load subtitles from"
 msgctxt "@info:tooltip"
 msgid "Follow active subtitle"
-msgstr "Lataa tekstitykset tiedostosta"
+msgstr "Seuraa aktiivista tekstitystä"
 
-# ***TARKISTA: muukin tulkinta mahdollinen, esim. siirto ylös/alas, fonttikoon muutos…
 #: src/Transcript/Transcript.qml:216
-#, fuzzy
-#| msgctxt "@action"
-#| msgid "Subtitle Cycle Up"
 msgctxt "@info:tooltip"
 msgid "ASS subtitle styles"
-msgstr "Nopeuta tekstitystä"
+msgstr "ASS-tekstitystyylit"
 
 #: src/Utilities/commandlineoptions.cpp:33
 #, kde-format
@@ -3365,93 +3341,73 @@ msgstr ""
 #, kde-format
 msgctxt "@option:check"
 msgid "AB loop"
-msgstr ""
+msgstr "AB-silmukka"
 
 #: src/Utilities/osdutils.cpp:78
 #, kde-format
 msgctxt "@option:check"
 msgid "Image adjustments (contrast, brightness, gamma and saturation)"
-msgstr ""
+msgstr "Kuvan säädöt (kontrasti, kirkkaus, gamma ja kylläisyys)"
 
 #: src/Utilities/osdutils.cpp:79
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Playback Speed Increase"
+#, kde-format
 msgctxt "@option:check"
 msgid "Playback speed change"
-msgstr "Lisää toistonopeutta"
+msgstr "Toistonopeuden muutos"
 
 #: src/Utilities/osdutils.cpp:80
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Play new file"
+#, kde-format
 msgctxt "@option:check"
 msgid "Playing new file"
-msgstr "Toista seuraava tiedosto"
+msgstr "Toistetaan uutta tiedostoa"
 
 #: src/Utilities/osdutils.cpp:81
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Skip chapters"
+#, kde-format
 msgctxt "@option:check"
 msgid "Skip chapter"
-msgstr "Sivuuta luvut"
+msgstr "Ohita luku"
 
 #: src/Utilities/osdutils.cpp:82
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Subtitle scale: %1"
+#, kde-format
 msgctxt "@option:check"
 msgid "Subtitle scale change"
-msgstr "Tekstitysmittakaava: %1"
+msgstr "Tekstityksen mittakaavan muutos"
 
 #: src/Utilities/osdutils.cpp:83
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Subtitle timing: %1 seconds"
+#, kde-format
 msgctxt "@option:check"
 msgid "Subtitle timing change"
-msgstr "Tekstityksen ajoitus: %1 sekuntia"
+msgstr "Tekstityksen ajoituksen muutos"
 
 #: src/Utilities/osdutils.cpp:84
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Screenshot"
+#, kde-format
 msgctxt "@option:check"
 msgid "Taking screenshot"
-msgstr "Ruutukaappaus"
+msgstr "Otetaan ruutukaappausta"
 
 #: src/Utilities/osdutils.cpp:85
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Toggle Deinterlacing"
+#, kde-format
 msgctxt "@option:check"
 msgid "Toggle deinterlace"
 msgstr "Ota käyttöön tai poista käytöstä lomituksenpoisto"
 
 #: src/Utilities/osdutils.cpp:86
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Toggle Subtitles"
+#, kde-format
 msgctxt "@option:check"
 msgid "Toggle subtitle"
 msgstr "Näytä tai piilota tekstitys"
 
 #: src/Utilities/osdutils.cpp:87
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Save changes"
+#, kde-format
 msgctxt "@option:check"
 msgid "Track change"
-msgstr "Tallenna muutokset"
+msgstr "Raidan muutos"
 
 #: src/Utilities/osdutils.cpp:88
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Volume Down"
+#, kde-format
 msgctxt "@option:check"
 msgid "Volume change"
-msgstr "Vähennä äänenvoimakkuutta"
+msgstr "Äänenvoimakkuuden muutos"
 
 #: src/YouTube/youtube.cpp:80
 #, kde-format
