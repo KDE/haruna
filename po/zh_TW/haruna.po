@@ -10,7 +10,7 @@ msgstr ""
 "Project-Id-Version: haruna\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-25 01:24+0000\n"
-"PO-Revision-Date: 2026-11-12 19:11+0900\n"
+"PO-Revision-Date: 2026-12-09 00:42+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
 "Language: zh_TW\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Lokalize 26.11.70\n"
+"X-Generator: Lokalize 27.03.70\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -231,13 +231,13 @@ msgstr "靜音"
 #, kde-format
 msgctxt "@action"
 msgid "Open Context Menu"
-msgstr "開啟內文選單"
+msgstr "開啟情境選單"
 
 #: src/models/actionsmodel.cpp:220
 #, kde-format
 msgctxt "@action"
 msgid "Opens and closes the context menu at the position of the mouse pointer"
-msgstr "在滑鼠指標位置開啟或關閉內文選單"
+msgstr "在滑鼠指標位置開啟或關閉情境選單"
 
 #: src/models/actionsmodel.cpp:224
 #, kde-format
@@ -770,9 +770,7 @@ msgid "Screenshot taken"
 msgstr "已擷取螢幕截圖"
 
 #: src/mpv/mpvitem.cpp:621
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip osd; %1 is a filename with path"
-#| msgid "Screenshot: %1"
+#, kde-format
 msgctxt "@info:tooltip osd; is a filename with path"
 msgid "Screenshot: %1"
 msgstr "螢幕截圖：%1"
