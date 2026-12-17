@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: haruna\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-25 01:24+0000\n"
-"PO-Revision-Date: 2026-08-17 13:53+0300\n"
+"PO-Revision-Date: 2026-12-17 01:37+0200\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
 "Language: lt\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=4; plural=(n==1 ? 0 : n%10>=2 && (n%100<10 || n"
 "%100>=20) ? 1 : n%10==0 || (n%100>10 && n%100<20) ? 2 : 3);\n"
-"X-Generator: Poedit 3.9\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -72,6 +72,10 @@ msgid ""
 "lower than the version of the database file (%2). Changes are not persisted. "
 "Either update to the latest version of delete/rename the database file (%3)."
 msgstr ""
+"Naudojama atminties duomenų bazė, nes programos duomenų bazės versija (%1) "
+"yra senesnė nei duomenų bazės failo (%2) versija. Pakeitimai nėra išsaugomi. "
+"Arba atnaujinkite iki naujausios versijos, arba ištrinkite/pervadinkite "
+"duomenų bazės failą (%3)."
 
 #: src/lockmanager.cpp:49
 #, kde-format
@@ -125,57 +129,49 @@ msgstr "Nuostatos"
 #, kde-format
 msgctxt "@action"
 msgid "Open General Settings"
-msgstr ""
+msgstr "Atverti bendras nuostatas"
 
 #: src/models/actionsmodel.cpp:88
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Settings"
+#, kde-format
 msgctxt "@action"
 msgid "Open Osd Settings"
-msgstr "Nuostatos"
+msgstr "Atverti iškylančiųjų pranešimų ekrane nuostatas"
 
 #: src/models/actionsmodel.cpp:96
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Open Playlist"
+#, kde-format
 msgctxt "@action"
 msgid "Open Playback Settings"
-msgstr "Atverti grojaraštį"
+msgstr "Atverti atkūrimo nuostatas"
 
 #: src/models/actionsmodel.cpp:104
 #, kde-format
 msgctxt "@action"
 msgid "Open Video Settings"
-msgstr ""
+msgstr "Atverti vaizdo nuostatas"
 
 #: src/models/actionsmodel.cpp:112
 #, kde-format
 msgctxt "@action"
 msgid "Open Audio Settings"
-msgstr ""
+msgstr "Atverti garso nuostatas"
 
 #: src/models/actionsmodel.cpp:120
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Subtitles on"
+#, kde-format
 msgctxt "@action"
 msgid "Open Subtitles Settings"
-msgstr "Subtitrai įjungti"
+msgstr "Atverti subtitrų nuostatas"
 
 #: src/models/actionsmodel.cpp:128
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Open Playlist"
+#, kde-format
 msgctxt "@action"
 msgid "Open Playlist Settings"
-msgstr "Atverti grojaraštį"
+msgstr "Atverti grojaraščio nuostatas"
 
 #: src/models/actionsmodel.cpp:136
 #, kde-format
 msgctxt "@action"
 msgid "Open Mouse Settings"
-msgstr ""
+msgstr "Atverti pelės nuostatas"
 
 #: src/models/actionsmodel.cpp:144
 #, kde-format
@@ -184,24 +180,22 @@ msgid "Configure Keyboard Shortcuts"
 msgstr "Konfigūruoti sparčiuosius klavišus"
 
 #: src/models/actionsmodel.cpp:152
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Open custom commands config file"
+#, kde-format
 msgctxt "@action"
 msgid "Open Custom Commands Settings"
-msgstr "Atverti tinkintų komandų konfigūracijos failą"
+msgstr "Atverti tinkintų komandų nuostatas"
 
 #: src/models/actionsmodel.cpp:160
 #, kde-format
 msgctxt "@action"
 msgid "Open Database Settings"
-msgstr ""
+msgstr "Atverti duomenų bazės nuostatas"
 
 #: src/models/actionsmodel.cpp:168
 #, kde-format
 msgctxt "@action"
 msgid "Open Debug Settings"
-msgstr ""
+msgstr "Atverti derinimo nuostatas"
 
 #: src/models/actionsmodel.cpp:176
 #, kde-format
@@ -252,12 +246,10 @@ msgid "Open File"
 msgstr "Atverti failą"
 
 #: src/models/actionsmodel.cpp:232
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Open File"
+#, kde-format
 msgctxt "@action"
 msgid "Open Folder"
-msgstr "Atverti failą"
+msgstr "Atverti aplanką"
 
 #: src/models/actionsmodel.cpp:240
 #, kde-format
@@ -781,9 +773,7 @@ msgid "Screenshot taken"
 msgstr "Padaryta ekrano kopija"
 
 #: src/mpv/mpvitem.cpp:621
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip osd; %1 is a filename with path"
-#| msgid "Screenshot: %1"
+#, kde-format
 msgctxt "@info:tooltip osd; is a filename with path"
 msgid "Screenshot: %1"
 msgstr "Ekrano kopija: %1"
@@ -848,9 +838,6 @@ msgid "Add…"
 msgstr "Pridėti…"
 
 #: src/Playlist/Playlist.qml:159
-#, fuzzy
-#| msgctxt "@label:button folder"
-#| msgid "Folder"
 msgctxt "@action:button"
 msgid "Folder"
 msgstr "Aplankas"
@@ -1823,7 +1810,7 @@ msgstr "Bendra"
 #: src/qml/Menus/SettingsMenu.qml:23
 msgctxt "@action:inmenu"
 msgid "Osd"
-msgstr ""
+msgstr "Iškylantieji pranešimai ekrane"
 
 #: src/qml/Menus/Global/GlobalSettingsMenu.qml:30
 #: src/qml/Menus/SettingsMenu.qml:27
@@ -1875,9 +1862,6 @@ msgstr "Tinkintos komandos"
 
 #: src/qml/Menus/Global/GlobalSettingsMenu.qml:79
 #: src/qml/Menus/SettingsMenu.qml:59
-#, fuzzy
-#| msgctxt "@action"
-#| msgid "Database"
 msgctxt "@action:inmenu"
 msgid "Database"
 msgstr "Duomenų bazė"
@@ -2623,7 +2607,7 @@ msgstr "Pranešimo ekrane šrifto dydis"
 #: src/Settings/OsdPage.qml:43
 msgctxt "@title"
 msgid "Choose when to show osd"
-msgstr ""
+msgstr "Pasirinkite, kada rodyti iškylantįjį pranešimą ekrane"
 
 #: src/Settings/PlaybackPage.qml:27
 msgctxt "@label:spinbox"
@@ -3042,7 +3026,7 @@ msgstr "Bendra"
 #: src/Settings/SettingsWindow.qml:99
 msgctxt "@action"
 msgid "Osd"
-msgstr ""
+msgstr "Iškylantieji pranešimai ekrane"
 
 #: src/Settings/SettingsWindow.qml:108
 msgctxt "@action"
@@ -3137,7 +3121,7 @@ msgstr "Šriftas"
 #: src/Settings/SubtitlesPage.qml:230
 msgctxt "@info:tooltip"
 msgid "Click to change font"
-msgstr ""
+msgstr "Spustelėkite norėdami pakeisti šriftą"
 
 #: src/Settings/SubtitlesPage.qml:256
 msgctxt "@label:spinbox"
@@ -3344,9 +3328,7 @@ msgstr ""
 "Spustelėkite ant slinktukų viduriniuoju pelės mygtuku norėdami juos atstatyti"
 
 #: src/Transcript/subtitleparser.cpp:96
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu all"
-#| msgid "All"
+#, kde-format
 msgctxt "@item:listbox combobox option to show all ASS subtitle styles"
 msgid "All"
 msgstr "Visi"
@@ -3357,20 +3339,14 @@ msgid "Select subtitle"
 msgstr "Pasirinkti subtitrus"
 
 #: src/Transcript/Transcript.qml:191
-#, fuzzy
-#| msgctxt "@info:tooltip"
-#| msgid "Select subtitle"
 msgctxt "@info:tooltip"
 msgid "Follow active subtitle"
-msgstr "Pasirinkti subtitrus"
+msgstr "Sekti aktyvius subtitrus"
 
 #: src/Transcript/Transcript.qml:216
-#, fuzzy
-#| msgctxt "@info:tooltip"
-#| msgid "Subtitle scale: %1"
 msgctxt "@info:tooltip"
 msgid "ASS subtitle styles"
-msgstr "Subtitrų mastelis: %1"
+msgstr "ASS subtitrų stiliai"
 
 #: src/Utilities/commandlineoptions.cpp:33
 #, kde-format
@@ -3392,93 +3368,73 @@ msgstr ""
 #, kde-format
 msgctxt "@option:check"
 msgid "AB loop"
-msgstr ""
+msgstr "AB kartojimo iš naujo ciklas"
 
 #: src/Utilities/osdutils.cpp:78
 #, kde-format
 msgctxt "@option:check"
 msgid "Image adjustments (contrast, brightness, gamma and saturation)"
-msgstr ""
+msgstr "Vaizdo reguliavimas (kontrasto, ryškumo, gamos ir grynio)"
 
 #: src/Utilities/osdutils.cpp:79
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Playback speed: %1"
+#, kde-format
 msgctxt "@option:check"
 msgid "Playback speed change"
-msgstr "Atkūrimo greitis: %1"
+msgstr "Atkūrimo greičio keitimas"
 
 #: src/Utilities/osdutils.cpp:80
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Play new file"
+#, kde-format
 msgctxt "@option:check"
 msgid "Playing new file"
-msgstr "Atkurti naują failą"
+msgstr "Naujo failo atkūrimas"
 
 #: src/Utilities/osdutils.cpp:81
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Skip chapters"
+#, kde-format
 msgctxt "@option:check"
 msgid "Skip chapter"
-msgstr "Praleisti skyrius"
+msgstr "Skyriaus praleidimas"
 
 #: src/Utilities/osdutils.cpp:82
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Subtitle scale: %1"
+#, kde-format
 msgctxt "@option:check"
 msgid "Subtitle scale change"
-msgstr "Subtitrų mastelis: %1"
+msgstr "Subtitrų mastelio keitimas"
 
 #: src/Utilities/osdutils.cpp:83
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Subtitle timing: %1 seconds"
+#, kde-format
 msgctxt "@option:check"
 msgid "Subtitle timing change"
-msgstr "Subtitrų laikas: %1 sek."
+msgstr "Subtitrų laiko keitimas"
 
 #: src/Utilities/osdutils.cpp:84
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Screenshot"
+#, kde-format
 msgctxt "@option:check"
 msgid "Taking screenshot"
-msgstr "Ekrano kopija"
+msgstr "Ekrano kopijos darymas"
 
 #: src/Utilities/osdutils.cpp:85
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Toggle Deinterlacing"
+#, kde-format
 msgctxt "@option:check"
 msgid "Toggle deinterlace"
-msgstr "Perjungti kaitaliojimo panaikinimą"
+msgstr "Kaitaliojimo panaikinimo perjungimas"
 
 #: src/Utilities/osdutils.cpp:86
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Toggle Subtitles"
+#, kde-format
 msgctxt "@option:check"
 msgid "Toggle subtitle"
-msgstr "Perjungti subtitrus"
+msgstr "Subtitrų perjungimas"
 
 #: src/Utilities/osdutils.cpp:87
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Save changes"
+#, kde-format
 msgctxt "@option:check"
 msgid "Track change"
-msgstr "Įrašyti pakeitimus"
+msgstr "Takelio keitimas"
 
 #: src/Utilities/osdutils.cpp:88
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Volume Down"
+#, kde-format
 msgctxt "@option:check"
 msgid "Volume change"
-msgstr "Tildyti"
+msgstr "Garsumo keitimas"
 
 #: src/YouTube/youtube.cpp:80
 #, kde-format
