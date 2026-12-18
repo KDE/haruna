@@ -25,6 +25,7 @@
 #include <commandlineoptions.h>
 
 #include "kconfig_version.h"
+#include "kcoreaddons_version.h"
 #include <KAboutData>
 #include <KColorSchemeManager>
 #include <KCrash>
@@ -188,7 +189,9 @@ void Application::setupAboutData()
     m_aboutData.setHomepage(u"https://haruna.kde.org"_s);
     m_aboutData.setBugAddress(u"https://bugs.kde.org/enter_bug.cgi?product=Haruna"_s.toUtf8());
     m_aboutData.setDesktopFileName(u"org.kde.haruna"_s);
+#if KCOREADDONS_VERSION_MINOR >= 29
     m_aboutData.setUrl(KAboutData::Donation, u"https://github.com/sponsors/g-fb"_s);
+#endif
 
     m_aboutData.addAuthor(i18nc("@info:credit", "George Florea Bănuș"),
                           i18nc("@info:credit", "Developer"),
