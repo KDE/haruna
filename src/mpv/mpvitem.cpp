@@ -27,6 +27,7 @@
 #include "lockmanager.h"
 #include "miscutils.h"
 #include "mpvproperties.h"
+#include "osdsettings.h"
 #include "osdutils.h"
 #include "pathutils.h"
 #include "playbacksettings.h"
