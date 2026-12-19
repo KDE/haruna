@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: haruna\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-25 01:24+0000\n"
+"POT-Creation-Date: 2026-12-19 00:58+0000\n"
 "PO-Revision-Date: 2025-05-04 09:31+0700\n"
 "Last-Translator: Wantoyo <wantoyek@gmail.com>\n"
 "Language-Team: https://t.me/Localizations_KDE_Indonesia\n"
@@ -27,38 +27,38 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "wantoyek@gmail.com"
 
-#: src/application.cpp:183
+#: src/application.cpp:184
 #, kde-format
 msgctxt "application title/display name"
 msgid "Haruna"
 msgstr "Haruna"
 
-#: src/application.cpp:185
+#: src/application.cpp:186
 #, kde-format
 msgctxt "@title"
 msgid "Media player"
 msgstr "Pemutar media"
 
-#: src/application.cpp:187
+#: src/application.cpp:188
 #, kde-format
 msgctxt ""
 "copyright statement, use copyright symbol and en dash for the year range"
 msgid "© 2019–2025"
 msgstr "© 2019–2025"
 
-#: src/application.cpp:193
+#: src/application.cpp:196
 #, kde-format
 msgctxt "@info:credit"
 msgid "George Florea Bănuș"
 msgstr "George Florea Bănuș"
 
-#: src/application.cpp:194
+#: src/application.cpp:197
 #, kde-format
 msgctxt "@info:credit"
 msgid "Developer"
 msgstr "Pengembang"
 
-#: src/application.cpp:221
+#: src/application.cpp:224
 #, kde-format
 msgid "Feature-rich command-line audio/video downloader"
 msgstr "Baris perintah kaya fitur pengunduh audio/video"
@@ -526,10 +526,28 @@ msgstr "Playlist"
 #: src/models/actionsmodel.cpp:544
 #, kde-format
 msgctxt "@action"
-msgid "Toggle Transcript Panel"
+msgid "Focus Playlist Search Field"
+msgstr ""
+
+#: src/models/actionsmodel.cpp:548
+#, kde-format
+msgctxt "@action"
+msgid "Playlist will be opened if it is closed"
 msgstr ""
 
 #: src/models/actionsmodel.cpp:552
+#, kde-format
+msgctxt "@action"
+msgid "Toggle Transcript Panel"
+msgstr ""
+
+#: src/models/actionsmodel.cpp:560
+#, kde-format
+msgctxt "@action"
+msgid "Toggle Chapters Popup"
+msgstr ""
+
+#: src/models/actionsmodel.cpp:568
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Video Move Left"
@@ -537,7 +555,7 @@ msgctxt "@action"
 msgid "Move Video Left"
 msgstr "Video Pindah Kiri"
 
-#: src/models/actionsmodel.cpp:560
+#: src/models/actionsmodel.cpp:576
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Video Move Right"
@@ -545,7 +563,7 @@ msgctxt "@action"
 msgid "Move Video Right"
 msgstr "Video Pindah Kanan"
 
-#: src/models/actionsmodel.cpp:568
+#: src/models/actionsmodel.cpp:584
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Video Move Up"
@@ -553,7 +571,7 @@ msgctxt "@action"
 msgid "Move Video Up"
 msgstr "Video Pindah Naik"
 
-#: src/models/actionsmodel.cpp:576
+#: src/models/actionsmodel.cpp:592
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Video Move Down"
@@ -561,49 +579,49 @@ msgctxt "@action"
 msgid "Move Video Down"
 msgstr "Video Pindah Turun"
 
-#: src/models/actionsmodel.cpp:584
+#: src/models/actionsmodel.cpp:600
 #, kde-format
 msgctxt "@action"
 msgid "Rotate clockwise"
 msgstr "Rotasikan searah jarum jam"
 
-#: src/models/actionsmodel.cpp:592
+#: src/models/actionsmodel.cpp:608
 #, kde-format
 msgctxt "@action"
 msgid "Rotate counter clockwise"
 msgstr "Rotasikan lawan arah jarum jam"
 
-#: src/models/actionsmodel.cpp:600
+#: src/models/actionsmodel.cpp:616
 #, kde-format
 msgctxt "@action"
 msgid "Volume Up"
 msgstr "Naikkan Volume"
 
-#: src/models/actionsmodel.cpp:608
+#: src/models/actionsmodel.cpp:624
 #, kde-format
 msgctxt "@action"
 msgid "Volume Down"
 msgstr "Turunkan Volume"
 
-#: src/models/actionsmodel.cpp:616
+#: src/models/actionsmodel.cpp:632
 #, kde-format
 msgctxt "@action"
 msgid "Zoom In"
 msgstr "Zoom Perbesar"
 
-#: src/models/actionsmodel.cpp:624
+#: src/models/actionsmodel.cpp:640
 #, kde-format
 msgctxt "@action"
 msgid "Zoom Out"
 msgstr "Zoom Perkecil"
 
-#: src/models/actionsmodel.cpp:632
+#: src/models/actionsmodel.cpp:648
 #, kde-format
 msgctxt "@action"
 msgid "Reset Zoom"
 msgstr ""
 
-#: src/models/actionsmodel.cpp:640
+#: src/models/actionsmodel.cpp:656
 #, fuzzy, kde-format
 #| msgctxt "@label:slider"
 #| msgid "Contrast"
@@ -611,7 +629,7 @@ msgctxt "@action"
 msgid "Increase Contrast"
 msgstr "Kontras"
 
-#: src/models/actionsmodel.cpp:648
+#: src/models/actionsmodel.cpp:664
 #, fuzzy, kde-format
 #| msgctxt "@label:slider"
 #| msgid "Contrast"
@@ -619,7 +637,7 @@ msgctxt "@action"
 msgid "Decrease Contrast"
 msgstr "Kontras"
 
-#: src/models/actionsmodel.cpp:656
+#: src/models/actionsmodel.cpp:672
 #, fuzzy, kde-format
 #| msgctxt "@label:slider"
 #| msgid "Contrast"
@@ -627,7 +645,7 @@ msgctxt "@action"
 msgid "Reset Contrast"
 msgstr "Kontras"
 
-#: src/models/actionsmodel.cpp:664
+#: src/models/actionsmodel.cpp:680
 #, fuzzy, kde-format
 #| msgctxt "@label:slider"
 #| msgid "Brightness"
@@ -635,7 +653,7 @@ msgctxt "@action"
 msgid "Increase Brightness"
 msgstr "Kecerahan"
 
-#: src/models/actionsmodel.cpp:672
+#: src/models/actionsmodel.cpp:688
 #, fuzzy, kde-format
 #| msgctxt "@label:slider"
 #| msgid "Brightness"
@@ -643,7 +661,7 @@ msgctxt "@action"
 msgid "Decrease Brightness"
 msgstr "Kecerahan"
 
-#: src/models/actionsmodel.cpp:680
+#: src/models/actionsmodel.cpp:696
 #, fuzzy, kde-format
 #| msgctxt "@label:slider"
 #| msgid "Brightness"
@@ -651,19 +669,19 @@ msgctxt "@action"
 msgid "Reset Brightness"
 msgstr "Kecerahan"
 
-#: src/models/actionsmodel.cpp:688
+#: src/models/actionsmodel.cpp:704
 #, kde-format
 msgctxt "@action"
 msgid "Increase Gamma"
 msgstr ""
 
-#: src/models/actionsmodel.cpp:696
+#: src/models/actionsmodel.cpp:712
 #, kde-format
 msgctxt "@action"
 msgid "Decrease Gamma"
 msgstr ""
 
-#: src/models/actionsmodel.cpp:704
+#: src/models/actionsmodel.cpp:720
 #, fuzzy, kde-format
 #| msgctxt "@label:slider"
 #| msgid "Gamma"
@@ -671,7 +689,7 @@ msgctxt "@action"
 msgid "Reset Gamma"
 msgstr "Gamma"
 
-#: src/models/actionsmodel.cpp:712
+#: src/models/actionsmodel.cpp:728
 #, fuzzy, kde-format
 #| msgctxt "@label:slider"
 #| msgid "Saturation"
@@ -679,7 +697,7 @@ msgctxt "@action"
 msgid "Increase Saturation"
 msgstr "Saturasi"
 
-#: src/models/actionsmodel.cpp:720
+#: src/models/actionsmodel.cpp:736
 #, fuzzy, kde-format
 #| msgctxt "@label:slider"
 #| msgid "Saturation"
@@ -687,7 +705,7 @@ msgctxt "@action"
 msgid "Decrease Saturation"
 msgstr "Saturasi"
 
-#: src/models/actionsmodel.cpp:728
+#: src/models/actionsmodel.cpp:744
 #, fuzzy, kde-format
 #| msgctxt "@label:slider"
 #| msgid "Saturation"
@@ -695,7 +713,7 @@ msgctxt "@action"
 msgid "Reset Saturation"
 msgstr "Saturasi"
 
-#: src/models/actionsmodel.cpp:879
+#: src/models/actionsmodel.cpp:895
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -705,7 +723,7 @@ msgstr ""
 "Pintasan yang ditetapkan konflik dengan pintasan pada aksi <b>%1</b>."
 "<br><br>Apakah kamu ingin menetapkan ulang pintasan tersebut?"
 
-#: src/models/actionsmodel.cpp:885
+#: src/models/actionsmodel.cpp:901
 #, kde-format
 msgctxt "@action:button"
 msgid "Reassign"
@@ -780,18 +798,24 @@ msgctxt "@label meta modifier key"
 msgid "Meta"
 msgstr ""
 
-#: src/mpv/mpvitem.cpp:82
+#: src/mpv/mpvitem.cpp:84
 #, kde-format
 msgid "Command line video player"
 msgstr "Baris perintah pemutar video"
 
-#: src/mpv/mpvitem.cpp:89
+#: src/mpv/mpvitem.cpp:91
 #, kde-format
 msgid "Cross-platform solution to record, convert and stream audio and video"
 msgstr ""
 "Solusi lintas platform untuk rekam, konversi dan stream audio dan video"
 
-#: src/mpv/mpvitem.cpp:323
+#: src/mpv/mpvitem.cpp:227
+#, kde-format
+msgctxt "@info:tooltip osd message shown on seek"
+msgid "%1 / %2"
+msgstr ""
+
+#: src/mpv/mpvitem.cpp:339
 #, fuzzy, kde-format
 #| msgctxt "@info:tooltip"
 #| msgid "Could not play: %1"
@@ -799,13 +823,13 @@ msgctxt "@info:tooltip; %1 is a video title/filename"
 msgid "Could not play: %1"
 msgstr "Tidak bisa memutar: %1"
 
-#: src/mpv/mpvitem.cpp:425
+#: src/mpv/mpvitem.cpp:441
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Volume: %1"
 msgstr "Volume: %1"
 
-#: src/mpv/mpvitem.cpp:459
+#: src/mpv/mpvitem.cpp:475
 #, fuzzy, kde-format
 #| msgctxt "@info:tooltip"
 #| msgid "Subtitle timing: %1 seconds"
@@ -813,44 +837,44 @@ msgctxt "@info:tooltip"
 msgid "Subtitle timing: +%1 seconds"
 msgstr "Perwaktuan subtitel: %1 detik"
 
-#: src/mpv/mpvitem.cpp:461
+#: src/mpv/mpvitem.cpp:477
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Subtitle timing: %1 seconds"
 msgstr "Perwaktuan subtitel: %1 detik"
 
-#: src/mpv/mpvitem.cpp:510
+#: src/mpv/mpvitem.cpp:526
 #, kde-format
 msgctxt "@info:tooltip; %1 is an absolute path"
 msgid "File doesn't exist: %1"
 msgstr ""
 
-#: src/mpv/mpvitem.cpp:542
+#: src/mpv/mpvitem.cpp:558
 #, kde-format
 msgctxt "%1 current item number, %2 total items count, %3 item name"
 msgid "[%1/%2] %3"
 msgstr ""
 
-#: src/mpv/mpvitem.cpp:555
+#: src/mpv/mpvitem.cpp:571
 #, kde-format
 msgctxt ""
 "@action The \"None\" subtitle track is used to clear/unset selected track"
 msgid "None"
 msgstr "Nihil"
 
-#: src/mpv/mpvitem.cpp:614
+#: src/mpv/mpvitem.cpp:630
 #, kde-format
 msgctxt "@info:tooltip osd"
 msgid "Screenshot failed"
 msgstr "Gagal menjepret layar"
 
-#: src/mpv/mpvitem.cpp:619
+#: src/mpv/mpvitem.cpp:635
 #, kde-format
 msgctxt "@info:tooltip osd"
 msgid "Screenshot taken"
 msgstr "Pengambilan jepretan layar"
 
-#: src/mpv/mpvitem.cpp:621
+#: src/mpv/mpvitem.cpp:637
 #, fuzzy, kde-format
 #| msgctxt "@info:tooltip osd"
 #| msgid "Screenshot: %1"
@@ -858,7 +882,7 @@ msgctxt "@info:tooltip osd; is a filename with path"
 msgid "Screenshot: %1"
 msgstr "Jepretan layar: %1"
 
-#: src/mpv/mpvitem.cpp:660
+#: src/mpv/mpvitem.cpp:676
 #, kde-format
 msgctxt "Error message when video can't be decoded/played"
 msgid ""
@@ -868,13 +892,13 @@ msgstr ""
 "Tidak ada trek video yang terdeteksi, sepertinya trek video tidak bisa "
 "didekode/diputar karena codec yang hilang"
 
-#: src/mpv/mpvitem.cpp:696
+#: src/mpv/mpvitem.cpp:712
 #, kde-format
 msgctxt "@info:tooltip osd"
 msgid "Skipped chapter: %1"
 msgstr "Chapter yang dilewati: %1"
 
-#: src/mpv/mpvitem.cpp:793
+#: src/mpv/mpvitem.cpp:827
 #, fuzzy, kde-format
 #| msgctxt "@info:tooltip"
 #| msgid "Audio: %1 %2"
@@ -884,7 +908,7 @@ msgctxt ""
 msgid "Audio: %1 %2"
 msgstr "Audio: %1 %2"
 
-#: src/mpv/mpvitem.cpp:804
+#: src/mpv/mpvitem.cpp:838
 #, fuzzy, kde-format
 #| msgctxt "@info:tooltip"
 #| msgid "Subtitle: None"
@@ -892,7 +916,7 @@ msgctxt "@info:tooltip; osd message when no sub is selected"
 msgid "Subtitle: none"
 msgstr "Subtitel: Nihil"
 
-#: src/mpv/mpvitem.cpp:810 src/mpv/mpvitem.cpp:827
+#: src/mpv/mpvitem.cpp:844 src/mpv/mpvitem.cpp:861
 #, fuzzy, kde-format
 #| msgctxt "@info:tooltip"
 #| msgid "Subtitle: %1 %2"
@@ -902,7 +926,7 @@ msgctxt ""
 msgid "Subtitle: %1 %2"
 msgstr "Subtitel: %1 %2"
 
-#: src/mpv/mpvitem.cpp:821
+#: src/mpv/mpvitem.cpp:855
 #, fuzzy, kde-format
 #| msgctxt "@title:menu"
 #| msgid "Secondary Subtitle"
@@ -910,7 +934,20 @@ msgctxt "@info:tooltip; osd message when no sub is selected"
 msgid "Secondary subtitle: none"
 msgstr "Subtitel Sekunder"
 
-#: src/Playlist/Playlist.qml:118
+#: src/Playlist/Playlist.qml:99 src/Playlist/Playlist.qml:509
+#, fuzzy
+#| msgctxt "@label:listbox"
+#| msgid "Playlist style"
+msgctxt "@placeholder"
+msgid "playlist name"
+msgstr "Gaya playlist"
+
+#: src/Playlist/Playlist.qml:100
+msgctxt "@action:button"
+msgid "Clone"
+msgstr ""
+
+#: src/Playlist/Playlist.qml:137
 #, fuzzy
 #| msgctxt "@option:check"
 #| msgid "Add file to playlist"
@@ -918,17 +955,17 @@ msgctxt "@action:button"
 msgid "Add new playlist"
 msgstr "Tambahkan ke playlist"
 
-#: src/Playlist/Playlist.qml:131
+#: src/Playlist/Playlist.qml:150
 msgctxt "@action:button"
 msgid "Search"
 msgstr ""
 
-#: src/Playlist/Playlist.qml:153
+#: src/Playlist/Playlist.qml:182
 msgctxt "@action:button"
 msgid "Add…"
 msgstr "Tambah..."
 
-#: src/Playlist/Playlist.qml:159
+#: src/Playlist/Playlist.qml:188
 #, fuzzy
 #| msgctxt "@action:inmenu"
 #| msgid "Folder"
@@ -936,7 +973,7 @@ msgctxt "@action:button"
 msgid "Folder"
 msgstr "Folder"
 
-#: src/Playlist/Playlist.qml:167
+#: src/Playlist/Playlist.qml:196
 #, fuzzy
 #| msgctxt "@action:button"
 #| msgid "File"
@@ -944,12 +981,12 @@ msgctxt "@action:button"
 msgid "Files"
 msgstr "File"
 
-#: src/Playlist/Playlist.qml:175
+#: src/Playlist/Playlist.qml:204
 msgctxt "@action:button"
 msgid "URL"
 msgstr "URL"
 
-#: src/Playlist/Playlist.qml:185
+#: src/Playlist/Playlist.qml:214
 #, fuzzy
 #| msgctxt "@action"
 #| msgid "Playlist"
@@ -957,12 +994,12 @@ msgctxt "@action:button"
 msgid "Playlist"
 msgstr "Playlist"
 
-#: src/Playlist/Playlist.qml:194
+#: src/Playlist/Playlist.qml:223
 msgctxt "@action:button"
 msgid "Sort"
 msgstr "Urutkan"
 
-#: src/Playlist/Playlist.qml:201
+#: src/Playlist/Playlist.qml:230
 #, fuzzy
 #| msgctxt "@action:button"
 #| msgid "Name, ascending"
@@ -970,7 +1007,7 @@ msgctxt "@action:button"
 msgid "Ascending"
 msgstr "Nama, menaik"
 
-#: src/Playlist/Playlist.qml:218
+#: src/Playlist/Playlist.qml:247
 #, fuzzy
 #| msgctxt "@action:button"
 #| msgid "Name, ascending"
@@ -978,7 +1015,7 @@ msgctxt "@action:button"
 msgid "Descending"
 msgstr "Nama, menaik"
 
-#: src/Playlist/Playlist.qml:241
+#: src/Playlist/Playlist.qml:270
 #, fuzzy
 #| msgctxt ""
 #| "@action The \"None\" subtitle track is used to clear/unset selected track"
@@ -987,7 +1024,7 @@ msgctxt "@action:button"
 msgid "None"
 msgstr "Nihil"
 
-#: src/Playlist/Playlist.qml:251
+#: src/Playlist/Playlist.qml:280
 #, fuzzy
 #| msgctxt "@info:tooltip"
 #| msgid "Volume: %1"
@@ -995,12 +1032,12 @@ msgctxt "@action:button"
 msgid "File Name"
 msgstr "Volume: %1"
 
-#: src/Playlist/Playlist.qml:261
+#: src/Playlist/Playlist.qml:290
 msgctxt "@action:button"
 msgid "Title"
 msgstr ""
 
-#: src/Playlist/Playlist.qml:271
+#: src/Playlist/Playlist.qml:300
 #, fuzzy
 #| msgctxt "@label:slider"
 #| msgid "Saturation"
@@ -1008,12 +1045,12 @@ msgctxt "@action:button"
 msgid "Duration"
 msgstr "Saturasi"
 
-#: src/Playlist/Playlist.qml:281
+#: src/Playlist/Playlist.qml:310
 msgctxt "@action:button"
 msgid "Modified Date"
 msgstr ""
 
-#: src/Playlist/Playlist.qml:291
+#: src/Playlist/Playlist.qml:320
 #, fuzzy
 #| msgctxt "@action:inmenu"
 #| msgid "File"
@@ -1021,7 +1058,7 @@ msgctxt "@action:button"
 msgid "File Size"
 msgstr "File"
 
-#: src/Playlist/Playlist.qml:301
+#: src/Playlist/Playlist.qml:330
 #, fuzzy
 #| msgctxt "@title:menu"
 #| msgid "&Track"
@@ -1029,22 +1066,27 @@ msgctxt "@action:button, as in 'Track no on a Audio CD', not 'subtitle track'"
 msgid "Track No"
 msgstr "&Trek"
 
-#: src/Playlist/Playlist.qml:311
+#: src/Playlist/Playlist.qml:340
 msgctxt "@action:button"
 msgid "Sample Rate"
 msgstr ""
 
-#: src/Playlist/Playlist.qml:321
+#: src/Playlist/Playlist.qml:350
 msgctxt "@action:button"
 msgid "Bitrate"
 msgstr ""
 
-#: src/Playlist/Playlist.qml:336
+#: src/Playlist/Playlist.qml:365
+msgctxt "@action:button"
+msgid "Manual"
+msgstr ""
+
+#: src/Playlist/Playlist.qml:376
 msgctxt "@action:button"
 msgid "Custom…"
 msgstr ""
 
-#: src/Playlist/Playlist.qml:347
+#: src/Playlist/Playlist.qml:387
 #, fuzzy
 #| msgctxt "@action:inmenu"
 #| msgid "Playback"
@@ -1052,7 +1094,7 @@ msgctxt "@action:button"
 msgid "Playback"
 msgstr "Pemutaran"
 
-#: src/Playlist/Playlist.qml:353
+#: src/Playlist/Playlist.qml:393
 #, fuzzy
 #| msgctxt "@action:button"
 #| msgid "Open Playlist"
@@ -1060,12 +1102,12 @@ msgctxt "@action:button"
 msgid "Repeat playlist"
 msgstr "Buka Playlist"
 
-#: src/Playlist/Playlist.qml:364
+#: src/Playlist/Playlist.qml:404
 msgctxt "@action:button"
 msgid "Stop after last item"
 msgstr ""
 
-#: src/Playlist/Playlist.qml:374
+#: src/Playlist/Playlist.qml:414
 #, fuzzy
 #| msgctxt "@option:check"
 #| msgid "Repeat"
@@ -1073,12 +1115,12 @@ msgctxt "@action:button"
 msgid "Repeat item"
 msgstr "Ulangi"
 
-#: src/Playlist/Playlist.qml:385
+#: src/Playlist/Playlist.qml:425
 msgctxt "@action:button"
 msgid "Stop after item"
 msgstr ""
 
-#: src/Playlist/Playlist.qml:395
+#: src/Playlist/Playlist.qml:435
 #, fuzzy
 #| msgctxt "@action"
 #| msgid "Restart Playback"
@@ -1086,22 +1128,22 @@ msgctxt "@action:button"
 msgid "Random Playback"
 msgstr "Mulai Ulang Pemutaran"
 
-#: src/Playlist/Playlist.qml:407
+#: src/Playlist/Playlist.qml:447
 msgctxt "@action:button"
 msgid "Clear"
 msgstr "Bersihkan"
 
-#: src/Playlist/Playlist.qml:415
+#: src/Playlist/Playlist.qml:455
 msgctxt "@action:button"
 msgid "Save As"
 msgstr "Simpan Sebagai"
 
-#: src/Playlist/Playlist.qml:425
+#: src/Playlist/Playlist.qml:465
 msgctxt "@action:inmenu"
 msgid "Update all metadata"
 msgstr ""
 
-#: src/Playlist/Playlist.qml:433
+#: src/Playlist/Playlist.qml:473
 msgctxt "@info:tooltip"
 msgid ""
 "Update metadata for all files in the playlist\n"
@@ -1110,12 +1152,12 @@ msgid ""
 "Metadata is stored in the database for faster retrieval."
 msgstr ""
 
-#: src/Playlist/Playlist.qml:449 src/Playlist/Playlist.qml:470
+#: src/Playlist/Playlist.qml:489 src/Playlist/Playlist.qml:510
 msgctxt "@action:button"
 msgid "Add"
 msgstr "Tambah"
 
-#: src/Playlist/Playlist.qml:452 src/qml/Main.qml:321
+#: src/Playlist/Playlist.qml:492 src/qml/Main.qml:321
 msgctxt "@info"
 msgid ""
 "Neither <a href=\"https://github.com/yt-dlp/yt-dlp\">yt-dlp</a> nor <a href="
@@ -1124,43 +1166,7 @@ msgstr ""
 "Baik <a href=\"https://github.com/yt-dlp/yt-dlp\">yt-dlp</a> maupun <a href="
 "\"https://github.com/ytdl-org/youtube-dl\">youtube-dl</a> telah ditemukan."
 
-#: src/Playlist/Playlist.qml:469
-#, fuzzy
-#| msgctxt "@label:listbox"
-#| msgid "Playlist style"
-msgctxt "@placeholder"
-msgid "playlist name"
-msgstr "Gaya playlist"
-
-#: src/Playlist/Playlist.qml:557 src/Playlist/PlaylistItemContextMenu.qml:114
-#, fuzzy
-#| msgctxt "@title:window"
-#| msgid "Select File"
-msgctxt "@action:inmenu"
-msgid "Select All"
-msgstr "Pilih File"
-
-#: src/Playlist/Playlist.qml:562 src/Playlist/PlaylistItemContextMenu.qml:119
-#, fuzzy
-#| msgctxt "@title:window"
-#| msgid "Select File"
-msgctxt "@action:inmenu"
-msgid "Deselect All"
-msgstr "Pilih File"
-
-#: src/Playlist/Playlist.qml:567 src/Playlist/PlaylistItemContextMenu.qml:124
-#, fuzzy
-#| msgid "Format selection"
-msgctxt "@action:inmenu"
-msgid "Invert Selection"
-msgstr "Pemilihan format"
-
-#: src/Playlist/Playlist.qml:574 src/Playlist/PlaylistItemContextMenu.qml:152
-msgctxt "@action:inmenu"
-msgid "Scroll to Playing Item"
-msgstr "Gulir ke Item Berputar"
-
-#: src/Playlist/Playlist.qml:660 src/Settings/VideoPage.qml:74
+#: src/Playlist/Playlist.qml:611 src/Settings/VideoPage.qml:74
 msgctxt "@title:window"
 msgid "Select file"
 msgstr "Pilih file"
@@ -1186,52 +1192,7 @@ msgctxt "@label sort"
 msgid "Sorting"
 msgstr "Urutkan"
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:98
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:358
-msgctxt "@action:inmenu"
-msgid "Filter"
-msgstr ""
-
 #: src/Playlist/PlaylistAdvancedSortWindow.qml:117
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:377
-msgctxt "@title:menu"
-msgid "Filter"
-msgstr ""
-
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:124
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:384
-msgctxt "@action:inmenu all"
-msgid "All"
-msgstr ""
-
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:135
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:395
-#, fuzzy
-#| msgctxt "@action:button"
-#| msgid "File"
-msgctxt "@action:inmenu file"
-msgid "File"
-msgstr "File"
-
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:146
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:406
-#, fuzzy
-#| msgctxt "@action:intoolbar"
-#| msgid "Audio"
-msgctxt "@action:inmenu audio"
-msgid "Audio"
-msgstr "Audio"
-
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:157
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:417
-#, fuzzy
-#| msgctxt "@action:inmenu"
-#| msgid "Video"
-msgctxt "@action:inmenu video"
-msgid "Video"
-msgstr "Video"
-
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:204
 #, fuzzy
 #| msgctxt "@action:button"
 #| msgid "Name, ascending"
@@ -1239,7 +1200,7 @@ msgctxt "@action:inmenu"
 msgid "Ascending"
 msgstr "Nama, menaik"
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:217
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:130
 #, fuzzy
 #| msgctxt "@action:button"
 #| msgid "Name, ascending"
@@ -1247,17 +1208,17 @@ msgctxt "@action:inmenu"
 msgid "Descending"
 msgstr "Nama, menaik"
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:333
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:234
 msgctxt "@label group"
 msgid "Grouping"
 msgstr ""
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:432
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:247
 msgctxt "@action:inmenu"
 msgid "Show Sections"
 msgstr ""
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:442
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:257
 msgctxt "@info:tooltip"
 msgid ""
 "Show/Hide section labels in the playlist view. <br>If the playlist is not "
@@ -1265,7 +1226,7 @@ msgid ""
 "might not be unique."
 msgstr ""
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:553
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:356
 #, fuzzy
 #| msgctxt "@action:button"
 #| msgid "Add New Folder"
@@ -1273,17 +1234,56 @@ msgctxt "@action:inmenu add new line button"
 msgid "Add New Line"
 msgstr "Tambahkan Folder Baru"
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:768
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:405
+msgctxt "@action:inmenu"
+msgid "Filter"
+msgstr ""
+
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:424
+msgctxt "@title:menu"
+msgid "Filter"
+msgstr ""
+
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:431
+msgctxt "@action:inmenu all"
+msgid "All"
+msgstr ""
+
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:441
+#, fuzzy
+#| msgctxt "@action:button"
+#| msgid "File"
+msgctxt "@action:inmenu file"
+msgid "File"
+msgstr "File"
+
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:451
+#, fuzzy
+#| msgctxt "@action:intoolbar"
+#| msgid "Audio"
+msgctxt "@action:inmenu audio"
+msgid "Audio"
+msgstr "Audio"
+
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:461
+#, fuzzy
+#| msgctxt "@action:inmenu"
+#| msgid "Video"
+msgctxt "@action:inmenu video"
+msgid "Video"
+msgstr "Video"
+
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:637
 msgctxt "@info:tooltip show blank"
 msgid "Property is hidden if empty or not unique."
 msgstr ""
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:770
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:639
 msgctxt "@info:tooltip hide blank"
 msgid "Property is shown, if empty a placeholder will be shown."
 msgstr ""
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:775
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:644
 #, fuzzy
 #| msgctxt "@action:button"
 #| msgid "Duration, ascending"
@@ -1291,7 +1291,7 @@ msgctxt "@info:tooltip group order"
 msgid "Sort ascending"
 msgstr "Durasi, menaik"
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:777
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:646
 #, fuzzy
 #| msgctxt "@action:button"
 #| msgid "Duration, descending"
@@ -1299,27 +1299,27 @@ msgctxt "@info:tooltip group order"
 msgid "Sort descending"
 msgstr "Durasi, menurun"
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:779
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:648
 msgctxt "@info:tooltip group order"
 msgid "Same as primary sort order"
 msgstr ""
 
-#: src/Playlist/PlaylistItemContextMenu.qml:25
+#: src/Playlist/PlaylistItemContextMenu.qml:26
 msgctxt "@action:inmenu"
 msgid "Open Containing Folder"
 msgstr "Buka Folder Konten"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:32
+#: src/Playlist/PlaylistItemContextMenu.qml:33
 msgctxt "@action:inmenu"
 msgid "Open in Browser"
 msgstr "Buka di Browser"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:44
+#: src/Playlist/PlaylistItemContextMenu.qml:45
 msgctxt "@action:inmenu"
 msgid "Open in Thumbnail Generator"
 msgstr ""
 
-#: src/Playlist/PlaylistItemContextMenu.qml:63
+#: src/Playlist/PlaylistItemContextMenu.qml:64
 #, fuzzy
 #| msgctxt "@action:inmenu"
 #| msgid "Open in Browser"
@@ -1327,39 +1327,65 @@ msgctxt "@action:inmenu %1 is 'MediaInfo' (app name)"
 msgid "Open in %1"
 msgstr "Buka di Browser"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:76
+#: src/Playlist/PlaylistItemContextMenu.qml:77
 msgctxt "@action:inmenu"
 msgid "Copy Name"
 msgstr "Salin Nama"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:83
+#: src/Playlist/PlaylistItemContextMenu.qml:84
 msgctxt "@action:inmenu"
 msgid "Copy Path"
 msgstr "Salin Alur"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:84
+#: src/Playlist/PlaylistItemContextMenu.qml:85
 msgctxt "@action:inmenu"
 msgid "Copy URL"
 msgstr "Salin URL"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:92
+#: src/Playlist/PlaylistItemContextMenu.qml:93
 msgctxt "@action:inmenu"
 msgid "Update metadata"
 msgstr ""
 
-#: src/Playlist/PlaylistItemContextMenu.qml:100
+#: src/Playlist/PlaylistItemContextMenu.qml:101
 msgctxt "@info:tooltip"
 msgid ""
 "Update metadata in the database with metadata inside the file.\n"
 "Metadata is stored in the database for faster retrieval."
 msgstr ""
 
-#: src/Playlist/PlaylistItemContextMenu.qml:131
+#: src/Playlist/PlaylistItemContextMenu.qml:115
+#: src/Playlist/PlaylistView.qml:78
+#, fuzzy
+#| msgctxt "@title:window"
+#| msgid "Select File"
+msgctxt "@action:inmenu"
+msgid "Select All"
+msgstr "Pilih File"
+
+#: src/Playlist/PlaylistItemContextMenu.qml:120
+#: src/Playlist/PlaylistView.qml:83
+#, fuzzy
+#| msgctxt "@title:window"
+#| msgid "Select File"
+msgctxt "@action:inmenu"
+msgid "Deselect All"
+msgstr "Pilih File"
+
+#: src/Playlist/PlaylistItemContextMenu.qml:125
+#: src/Playlist/PlaylistView.qml:88
+#, fuzzy
+#| msgid "Format selection"
+msgctxt "@action:inmenu"
+msgid "Invert Selection"
+msgstr "Pemilihan format"
+
+#: src/Playlist/PlaylistItemContextMenu.qml:132
 msgctxt "@action:inmenu"
 msgid "Remove from Playlist"
 msgstr "Singkirkan dari Playlist"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:138
+#: src/Playlist/PlaylistItemContextMenu.qml:139
 #, fuzzy
 #| msgctxt "@action:inmenu"
 #| msgid "Remove from Playlist"
@@ -1367,18 +1393,24 @@ msgctxt "@action:inmenu"
 msgid "Remove Selected from Playlist"
 msgstr "Singkirkan dari Playlist"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:145
-#: src/Playlist/PlaylistTabDelegate.qml:306
+#: src/Playlist/PlaylistItemContextMenu.qml:146
+#: src/Playlist/PlaylistTabDelegate.qml:303
 msgctxt "@action:inmenu"
 msgid "Rename"
 msgstr "Ubah nama"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:164
+#: src/Playlist/PlaylistItemContextMenu.qml:153
+#: src/Playlist/PlaylistView.qml:95
+msgctxt "@action:inmenu"
+msgid "Scroll to Playing Item"
+msgstr "Gulir ke Item Berputar"
+
+#: src/Playlist/PlaylistItemContextMenu.qml:162
 msgctxt "@action:inmenu"
 msgid "Move File to Trash"
 msgstr "Pindahkan File ke Tong Sampah"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:171
+#: src/Playlist/PlaylistItemContextMenu.qml:169
 #, fuzzy
 #| msgctxt "@action:inmenu"
 #| msgid "Move File to Trash"
@@ -1386,13 +1418,13 @@ msgctxt "@action:inmenu"
 msgid "Move Selected Files to Trash"
 msgstr "Pindahkan File ke Tong Sampah"
 
-#: src/Playlist/playlistsmanager.cpp:213
+#: src/Playlist/playlistsmanager.cpp:215
 #, kde-format
 msgctxt "@info:tooltip; %1 playlist with same name"
 msgid "Playlists with same name is not allowed: %1"
 msgstr ""
 
-#: src/Playlist/playlistsortproxymodel.cpp:32
+#: src/Playlist/playlistsortproxymodel.cpp:33
 #, fuzzy, kde-format
 #| msgctxt "@info:tooltip"
 #| msgid "Volume: %1"
@@ -1400,7 +1432,7 @@ msgctxt "@label:button file name"
 msgid "File Name"
 msgstr "Volume: %1"
 
-#: src/Playlist/playlistsortproxymodel.cpp:38
+#: src/Playlist/playlistsortproxymodel.cpp:39
 #, fuzzy, kde-format
 #| msgctxt "@label:slider"
 #| msgid "Saturation"
@@ -1408,13 +1440,13 @@ msgctxt "@label:button duration"
 msgid "Duration"
 msgstr "Saturasi"
 
-#: src/Playlist/playlistsortproxymodel.cpp:44
+#: src/Playlist/playlistsortproxymodel.cpp:45
 #, kde-format
 msgctxt "@label:button date"
 msgid "Date"
 msgstr ""
 
-#: src/Playlist/playlistsortproxymodel.cpp:50
+#: src/Playlist/playlistsortproxymodel.cpp:51
 #, fuzzy, kde-format
 #| msgctxt "@action:inmenu"
 #| msgid "File"
@@ -1422,13 +1454,13 @@ msgctxt "@label:button file size"
 msgid "File Size"
 msgstr "File"
 
-#: src/Playlist/playlistsortproxymodel.cpp:56
+#: src/Playlist/playlistsortproxymodel.cpp:57
 #, kde-format
 msgctxt "@label:button title"
 msgid "Title"
 msgstr ""
 
-#: src/Playlist/playlistsortproxymodel.cpp:62
+#: src/Playlist/playlistsortproxymodel.cpp:63
 #, fuzzy, kde-format
 #| msgctxt "@title:menu"
 #| msgid "&Track"
@@ -1436,19 +1468,19 @@ msgctxt "@label:button, as in 'Track no on a Audio CD', not 'subtitle track'"
 msgid "Track No"
 msgstr "&Trek"
 
-#: src/Playlist/playlistsortproxymodel.cpp:68
+#: src/Playlist/playlistsortproxymodel.cpp:69
 #, kde-format
 msgctxt "@label:button sample rate"
 msgid "Sample Rate"
 msgstr ""
 
-#: src/Playlist/playlistsortproxymodel.cpp:74
+#: src/Playlist/playlistsortproxymodel.cpp:75
 #, kde-format
 msgctxt "@label:button bitrate"
 msgid "Bitrate"
 msgstr ""
 
-#: src/Playlist/playlistsortproxymodel.cpp:81
+#: src/Playlist/playlistsortproxymodel.cpp:82
 #, fuzzy, kde-format
 #| msgctxt "@action:inmenu"
 #| msgid "Folder"
@@ -1456,7 +1488,7 @@ msgctxt "@label:button folder"
 msgid "Folder"
 msgstr "Folder"
 
-#: src/Playlist/playlistsortproxymodel.cpp:88
+#: src/Playlist/playlistsortproxymodel.cpp:89
 #, fuzzy, kde-format
 #| msgctxt "@label"
 #| msgid "Type"
@@ -1464,61 +1496,61 @@ msgctxt "@label:button file type"
 msgid "Type"
 msgstr "Ketik"
 
-#: src/Playlist/playlistsortproxymodel.cpp:95
+#: src/Playlist/playlistsortproxymodel.cpp:96
 #, kde-format
 msgctxt "@label:button file extension"
 msgid "Extension"
 msgstr ""
 
-#: src/Playlist/playlistsortproxymodel.cpp:102
+#: src/Playlist/playlistsortproxymodel.cpp:103
 #, kde-format
 msgctxt "@label:button disc no"
 msgid "Disc No"
 msgstr ""
 
-#: src/Playlist/playlistsortproxymodel.cpp:109
+#: src/Playlist/playlistsortproxymodel.cpp:110
 #, kde-format
 msgctxt "@label:button release year"
 msgid "Release Year"
 msgstr ""
 
-#: src/Playlist/playlistsortproxymodel.cpp:116
+#: src/Playlist/playlistsortproxymodel.cpp:117
 #, kde-format
 msgctxt "@label:button genre"
 msgid "Genre"
 msgstr ""
 
-#: src/Playlist/playlistsortproxymodel.cpp:123
+#: src/Playlist/playlistsortproxymodel.cpp:124
 #, kde-format
 msgctxt "@label:button album"
 msgid "Album"
 msgstr ""
 
-#: src/Playlist/playlistsortproxymodel.cpp:130
+#: src/Playlist/playlistsortproxymodel.cpp:131
 #, kde-format
 msgctxt "@label:button artist"
 msgid "Artist"
 msgstr ""
 
-#: src/Playlist/playlistsortproxymodel.cpp:137
+#: src/Playlist/playlistsortproxymodel.cpp:138
 #, kde-format
 msgctxt "@label:button album artist"
 msgid "Album Artist"
 msgstr ""
 
-#: src/Playlist/playlistsortproxymodel.cpp:144
+#: src/Playlist/playlistsortproxymodel.cpp:145
 #, kde-format
 msgctxt "@label:button composer"
 msgid "Composer"
 msgstr ""
 
-#: src/Playlist/playlistsortproxymodel.cpp:151
+#: src/Playlist/playlistsortproxymodel.cpp:152
 #, kde-format
 msgctxt "@label:button lyricist"
 msgid "Lyricist"
 msgstr ""
 
-#: src/Playlist/playlistsortproxymodel.cpp:158
+#: src/Playlist/playlistsortproxymodel.cpp:159
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Audio Cycle Up"
@@ -1526,13 +1558,13 @@ msgctxt "@label:button audio codec"
 msgid "Audio Codec"
 msgstr "Siklus Audio Naik"
 
-#: src/Playlist/playlistsortproxymodel.cpp:165
+#: src/Playlist/playlistsortproxymodel.cpp:166
 #, kde-format
 msgctxt "@label:button framerate"
 msgid "Framerate"
 msgstr ""
 
-#: src/Playlist/playlistsortproxymodel.cpp:172
+#: src/Playlist/playlistsortproxymodel.cpp:173
 #, fuzzy, kde-format
 #| msgctxt "@action:inmenu"
 #| msgid "Video"
@@ -1540,7 +1572,7 @@ msgctxt "@label:button video codec"
 msgid "Video Codec"
 msgstr "Video"
 
-#: src/Playlist/playlistsortproxymodel.cpp:179
+#: src/Playlist/playlistsortproxymodel.cpp:180
 #, fuzzy, kde-format
 #| msgctxt "@label:slider"
 #| msgid "Saturation"
@@ -1548,7 +1580,7 @@ msgctxt "@label:button video orientation"
 msgid "Orientation"
 msgstr "Saturasi"
 
-#: src/Playlist/playlistsortproxymodel.cpp:186
+#: src/Playlist/playlistsortproxymodel.cpp:187
 #, fuzzy, kde-format
 #| msgctxt "@label:slider"
 #| msgid "Saturation"
@@ -1556,55 +1588,61 @@ msgctxt "@label:button resolution"
 msgid "Resolution"
 msgstr "Saturasi"
 
-#: src/Playlist/playlistsortproxymodel.cpp:339
+#: src/Playlist/playlistsortproxymodel.cpp:194
+#, kde-format
+msgctxt "@label:button manual sorting"
+msgid "Manual"
+msgstr ""
+
+#: src/Playlist/playlistsortproxymodel.cpp:346
 #, kde-format
 msgctxt "@label:button put new line"
 msgid "New Line"
 msgstr ""
 
-#: src/Playlist/playlistsortproxymodel.cpp:527
+#: src/Playlist/playlistsortproxymodel.cpp:555
 #, kde-format
 msgctxt "@title:group"
 msgid "No Genre"
 msgstr ""
 
-#: src/Playlist/playlistsortproxymodel.cpp:528
+#: src/Playlist/playlistsortproxymodel.cpp:556
 #, kde-format
 msgctxt "@title:group"
 msgid "No Album"
 msgstr ""
 
-#: src/Playlist/playlistsortproxymodel.cpp:529
+#: src/Playlist/playlistsortproxymodel.cpp:557
 #, kde-format
 msgctxt "@title:group"
 msgid "No Artist"
 msgstr ""
 
-#: src/Playlist/playlistsortproxymodel.cpp:530
+#: src/Playlist/playlistsortproxymodel.cpp:558
 #, kde-format
 msgctxt "@title:group"
 msgid "No Album Artist"
 msgstr ""
 
-#: src/Playlist/playlistsortproxymodel.cpp:531
+#: src/Playlist/playlistsortproxymodel.cpp:559
 #, kde-format
 msgctxt "@title:group"
 msgid "No Composer"
 msgstr ""
 
-#: src/Playlist/playlistsortproxymodel.cpp:532
+#: src/Playlist/playlistsortproxymodel.cpp:560
 #, kde-format
 msgctxt "@title:group"
 msgid "No Lyricist"
 msgstr ""
 
-#: src/Playlist/playlistsortproxymodel.cpp:533
+#: src/Playlist/playlistsortproxymodel.cpp:561
 #, kde-format
 msgctxt "@title:group"
 msgid "No Release Year"
 msgstr ""
 
-#: src/Playlist/playlistsortproxymodel.cpp:534
+#: src/Playlist/playlistsortproxymodel.cpp:562
 #, fuzzy, kde-format
 #| msgctxt "@action:inmenu"
 #| msgid "Video"
@@ -1612,7 +1650,7 @@ msgctxt "@title:group"
 msgid "Not a Video"
 msgstr "Video"
 
-#: src/Playlist/playlistsortproxymodel.cpp:535
+#: src/Playlist/playlistsortproxymodel.cpp:563
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Audio Cycle Up"
@@ -1620,7 +1658,7 @@ msgctxt "@title:group"
 msgid "No Audio Codec"
 msgstr "Siklus Audio Naik"
 
-#: src/Playlist/playlistsortproxymodel.cpp:536
+#: src/Playlist/playlistsortproxymodel.cpp:564
 #, fuzzy, kde-format
 #| msgctxt "@action:inmenu"
 #| msgid "Video"
@@ -1628,13 +1666,13 @@ msgctxt "@title:group"
 msgid "No Video Codec"
 msgstr "Video"
 
-#: src/Playlist/playlistsortproxymodel.cpp:559
+#: src/Playlist/playlistsortproxymodel.cpp:587
 #, kde-format
 msgctxt "@title:group disc"
 msgid "Disc"
 msgstr ""
 
-#: src/Playlist/playlistsortproxymodel.cpp:614
+#: src/Playlist/playlistsortproxymodel.cpp:642
 #, fuzzy, kde-format
 #| msgctxt "@action:inmenu"
 #| msgid "Video"
@@ -1642,7 +1680,7 @@ msgctxt "@title:group"
 msgid "Video File"
 msgstr "Video"
 
-#: src/Playlist/playlistsortproxymodel.cpp:617
+#: src/Playlist/playlistsortproxymodel.cpp:645
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Audio Cycle Up"
@@ -1650,19 +1688,19 @@ msgctxt "@title:group"
 msgid "Audio File"
 msgstr "Siklus Audio Naik"
 
-#: src/Playlist/playlistsortproxymodel.cpp:641
+#: src/Playlist/playlistsortproxymodel.cpp:669
 #, kde-format
 msgctxt "@title:group"
 msgid "Landscape"
 msgstr ""
 
-#: src/Playlist/playlistsortproxymodel.cpp:645
+#: src/Playlist/playlistsortproxymodel.cpp:673
 #, kde-format
 msgctxt "@title:group"
 msgid "Portrait"
 msgstr ""
 
-#: src/Playlist/playlistsortproxymodel.cpp:649
+#: src/Playlist/playlistsortproxymodel.cpp:677
 #, kde-format
 msgctxt "@title:group"
 msgid "Square"
@@ -1681,12 +1719,17 @@ msgctxt "@info:tooltip"
 msgid "Click and hold"
 msgstr ""
 
-#: src/Playlist/PlaylistTabDelegate.qml:312
+#: src/Playlist/PlaylistTabDelegate.qml:309
+msgctxt "@action:inmenu"
+msgid "Clone"
+msgstr ""
+
+#: src/Playlist/PlaylistTabDelegate.qml:315
 msgctxt "@action:inmenu"
 msgid "Remove"
 msgstr ""
 
-#: src/qml/Actions.qml:192
+#: src/qml/Actions.qml:194
 #, fuzzy
 #| msgctxt ""
 #| "osd message when trying to open subtile selection dialog while no file is "
@@ -1698,12 +1741,12 @@ msgctxt ""
 msgid "Can’t load subtitle when no file is open"
 msgstr "Tidak bisa memuat subtitel ketika tidak ada file yang dibuka"
 
-#: src/qml/Actions.qml:211 src/qml/Actions.qml:217 src/qml/Actions.qml:222
+#: src/qml/Actions.qml:213 src/qml/Actions.qml:219 src/qml/Actions.qml:224
 msgctxt "@info:tooltip"
 msgid "Playback speed: %1"
 msgstr "Kecepatan pemutaran: %1"
 
-#: src/qml/Actions.qml:324
+#: src/qml/Actions.qml:326
 #, fuzzy
 #| msgctxt "@info:tooltip"
 #| msgid "Loop start: %1"
@@ -1711,82 +1754,82 @@ msgctxt "@info:tooltip; %1 is the timestamp where the loop starts"
 msgid "Loop start: %1"
 msgstr "Awal putaran: %1"
 
-#: src/qml/Actions.qml:333
+#: src/qml/Actions.qml:335
 msgctxt "@info:tooltip, use en dash for the range"
 msgid "Loop: %1–%2"
 msgstr "Pengulangan: %1–%2"
 
-#: src/qml/Actions.qml:341
+#: src/qml/Actions.qml:343
 msgctxt "@info:tooltip"
 msgid "Loop cleared"
 msgstr "Putaran dibersihkan"
 
-#: src/qml/Actions.qml:362
+#: src/qml/Actions.qml:364
 msgctxt "@info:tooltip"
 msgid "Subtitles off"
 msgstr "Subtitel off"
 
-#: src/qml/Actions.qml:362
+#: src/qml/Actions.qml:364
 msgctxt "@info:tooltip"
 msgid "Subtitles on"
 msgstr "Subtitel nyala"
 
-#: src/qml/Actions.qml:378 src/qml/Actions.qml:385
+#: src/qml/Actions.qml:380 src/qml/Actions.qml:387
 msgctxt "@info:tooltip"
 msgid "Subtitle scale: %1"
 msgstr "Skala subtitel: %1"
 
-#: src/qml/Actions.qml:400
+#: src/qml/Actions.qml:402
 msgctxt "@info:tooltip"
 msgid "Deinterlace: %1"
 msgstr "Deinterlace: %1"
 
-#: src/qml/Actions.qml:466 src/qml/Actions.qml:473
+#: src/qml/Actions.qml:476 src/qml/Actions.qml:483
 msgctxt "@info:tooltip"
 msgid "Zoom: %1"
 msgstr "Zoom: %1"
 
-#: src/qml/Actions.qml:479
+#: src/qml/Actions.qml:489
 msgctxt "@info:tooltip"
 msgid "Zoom: 0"
 msgstr "Zoom: 0"
 
-#: src/qml/Actions.qml:486 src/qml/Actions.qml:493
+#: src/qml/Actions.qml:496 src/qml/Actions.qml:503
 msgctxt "@info:tooltip"
 msgid "Contrast: %1"
 msgstr "Kontras: %1"
 
-#: src/qml/Actions.qml:499
+#: src/qml/Actions.qml:509
 msgctxt "@info:tooltip"
 msgid "Contrast: 0"
 msgstr "Kontras: 0"
 
-#: src/qml/Actions.qml:506 src/qml/Actions.qml:513
+#: src/qml/Actions.qml:516 src/qml/Actions.qml:523
 msgctxt "@info:tooltip"
 msgid "Brightness: %1"
 msgstr "Kecerahan: %1"
 
-#: src/qml/Actions.qml:519
+#: src/qml/Actions.qml:529
 msgctxt "@info:tooltip"
 msgid "Brightness: 0"
 msgstr "Kecerahan: 0"
 
-#: src/qml/Actions.qml:526 src/qml/Actions.qml:533
+#: src/qml/Actions.qml:536 src/qml/Actions.qml:543
 msgctxt "@info:tooltip"
 msgid "Gamma: %1"
 msgstr "Gamma: %1"
 
-#: src/qml/Actions.qml:539
+#: src/qml/Actions.qml:549
 msgctxt "@info:tooltip"
 msgid "Gamma: 0"
 msgstr "Gamma: 0"
 
-#: src/qml/Actions.qml:546 src/qml/Actions.qml:553
+#: src/qml/Actions.qml:556 src/qml/Actions.qml:563
 msgctxt "@info:tooltip"
 msgid "Saturation: %1"
 msgstr "Saturasi: %1"
 
-#: src/qml/Actions.qml:559
+#: src/qml/Actions.qml:569
 msgctxt "@info:tooltip"
 msgid "Saturation: 0"
 msgstr "Saturasi: 0"
@@ -1950,12 +1993,12 @@ msgctxt "@action:intoolbar"
 msgid "Audio"
 msgstr "Audio"
 
-#: src/qml/HProgressBar.qml:331
+#: src/qml/HProgressBar.qml:373
 msgctxt "@action:inmenu"
 msgid "Skip Chapters"
 msgstr "Lewati Bab"
 
-#: src/qml/HProgressBar.qml:339
+#: src/qml/HProgressBar.qml:381
 msgctxt "@info:tooltip"
 msgid ""
 "Automatically skips chapters containing certain words/characters.\n"
@@ -3703,19 +3746,19 @@ msgstr ""
 "Izinkan penimpaan secara sementara pengaturan pemilihan format ytdl. Akan "
 "menimpa jika pengaturan telah diubah melalui GUI"
 
-#: src/Utilities/osdutils.cpp:77
+#: src/Utilities/osdutils.cpp:78
 #, kde-format
 msgctxt "@option:check"
 msgid "AB loop"
 msgstr ""
 
-#: src/Utilities/osdutils.cpp:78
+#: src/Utilities/osdutils.cpp:79
 #, kde-format
 msgctxt "@option:check"
 msgid "Image adjustments (contrast, brightness, gamma and saturation)"
 msgstr ""
 
-#: src/Utilities/osdutils.cpp:79
+#: src/Utilities/osdutils.cpp:80
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Playback Speed Increase"
@@ -3723,7 +3766,7 @@ msgctxt "@option:check"
 msgid "Playback speed change"
 msgstr "Tambahi Kecepatan Pemutaran"
 
-#: src/Utilities/osdutils.cpp:80
+#: src/Utilities/osdutils.cpp:81
 #, fuzzy, kde-format
 #| msgctxt "@info:tooltip"
 #| msgid "Play next file"
@@ -3731,7 +3774,13 @@ msgctxt "@option:check"
 msgid "Playing new file"
 msgstr "Putar file selanjutnya"
 
-#: src/Utilities/osdutils.cpp:81
+#: src/Utilities/osdutils.cpp:82
+#, kde-format
+msgctxt "@option:check"
+msgid "On seek"
+msgstr ""
+
+#: src/Utilities/osdutils.cpp:83
 #, fuzzy, kde-format
 #| msgctxt "@option:check"
 #| msgid "Skip chapters"
@@ -3739,7 +3788,7 @@ msgctxt "@option:check"
 msgid "Skip chapter"
 msgstr "Lewati bab-bab"
 
-#: src/Utilities/osdutils.cpp:82
+#: src/Utilities/osdutils.cpp:84
 #, fuzzy, kde-format
 #| msgctxt "@info:tooltip"
 #| msgid "Subtitle scale: %1"
@@ -3747,7 +3796,7 @@ msgctxt "@option:check"
 msgid "Subtitle scale change"
 msgstr "Skala subtitel: %1"
 
-#: src/Utilities/osdutils.cpp:83
+#: src/Utilities/osdutils.cpp:85
 #, fuzzy, kde-format
 #| msgctxt "@info:tooltip"
 #| msgid "Subtitle timing: %1 seconds"
@@ -3755,7 +3804,7 @@ msgctxt "@option:check"
 msgid "Subtitle timing change"
 msgstr "Perwaktuan subtitel: %1 detik"
 
-#: src/Utilities/osdutils.cpp:84
+#: src/Utilities/osdutils.cpp:86
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Screenshot"
@@ -3763,7 +3812,7 @@ msgctxt "@option:check"
 msgid "Taking screenshot"
 msgstr "Jepretan layar"
 
-#: src/Utilities/osdutils.cpp:85
+#: src/Utilities/osdutils.cpp:87
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Toggle Deinterlacing"
@@ -3771,7 +3820,7 @@ msgctxt "@option:check"
 msgid "Toggle deinterlace"
 msgstr "Jungkit Deinterlacing"
 
-#: src/Utilities/osdutils.cpp:86
+#: src/Utilities/osdutils.cpp:88
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Subtitles"
@@ -3779,7 +3828,7 @@ msgctxt "@option:check"
 msgid "Toggle subtitle"
 msgstr "Subtitel"
 
-#: src/Utilities/osdutils.cpp:87
+#: src/Utilities/osdutils.cpp:89
 #, fuzzy, kde-format
 #| msgctxt "@info:tooltip"
 #| msgid "Save changes"
@@ -3787,7 +3836,7 @@ msgctxt "@option:check"
 msgid "Track change"
 msgstr "Simpan perubahan"
 
-#: src/Utilities/osdutils.cpp:88
+#: src/Utilities/osdutils.cpp:90
 #, fuzzy, kde-format
 #| msgctxt "@action"
 #| msgid "Volume Down"

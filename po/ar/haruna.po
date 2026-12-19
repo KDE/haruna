@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: haruna\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-25 01:24+0000\n"
+"POT-Creation-Date: 2026-12-19 00:58+0000\n"
 "PO-Revision-Date: 2026-11-18 12:54+0400\n"
 "Last-Translator: Zayed Al-Saidi <zayed.alsaidi@gmail.com>\n"
 "Language-Team: ar\n"
@@ -28,38 +28,38 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "zayed.alsaidi@gmail.com"
 
-#: src/application.cpp:183
+#: src/application.cpp:184
 #, kde-format
 msgctxt "application title/display name"
 msgid "Haruna"
 msgstr "هارونا"
 
-#: src/application.cpp:185
+#: src/application.cpp:186
 #, kde-format
 msgctxt "@title"
 msgid "Media player"
 msgstr "مشغل وسائط"
 
-#: src/application.cpp:187
+#: src/application.cpp:188
 #, kde-format
 msgctxt ""
 "copyright statement, use copyright symbol and en dash for the year range"
 msgid "© 2019–2025"
 msgstr "© 2019-2025"
 
-#: src/application.cpp:193
+#: src/application.cpp:196
 #, kde-format
 msgctxt "@info:credit"
 msgid "George Florea Bănuș"
 msgstr "جورج فلوريا بونوي"
 
-#: src/application.cpp:194
+#: src/application.cpp:197
 #, kde-format
 msgctxt "@info:credit"
 msgid "Developer"
 msgstr "مطوّر"
 
-#: src/application.cpp:221
+#: src/application.cpp:224
 #, kde-format
 msgid "Feature-rich command-line audio/video downloader"
 msgstr "أداة تنزيل الصوت والفيديو الغنية بالميزات عبر سطر الأوامر"
@@ -480,148 +480,168 @@ msgstr "قائمة التشغيل"
 #: src/models/actionsmodel.cpp:544
 #, kde-format
 msgctxt "@action"
+msgid "Focus Playlist Search Field"
+msgstr ""
+
+#: src/models/actionsmodel.cpp:548
+#, fuzzy, kde-format
+#| msgctxt "@info:tooltip; %1 playlist with same name"
+#| msgid "Playlists with same name is not allowed: %1"
+msgctxt "@action"
+msgid "Playlist will be opened if it is closed"
+msgstr "القوائم ذات نفس الاسم غير مسموح بها: %1"
+
+#: src/models/actionsmodel.cpp:552
+#, kde-format
+msgctxt "@action"
 msgid "Toggle Transcript Panel"
 msgstr "تشغيل/إيقاف لوحة الترجمة"
 
-#: src/models/actionsmodel.cpp:552
+#: src/models/actionsmodel.cpp:560
+#, kde-format
+msgctxt "@action"
+msgid "Toggle Chapters Popup"
+msgstr ""
+
+#: src/models/actionsmodel.cpp:568
 #, kde-format
 msgctxt "@action"
 msgid "Move Video Left"
 msgstr "حرك الفيديو لليسار"
 
-#: src/models/actionsmodel.cpp:560
+#: src/models/actionsmodel.cpp:576
 #, kde-format
 msgctxt "@action"
 msgid "Move Video Right"
 msgstr "حرك الفيديو لليمين"
 
-#: src/models/actionsmodel.cpp:568
+#: src/models/actionsmodel.cpp:584
 #, kde-format
 msgctxt "@action"
 msgid "Move Video Up"
 msgstr "حرك الفيديو للأعلى"
 
-#: src/models/actionsmodel.cpp:576
+#: src/models/actionsmodel.cpp:592
 #, kde-format
 msgctxt "@action"
 msgid "Move Video Down"
 msgstr "حرك الفيديو للأسفل"
 
-#: src/models/actionsmodel.cpp:584
+#: src/models/actionsmodel.cpp:600
 #, kde-format
 msgctxt "@action"
 msgid "Rotate clockwise"
 msgstr "أدر باتجاه عقارب الساعة"
 
-#: src/models/actionsmodel.cpp:592
+#: src/models/actionsmodel.cpp:608
 #, kde-format
 msgctxt "@action"
 msgid "Rotate counter clockwise"
 msgstr "أدر بعكس اتجاه عقارب الساعة"
 
-#: src/models/actionsmodel.cpp:600
+#: src/models/actionsmodel.cpp:616
 #, kde-format
 msgctxt "@action"
 msgid "Volume Up"
 msgstr "ارفع الصوت"
 
-#: src/models/actionsmodel.cpp:608
+#: src/models/actionsmodel.cpp:624
 #, kde-format
 msgctxt "@action"
 msgid "Volume Down"
 msgstr "اخفِض الصوت"
 
-#: src/models/actionsmodel.cpp:616
+#: src/models/actionsmodel.cpp:632
 #, kde-format
 msgctxt "@action"
 msgid "Zoom In"
 msgstr "قرّب"
 
-#: src/models/actionsmodel.cpp:624
+#: src/models/actionsmodel.cpp:640
 #, kde-format
 msgctxt "@action"
 msgid "Zoom Out"
 msgstr "بعّد"
 
-#: src/models/actionsmodel.cpp:632
+#: src/models/actionsmodel.cpp:648
 #, kde-format
 msgctxt "@action"
 msgid "Reset Zoom"
 msgstr "صفّر مستوى التّكبير"
 
-#: src/models/actionsmodel.cpp:640
+#: src/models/actionsmodel.cpp:656
 #, kde-format
 msgctxt "@action"
 msgid "Increase Contrast"
 msgstr "زد التباين"
 
-#: src/models/actionsmodel.cpp:648
+#: src/models/actionsmodel.cpp:664
 #, kde-format
 msgctxt "@action"
 msgid "Decrease Contrast"
 msgstr "انقص التباين"
 
-#: src/models/actionsmodel.cpp:656
+#: src/models/actionsmodel.cpp:672
 #, kde-format
 msgctxt "@action"
 msgid "Reset Contrast"
 msgstr "صفّر التباين"
 
-#: src/models/actionsmodel.cpp:664
+#: src/models/actionsmodel.cpp:680
 #, kde-format
 msgctxt "@action"
 msgid "Increase Brightness"
 msgstr "زِد السطوع"
 
-#: src/models/actionsmodel.cpp:672
+#: src/models/actionsmodel.cpp:688
 #, kde-format
 msgctxt "@action"
 msgid "Decrease Brightness"
 msgstr "انقص السطوع"
 
-#: src/models/actionsmodel.cpp:680
+#: src/models/actionsmodel.cpp:696
 #, kde-format
 msgctxt "@action"
 msgid "Reset Brightness"
 msgstr "صفّر السطوع"
 
-#: src/models/actionsmodel.cpp:688
+#: src/models/actionsmodel.cpp:704
 #, kde-format
 msgctxt "@action"
 msgid "Increase Gamma"
 msgstr "زِد غاما"
 
-#: src/models/actionsmodel.cpp:696
+#: src/models/actionsmodel.cpp:712
 #, kde-format
 msgctxt "@action"
 msgid "Decrease Gamma"
 msgstr "أنقص غاما"
 
-#: src/models/actionsmodel.cpp:704
+#: src/models/actionsmodel.cpp:720
 #, kde-format
 msgctxt "@action"
 msgid "Reset Gamma"
 msgstr "صفّر غاما"
 
-#: src/models/actionsmodel.cpp:712
+#: src/models/actionsmodel.cpp:728
 #, kde-format
 msgctxt "@action"
 msgid "Increase Saturation"
 msgstr "زِد التّشبّع"
 
-#: src/models/actionsmodel.cpp:720
+#: src/models/actionsmodel.cpp:736
 #, kde-format
 msgctxt "@action"
 msgid "Decrease Saturation"
 msgstr "أنقص التّشبّع"
 
-#: src/models/actionsmodel.cpp:728
+#: src/models/actionsmodel.cpp:744
 #, kde-format
 msgctxt "@action"
 msgid "Reset Saturation"
 msgstr "صفّر التشبع"
 
-#: src/models/actionsmodel.cpp:879
+#: src/models/actionsmodel.cpp:895
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -631,7 +651,7 @@ msgstr ""
 "الاختصار المختار يتعارض مع اختصار إجراء <b>%1</b>. <br><br>هل تريد إعادة "
 "تعيين الاختصار؟"
 
-#: src/models/actionsmodel.cpp:885
+#: src/models/actionsmodel.cpp:901
 #, kde-format
 msgctxt "@action:button"
 msgid "Reassign"
@@ -703,78 +723,84 @@ msgctxt "@label meta modifier key"
 msgid "Meta"
 msgstr "Meta"
 
-#: src/mpv/mpvitem.cpp:82
+#: src/mpv/mpvitem.cpp:84
 #, kde-format
 msgid "Command line video player"
 msgstr "مشغل فيديو سطر الأوامر"
 
-#: src/mpv/mpvitem.cpp:89
+#: src/mpv/mpvitem.cpp:91
 #, kde-format
 msgid "Cross-platform solution to record, convert and stream audio and video"
 msgstr "حل متعدد الأنظمة لتسجيل وتحويل وبث الصوت والفيديو"
 
-#: src/mpv/mpvitem.cpp:323
+#: src/mpv/mpvitem.cpp:227
+#, kde-format
+msgctxt "@info:tooltip osd message shown on seek"
+msgid "%1 / %2"
+msgstr ""
+
+#: src/mpv/mpvitem.cpp:339
 #, kde-format
 msgctxt "@info:tooltip; %1 is a video title/filename"
 msgid "Could not play: %1"
 msgstr "لا يمكن تشغيل: %1"
 
-#: src/mpv/mpvitem.cpp:425
+#: src/mpv/mpvitem.cpp:441
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Volume: %1"
 msgstr "المستوى: %1"
 
-#: src/mpv/mpvitem.cpp:459
+#: src/mpv/mpvitem.cpp:475
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Subtitle timing: +%1 seconds"
 msgstr "توقيت الترجمة:  : +%1ث"
 
-#: src/mpv/mpvitem.cpp:461
+#: src/mpv/mpvitem.cpp:477
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Subtitle timing: %1 seconds"
 msgstr "توقيت الترجمة:  : %1ث"
 
-#: src/mpv/mpvitem.cpp:510
+#: src/mpv/mpvitem.cpp:526
 #, kde-format
 msgctxt "@info:tooltip; %1 is an absolute path"
 msgid "File doesn't exist: %1"
 msgstr "الملف غير موجود: %1"
 
-#: src/mpv/mpvitem.cpp:542
+#: src/mpv/mpvitem.cpp:558
 #, kde-format
 msgctxt "%1 current item number, %2 total items count, %3 item name"
 msgid "[%1/%2] %3"
 msgstr "[%1/%2] %3"
 
-#: src/mpv/mpvitem.cpp:555
+#: src/mpv/mpvitem.cpp:571
 #, kde-format
 msgctxt ""
 "@action The \"None\" subtitle track is used to clear/unset selected track"
 msgid "None"
 msgstr "لا يوجد"
 
-#: src/mpv/mpvitem.cpp:614
+#: src/mpv/mpvitem.cpp:630
 #, kde-format
 msgctxt "@info:tooltip osd"
 msgid "Screenshot failed"
 msgstr "فشل أخذ اللقطة"
 
-#: src/mpv/mpvitem.cpp:619
+#: src/mpv/mpvitem.cpp:635
 #, kde-format
 msgctxt "@info:tooltip osd"
 msgid "Screenshot taken"
 msgstr "أخذت لقطة شاشة"
 
-#: src/mpv/mpvitem.cpp:621
+#: src/mpv/mpvitem.cpp:637
 #, kde-format
 msgctxt "@info:tooltip osd; is a filename with path"
 msgid "Screenshot: %1"
 msgstr "لقطة شاشة: %1"
 
-#: src/mpv/mpvitem.cpp:660
+#: src/mpv/mpvitem.cpp:676
 #, kde-format
 msgctxt "Error message when video can't be decoded/played"
 msgid ""
@@ -784,13 +810,13 @@ msgstr ""
 "لم يكتشف أي مسار فيديو، وعلى الأرجح لا يمكن فك ترميز/تشغيل مسار الفيديو بسبب "
 "فقدان برامج الترميز"
 
-#: src/mpv/mpvitem.cpp:696
+#: src/mpv/mpvitem.cpp:712
 #, kde-format
 msgctxt "@info:tooltip osd"
 msgid "Skipped chapter: %1"
 msgstr "الفصل المُتخطى: %1"
 
-#: src/mpv/mpvitem.cpp:793
+#: src/mpv/mpvitem.cpp:827
 #, kde-format
 msgctxt ""
 "@info:tooltip; %1 is the track number, %2 is a string in the form: `track."
@@ -798,13 +824,13 @@ msgctxt ""
 msgid "Audio: %1 %2"
 msgstr "الصوت: %1 %2"
 
-#: src/mpv/mpvitem.cpp:804
+#: src/mpv/mpvitem.cpp:838
 #, kde-format
 msgctxt "@info:tooltip; osd message when no sub is selected"
 msgid "Subtitle: none"
 msgstr "الترجمة: لا توجد"
 
-#: src/mpv/mpvitem.cpp:810 src/mpv/mpvitem.cpp:827
+#: src/mpv/mpvitem.cpp:844 src/mpv/mpvitem.cpp:861
 #, kde-format
 msgctxt ""
 "@info:tooltip; %1 is the track number, %2 is a string in the form: `track."
@@ -812,158 +838,173 @@ msgctxt ""
 msgid "Subtitle: %1 %2"
 msgstr "الترجمة: %1 %2"
 
-#: src/mpv/mpvitem.cpp:821
+#: src/mpv/mpvitem.cpp:855
 #, kde-format
 msgctxt "@info:tooltip; osd message when no sub is selected"
 msgid "Secondary subtitle: none"
 msgstr "الترجمة الثانوية: لا يوجد"
 
-#: src/Playlist/Playlist.qml:118
+#: src/Playlist/Playlist.qml:99 src/Playlist/Playlist.qml:509
+msgctxt "@placeholder"
+msgid "playlist name"
+msgstr "اسم قائمة التشغيل"
+
+#: src/Playlist/Playlist.qml:100
+msgctxt "@action:button"
+msgid "Clone"
+msgstr ""
+
+#: src/Playlist/Playlist.qml:137
 msgctxt "@action:button"
 msgid "Add new playlist"
 msgstr "أضف قائمة تشغيل"
 
-#: src/Playlist/Playlist.qml:131
+#: src/Playlist/Playlist.qml:150
 msgctxt "@action:button"
 msgid "Search"
 msgstr "ابحث"
 
-#: src/Playlist/Playlist.qml:153
+#: src/Playlist/Playlist.qml:182
 msgctxt "@action:button"
 msgid "Add…"
 msgstr "أضف…"
 
-#: src/Playlist/Playlist.qml:159
+#: src/Playlist/Playlist.qml:188
 msgctxt "@action:button"
 msgid "Folder"
 msgstr "مجلد"
 
-#: src/Playlist/Playlist.qml:167
+#: src/Playlist/Playlist.qml:196
 msgctxt "@action:button"
 msgid "Files"
 msgstr "الملفات"
 
-#: src/Playlist/Playlist.qml:175
+#: src/Playlist/Playlist.qml:204
 msgctxt "@action:button"
 msgid "URL"
 msgstr "رابط"
 
-#: src/Playlist/Playlist.qml:185
+#: src/Playlist/Playlist.qml:214
 msgctxt "@action:button"
 msgid "Playlist"
 msgstr "قائمة التشغيل"
 
-#: src/Playlist/Playlist.qml:194
+#: src/Playlist/Playlist.qml:223
 msgctxt "@action:button"
 msgid "Sort"
 msgstr "افرز"
 
-#: src/Playlist/Playlist.qml:201
+#: src/Playlist/Playlist.qml:230
 msgctxt "@action:button"
 msgid "Ascending"
 msgstr "تصاعديًّا"
 
-#: src/Playlist/Playlist.qml:218
+#: src/Playlist/Playlist.qml:247
 msgctxt "@action:button"
 msgid "Descending"
 msgstr "تنازليًّا"
 
-#: src/Playlist/Playlist.qml:241
+#: src/Playlist/Playlist.qml:270
 msgctxt "@action:button"
 msgid "None"
 msgstr "لا يوجد"
 
-#: src/Playlist/Playlist.qml:251
+#: src/Playlist/Playlist.qml:280
 msgctxt "@action:button"
 msgid "File Name"
 msgstr "اسم الملفّ"
 
-#: src/Playlist/Playlist.qml:261
+#: src/Playlist/Playlist.qml:290
 msgctxt "@action:button"
 msgid "Title"
 msgstr "العنوان"
 
-#: src/Playlist/Playlist.qml:271
+#: src/Playlist/Playlist.qml:300
 msgctxt "@action:button"
 msgid "Duration"
 msgstr "المدّة"
 
-#: src/Playlist/Playlist.qml:281
+#: src/Playlist/Playlist.qml:310
 msgctxt "@action:button"
 msgid "Modified Date"
 msgstr "التاريخ المعدّل"
 
-#: src/Playlist/Playlist.qml:291
+#: src/Playlist/Playlist.qml:320
 msgctxt "@action:button"
 msgid "File Size"
 msgstr "حجم الملفّ"
 
-#: src/Playlist/Playlist.qml:301
+#: src/Playlist/Playlist.qml:330
 msgctxt "@action:button, as in 'Track no on a Audio CD', not 'subtitle track'"
 msgid "Track No"
 msgstr "رقم المسار"
 
-#: src/Playlist/Playlist.qml:311
+#: src/Playlist/Playlist.qml:340
 msgctxt "@action:button"
 msgid "Sample Rate"
 msgstr "معدّل الإعتيان"
 
-#: src/Playlist/Playlist.qml:321
+#: src/Playlist/Playlist.qml:350
 msgctxt "@action:button"
 msgid "Bitrate"
 msgstr "معدل البت"
 
-#: src/Playlist/Playlist.qml:336
+#: src/Playlist/Playlist.qml:365
+msgctxt "@action:button"
+msgid "Manual"
+msgstr ""
+
+#: src/Playlist/Playlist.qml:376
 msgctxt "@action:button"
 msgid "Custom…"
 msgstr "مخصّص…"
 
-#: src/Playlist/Playlist.qml:347
+#: src/Playlist/Playlist.qml:387
 msgctxt "@action:button"
 msgid "Playback"
 msgstr "تشغيل"
 
-#: src/Playlist/Playlist.qml:353
+#: src/Playlist/Playlist.qml:393
 msgctxt "@action:button"
 msgid "Repeat playlist"
 msgstr "كرّر قائمة التّشغيل"
 
-#: src/Playlist/Playlist.qml:364
+#: src/Playlist/Playlist.qml:404
 msgctxt "@action:button"
 msgid "Stop after last item"
 msgstr "توقف بعد أخر عنصر"
 
-#: src/Playlist/Playlist.qml:374
+#: src/Playlist/Playlist.qml:414
 msgctxt "@action:button"
 msgid "Repeat item"
 msgstr "كرر العنصر"
 
-#: src/Playlist/Playlist.qml:385
+#: src/Playlist/Playlist.qml:425
 msgctxt "@action:button"
 msgid "Stop after item"
 msgstr "توقف بعد عنصر"
 
-#: src/Playlist/Playlist.qml:395
+#: src/Playlist/Playlist.qml:435
 msgctxt "@action:button"
 msgid "Random Playback"
 msgstr "تشغيل عشوائي"
 
-#: src/Playlist/Playlist.qml:407
+#: src/Playlist/Playlist.qml:447
 msgctxt "@action:button"
 msgid "Clear"
 msgstr "امحُ"
 
-#: src/Playlist/Playlist.qml:415
+#: src/Playlist/Playlist.qml:455
 msgctxt "@action:button"
 msgid "Save As"
 msgstr "احفظ كَ‍"
 
-#: src/Playlist/Playlist.qml:425
+#: src/Playlist/Playlist.qml:465
 msgctxt "@action:inmenu"
 msgid "Update all metadata"
 msgstr "حدّث كل البيانات الوصفيّة"
 
-#: src/Playlist/Playlist.qml:433
+#: src/Playlist/Playlist.qml:473
 msgctxt "@info:tooltip"
 msgid ""
 "Update metadata for all files in the playlist\n"
@@ -976,12 +1017,12 @@ msgstr ""
 "حدّث بيانات الوصفية في قاعدة البيانات باستخدام البيانات الموجودة داخل الملف.\n"
 "تُخزّن بيانات الوصفية في قاعدة البيانات لتسريع عملية الاسترجاع."
 
-#: src/Playlist/Playlist.qml:449 src/Playlist/Playlist.qml:470
+#: src/Playlist/Playlist.qml:489 src/Playlist/Playlist.qml:510
 msgctxt "@action:button"
 msgid "Add"
 msgstr "أضِف"
 
-#: src/Playlist/Playlist.qml:452 src/qml/Main.qml:321
+#: src/Playlist/Playlist.qml:492 src/qml/Main.qml:321
 msgctxt "@info"
 msgid ""
 "Neither <a href=\"https://github.com/yt-dlp/yt-dlp\">yt-dlp</a> nor <a href="
@@ -990,32 +1031,7 @@ msgstr ""
 "لم يعثر على <a href=\"https://github.com/yt-dlp/yt-dlp\">yt-dlp</a> أو <a "
 "href=\"https://github.com/ytdl-org/youtube-dl\">youtube-dl</a>."
 
-#: src/Playlist/Playlist.qml:469
-msgctxt "@placeholder"
-msgid "playlist name"
-msgstr "اسم قائمة التشغيل"
-
-#: src/Playlist/Playlist.qml:557 src/Playlist/PlaylistItemContextMenu.qml:114
-msgctxt "@action:inmenu"
-msgid "Select All"
-msgstr "حدّد الكل"
-
-#: src/Playlist/Playlist.qml:562 src/Playlist/PlaylistItemContextMenu.qml:119
-msgctxt "@action:inmenu"
-msgid "Deselect All"
-msgstr "ألغِ الكلّ"
-
-#: src/Playlist/Playlist.qml:567 src/Playlist/PlaylistItemContextMenu.qml:124
-msgctxt "@action:inmenu"
-msgid "Invert Selection"
-msgstr "اعكس التّحديد"
-
-#: src/Playlist/Playlist.qml:574 src/Playlist/PlaylistItemContextMenu.qml:152
-msgctxt "@action:inmenu"
-msgid "Scroll to Playing Item"
-msgstr "مرّر إلى العنصر المشغل"
-
-#: src/Playlist/Playlist.qml:660 src/Settings/VideoPage.qml:74
+#: src/Playlist/Playlist.qml:611 src/Settings/VideoPage.qml:74
 msgctxt "@title:window"
 msgid "Select file"
 msgstr "اختر ملفّا"
@@ -1035,63 +1051,27 @@ msgctxt "@label sort"
 msgid "Sorting"
 msgstr "الفرز"
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:98
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:358
-msgctxt "@action:inmenu"
-msgid "Filter"
-msgstr "المرشّح"
-
 #: src/Playlist/PlaylistAdvancedSortWindow.qml:117
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:377
-msgctxt "@title:menu"
-msgid "Filter"
-msgstr "المرشّح"
-
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:124
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:384
-msgctxt "@action:inmenu all"
-msgid "All"
-msgstr "الكلّ"
-
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:135
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:395
-msgctxt "@action:inmenu file"
-msgid "File"
-msgstr "ملف"
-
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:146
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:406
-msgctxt "@action:inmenu audio"
-msgid "Audio"
-msgstr "صوت"
-
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:157
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:417
-msgctxt "@action:inmenu video"
-msgid "Video"
-msgstr "فيديو"
-
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:204
 msgctxt "@action:inmenu"
 msgid "Ascending"
 msgstr "تصاعديًّا"
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:217
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:130
 msgctxt "@action:inmenu"
 msgid "Descending"
 msgstr "تنازليًّا"
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:333
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:234
 msgctxt "@label group"
 msgid "Grouping"
 msgstr "التجميع"
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:432
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:247
 msgctxt "@action:inmenu"
 msgid "Show Sections"
 msgstr "اعرض الأقسام"
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:442
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:257
 msgctxt "@info:tooltip"
 msgid ""
 "Show/Hide section labels in the playlist view. <br>If the playlist is not "
@@ -1101,77 +1081,107 @@ msgstr ""
 "اعرض/أخفِ تسميات الأقسام في عرض قائمة التشغيل. هذا <br>إذا لم تُرتب قائمة "
 "التشغيل حسب خصائص المجموعة المضمنة في نفس الترتيب، فقد لا تكون الأقسام فريدة."
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:553
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:356
 msgctxt "@action:inmenu add new line button"
 msgid "Add New Line"
 msgstr "أضف سطرًا جديدًا"
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:768
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:405
+msgctxt "@action:inmenu"
+msgid "Filter"
+msgstr "المرشّح"
+
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:424
+msgctxt "@title:menu"
+msgid "Filter"
+msgstr "المرشّح"
+
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:431
+msgctxt "@action:inmenu all"
+msgid "All"
+msgstr "الكلّ"
+
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:441
+msgctxt "@action:inmenu file"
+msgid "File"
+msgstr "ملف"
+
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:451
+msgctxt "@action:inmenu audio"
+msgid "Audio"
+msgstr "صوت"
+
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:461
+msgctxt "@action:inmenu video"
+msgid "Video"
+msgstr "فيديو"
+
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:637
 msgctxt "@info:tooltip show blank"
 msgid "Property is hidden if empty or not unique."
 msgstr "تُخفى الخاصية إذا كانت فارغة أو غير فريدة."
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:770
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:639
 msgctxt "@info:tooltip hide blank"
 msgid "Property is shown, if empty a placeholder will be shown."
 msgstr "تُعرض الخاصية، وإذا كانت فارغة، سيُعرض عنصر نائب."
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:775
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:644
 msgctxt "@info:tooltip group order"
 msgid "Sort ascending"
 msgstr "افرز تصاعديًّا"
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:777
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:646
 msgctxt "@info:tooltip group order"
 msgid "Sort descending"
 msgstr "افرز تنازليًّا"
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:779
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:648
 msgctxt "@info:tooltip group order"
 msgid "Same as primary sort order"
 msgstr "مثل ترتيب الفرز الأساسي"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:25
+#: src/Playlist/PlaylistItemContextMenu.qml:26
 msgctxt "@action:inmenu"
 msgid "Open Containing Folder"
 msgstr "افتح المجلد الحاوي"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:32
+#: src/Playlist/PlaylistItemContextMenu.qml:33
 msgctxt "@action:inmenu"
 msgid "Open in Browser"
 msgstr "افتح في المتصفّح"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:44
+#: src/Playlist/PlaylistItemContextMenu.qml:45
 msgctxt "@action:inmenu"
 msgid "Open in Thumbnail Generator"
 msgstr "افتح مولد المصغرات"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:63
+#: src/Playlist/PlaylistItemContextMenu.qml:64
 msgctxt "@action:inmenu %1 is 'MediaInfo' (app name)"
 msgid "Open in %1"
 msgstr "افتح في %1"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:76
+#: src/Playlist/PlaylistItemContextMenu.qml:77
 msgctxt "@action:inmenu"
 msgid "Copy Name"
 msgstr "انسخ الاسم"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:83
+#: src/Playlist/PlaylistItemContextMenu.qml:84
 msgctxt "@action:inmenu"
 msgid "Copy Path"
 msgstr "نسخ المسار"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:84
+#: src/Playlist/PlaylistItemContextMenu.qml:85
 msgctxt "@action:inmenu"
 msgid "Copy URL"
 msgstr "انسخ الرابط"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:92
+#: src/Playlist/PlaylistItemContextMenu.qml:93
 msgctxt "@action:inmenu"
 msgid "Update metadata"
 msgstr "حدّث البيانات الوصفيّة"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:100
+#: src/Playlist/PlaylistItemContextMenu.qml:101
 msgctxt "@info:tooltip"
 msgid ""
 "Update metadata in the database with metadata inside the file.\n"
@@ -1180,279 +1190,309 @@ msgstr ""
 "حدّث بيانات الوصفية في قاعدة البيانات باستخدام البيانات الموجودة داخل الملف.\n"
 "تُخزّن بيانات الوصفية في قاعدة البيانات لتسريع عملية الاسترجاع."
 
-#: src/Playlist/PlaylistItemContextMenu.qml:131
+#: src/Playlist/PlaylistItemContextMenu.qml:115
+#: src/Playlist/PlaylistView.qml:78
+msgctxt "@action:inmenu"
+msgid "Select All"
+msgstr "حدّد الكل"
+
+#: src/Playlist/PlaylistItemContextMenu.qml:120
+#: src/Playlist/PlaylistView.qml:83
+msgctxt "@action:inmenu"
+msgid "Deselect All"
+msgstr "ألغِ الكلّ"
+
+#: src/Playlist/PlaylistItemContextMenu.qml:125
+#: src/Playlist/PlaylistView.qml:88
+msgctxt "@action:inmenu"
+msgid "Invert Selection"
+msgstr "اعكس التّحديد"
+
+#: src/Playlist/PlaylistItemContextMenu.qml:132
 msgctxt "@action:inmenu"
 msgid "Remove from Playlist"
 msgstr "أزل من قائمة التّشغيل"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:138
+#: src/Playlist/PlaylistItemContextMenu.qml:139
 msgctxt "@action:inmenu"
 msgid "Remove Selected from Playlist"
 msgstr "أزل من قائمة التّشغيل"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:145
-#: src/Playlist/PlaylistTabDelegate.qml:306
+#: src/Playlist/PlaylistItemContextMenu.qml:146
+#: src/Playlist/PlaylistTabDelegate.qml:303
 msgctxt "@action:inmenu"
 msgid "Rename"
 msgstr "أعد التّسمية"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:164
+#: src/Playlist/PlaylistItemContextMenu.qml:153
+#: src/Playlist/PlaylistView.qml:95
+msgctxt "@action:inmenu"
+msgid "Scroll to Playing Item"
+msgstr "مرّر إلى العنصر المشغل"
+
+#: src/Playlist/PlaylistItemContextMenu.qml:162
 msgctxt "@action:inmenu"
 msgid "Move File to Trash"
 msgstr "انقل إلى المهملات"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:171
+#: src/Playlist/PlaylistItemContextMenu.qml:169
 msgctxt "@action:inmenu"
 msgid "Move Selected Files to Trash"
 msgstr "انقل الملفات المحددة إلى المهملات"
 
-#: src/Playlist/playlistsmanager.cpp:213
+#: src/Playlist/playlistsmanager.cpp:215
 #, kde-format
 msgctxt "@info:tooltip; %1 playlist with same name"
 msgid "Playlists with same name is not allowed: %1"
 msgstr "القوائم ذات نفس الاسم غير مسموح بها: %1"
 
-#: src/Playlist/playlistsortproxymodel.cpp:32
+#: src/Playlist/playlistsortproxymodel.cpp:33
 #, kde-format
 msgctxt "@label:button file name"
 msgid "File Name"
 msgstr "اسم الملفّ"
 
-#: src/Playlist/playlistsortproxymodel.cpp:38
+#: src/Playlist/playlistsortproxymodel.cpp:39
 #, kde-format
 msgctxt "@label:button duration"
 msgid "Duration"
 msgstr "المدّة"
 
-#: src/Playlist/playlistsortproxymodel.cpp:44
+#: src/Playlist/playlistsortproxymodel.cpp:45
 #, kde-format
 msgctxt "@label:button date"
 msgid "Date"
 msgstr "التاريخ"
 
-#: src/Playlist/playlistsortproxymodel.cpp:50
+#: src/Playlist/playlistsortproxymodel.cpp:51
 #, kde-format
 msgctxt "@label:button file size"
 msgid "File Size"
 msgstr "حجم الملفّ"
 
-#: src/Playlist/playlistsortproxymodel.cpp:56
+#: src/Playlist/playlistsortproxymodel.cpp:57
 #, kde-format
 msgctxt "@label:button title"
 msgid "Title"
 msgstr "العنوان"
 
-#: src/Playlist/playlistsortproxymodel.cpp:62
+#: src/Playlist/playlistsortproxymodel.cpp:63
 #, kde-format
 msgctxt "@label:button, as in 'Track no on a Audio CD', not 'subtitle track'"
 msgid "Track No"
 msgstr "رقم المسار"
 
-#: src/Playlist/playlistsortproxymodel.cpp:68
+#: src/Playlist/playlistsortproxymodel.cpp:69
 #, kde-format
 msgctxt "@label:button sample rate"
 msgid "Sample Rate"
 msgstr "معدّل الإعتيان"
 
-#: src/Playlist/playlistsortproxymodel.cpp:74
+#: src/Playlist/playlistsortproxymodel.cpp:75
 #, kde-format
 msgctxt "@label:button bitrate"
 msgid "Bitrate"
 msgstr "معدل البت"
 
-#: src/Playlist/playlistsortproxymodel.cpp:81
+#: src/Playlist/playlistsortproxymodel.cpp:82
 #, kde-format
 msgctxt "@label:button folder"
 msgid "Folder"
 msgstr "المجلّد"
 
-#: src/Playlist/playlistsortproxymodel.cpp:88
+#: src/Playlist/playlistsortproxymodel.cpp:89
 #, kde-format
 msgctxt "@label:button file type"
 msgid "Type"
 msgstr "النوع"
 
-#: src/Playlist/playlistsortproxymodel.cpp:95
+#: src/Playlist/playlistsortproxymodel.cpp:96
 #, kde-format
 msgctxt "@label:button file extension"
 msgid "Extension"
 msgstr "الامتداد"
 
-#: src/Playlist/playlistsortproxymodel.cpp:102
+#: src/Playlist/playlistsortproxymodel.cpp:103
 #, kde-format
 msgctxt "@label:button disc no"
 msgid "Disc No"
 msgstr "رقم القرص"
 
-#: src/Playlist/playlistsortproxymodel.cpp:109
+#: src/Playlist/playlistsortproxymodel.cpp:110
 #, kde-format
 msgctxt "@label:button release year"
 msgid "Release Year"
 msgstr "سنة الإطلاق"
 
-#: src/Playlist/playlistsortproxymodel.cpp:116
+#: src/Playlist/playlistsortproxymodel.cpp:117
 #, kde-format
 msgctxt "@label:button genre"
 msgid "Genre"
 msgstr "النوع"
 
-#: src/Playlist/playlistsortproxymodel.cpp:123
+#: src/Playlist/playlistsortproxymodel.cpp:124
 #, kde-format
 msgctxt "@label:button album"
 msgid "Album"
 msgstr "الألبوم"
 
-#: src/Playlist/playlistsortproxymodel.cpp:130
+#: src/Playlist/playlistsortproxymodel.cpp:131
 #, kde-format
 msgctxt "@label:button artist"
 msgid "Artist"
 msgstr "الفنّان"
 
-#: src/Playlist/playlistsortproxymodel.cpp:137
+#: src/Playlist/playlistsortproxymodel.cpp:138
 #, kde-format
 msgctxt "@label:button album artist"
 msgid "Album Artist"
 msgstr "فنّان الألبوم"
 
-#: src/Playlist/playlistsortproxymodel.cpp:144
+#: src/Playlist/playlistsortproxymodel.cpp:145
 #, kde-format
 msgctxt "@label:button composer"
 msgid "Composer"
 msgstr "الملحّن"
 
-#: src/Playlist/playlistsortproxymodel.cpp:151
+#: src/Playlist/playlistsortproxymodel.cpp:152
 #, kde-format
 msgctxt "@label:button lyricist"
 msgid "Lyricist"
 msgstr "كاتب الكلمات"
 
-#: src/Playlist/playlistsortproxymodel.cpp:158
+#: src/Playlist/playlistsortproxymodel.cpp:159
 #, kde-format
 msgctxt "@label:button audio codec"
 msgid "Audio Codec"
 msgstr "مرماز الصّوت"
 
-#: src/Playlist/playlistsortproxymodel.cpp:165
+#: src/Playlist/playlistsortproxymodel.cpp:166
 #, kde-format
 msgctxt "@label:button framerate"
 msgid "Framerate"
 msgstr "معدّل الإطارات"
 
-#: src/Playlist/playlistsortproxymodel.cpp:172
+#: src/Playlist/playlistsortproxymodel.cpp:173
 #, kde-format
 msgctxt "@label:button video codec"
 msgid "Video Codec"
 msgstr "مرماز الفيديو"
 
-#: src/Playlist/playlistsortproxymodel.cpp:179
+#: src/Playlist/playlistsortproxymodel.cpp:180
 #, kde-format
 msgctxt "@label:button video orientation"
 msgid "Orientation"
 msgstr "الاتّجاه"
 
-#: src/Playlist/playlistsortproxymodel.cpp:186
+#: src/Playlist/playlistsortproxymodel.cpp:187
 #, kde-format
 msgctxt "@label:button resolution"
 msgid "Resolution"
 msgstr "الدقة"
 
-#: src/Playlist/playlistsortproxymodel.cpp:339
+#: src/Playlist/playlistsortproxymodel.cpp:194
+#, kde-format
+msgctxt "@label:button manual sorting"
+msgid "Manual"
+msgstr ""
+
+#: src/Playlist/playlistsortproxymodel.cpp:346
 #, kde-format
 msgctxt "@label:button put new line"
 msgid "New Line"
 msgstr "سطر جديد"
 
-#: src/Playlist/playlistsortproxymodel.cpp:527
+#: src/Playlist/playlistsortproxymodel.cpp:555
 #, kde-format
 msgctxt "@title:group"
 msgid "No Genre"
 msgstr "لا يوجد نوع"
 
-#: src/Playlist/playlistsortproxymodel.cpp:528
+#: src/Playlist/playlistsortproxymodel.cpp:556
 #, kde-format
 msgctxt "@title:group"
 msgid "No Album"
 msgstr "لا يوجد ألبوم"
 
-#: src/Playlist/playlistsortproxymodel.cpp:529
+#: src/Playlist/playlistsortproxymodel.cpp:557
 #, kde-format
 msgctxt "@title:group"
 msgid "No Artist"
 msgstr "لا يوجد أي فنّان"
 
-#: src/Playlist/playlistsortproxymodel.cpp:530
+#: src/Playlist/playlistsortproxymodel.cpp:558
 #, kde-format
 msgctxt "@title:group"
 msgid "No Album Artist"
 msgstr "لا يوجد فنّان الألبوم"
 
-#: src/Playlist/playlistsortproxymodel.cpp:531
+#: src/Playlist/playlistsortproxymodel.cpp:559
 #, kde-format
 msgctxt "@title:group"
 msgid "No Composer"
 msgstr "لا يوجد ملحّن"
 
-#: src/Playlist/playlistsortproxymodel.cpp:532
+#: src/Playlist/playlistsortproxymodel.cpp:560
 #, kde-format
 msgctxt "@title:group"
 msgid "No Lyricist"
 msgstr "لا يوجد كاتب الكلمات"
 
-#: src/Playlist/playlistsortproxymodel.cpp:533
+#: src/Playlist/playlistsortproxymodel.cpp:561
 #, kde-format
 msgctxt "@title:group"
 msgid "No Release Year"
 msgstr "لا يوجد سنة الإطلاق"
 
-#: src/Playlist/playlistsortproxymodel.cpp:534
+#: src/Playlist/playlistsortproxymodel.cpp:562
 #, kde-format
 msgctxt "@title:group"
 msgid "Not a Video"
 msgstr "ليست بفيديو"
 
-#: src/Playlist/playlistsortproxymodel.cpp:535
+#: src/Playlist/playlistsortproxymodel.cpp:563
 #, kde-format
 msgctxt "@title:group"
 msgid "No Audio Codec"
 msgstr "لا يوجد مرماز الصّوت"
 
-#: src/Playlist/playlistsortproxymodel.cpp:536
+#: src/Playlist/playlistsortproxymodel.cpp:564
 #, kde-format
 msgctxt "@title:group"
 msgid "No Video Codec"
 msgstr "لا يوجد ترميز مرئي"
 
-#: src/Playlist/playlistsortproxymodel.cpp:559
+#: src/Playlist/playlistsortproxymodel.cpp:587
 #, kde-format
 msgctxt "@title:group disc"
 msgid "Disc"
 msgstr "القرص"
 
-#: src/Playlist/playlistsortproxymodel.cpp:614
+#: src/Playlist/playlistsortproxymodel.cpp:642
 #, kde-format
 msgctxt "@title:group"
 msgid "Video File"
 msgstr "ملف الفيديو"
 
-#: src/Playlist/playlistsortproxymodel.cpp:617
+#: src/Playlist/playlistsortproxymodel.cpp:645
 #, kde-format
 msgctxt "@title:group"
 msgid "Audio File"
 msgstr "ملفّ الصّوتيّ"
 
-#: src/Playlist/playlistsortproxymodel.cpp:641
+#: src/Playlist/playlistsortproxymodel.cpp:669
 #, kde-format
 msgctxt "@title:group"
 msgid "Landscape"
 msgstr "عرضي"
 
-#: src/Playlist/playlistsortproxymodel.cpp:645
+#: src/Playlist/playlistsortproxymodel.cpp:673
 #, kde-format
 msgctxt "@title:group"
 msgid "Portrait"
 msgstr "طولي"
 
-#: src/Playlist/playlistsortproxymodel.cpp:649
+#: src/Playlist/playlistsortproxymodel.cpp:677
 #, kde-format
 msgctxt "@title:group"
 msgid "Square"
@@ -1468,104 +1508,109 @@ msgctxt "@info:tooltip"
 msgid "Click and hold"
 msgstr "انقر واستمر بالضغط"
 
-#: src/Playlist/PlaylistTabDelegate.qml:312
+#: src/Playlist/PlaylistTabDelegate.qml:309
+msgctxt "@action:inmenu"
+msgid "Clone"
+msgstr ""
+
+#: src/Playlist/PlaylistTabDelegate.qml:315
 msgctxt "@action:inmenu"
 msgid "Remove"
 msgstr "أزل"
 
-#: src/qml/Actions.qml:192
+#: src/qml/Actions.qml:194
 msgctxt ""
 "osd message when trying to open subtitle selection dialog while no file is "
 "open"
 msgid "Can’t load subtitle when no file is open"
 msgstr "لا يمكن تحميل الترجمة عندما لا يكون هناك ملف مفتوح"
 
-#: src/qml/Actions.qml:211 src/qml/Actions.qml:217 src/qml/Actions.qml:222
+#: src/qml/Actions.qml:213 src/qml/Actions.qml:219 src/qml/Actions.qml:224
 msgctxt "@info:tooltip"
 msgid "Playback speed: %1"
 msgstr "سرعة التشغيل: %1"
 
-#: src/qml/Actions.qml:324
+#: src/qml/Actions.qml:326
 msgctxt "@info:tooltip; %1 is the timestamp where the loop starts"
 msgid "Loop start: %1"
 msgstr "الحلقة تبدأ: %1"
 
-#: src/qml/Actions.qml:333
+#: src/qml/Actions.qml:335
 msgctxt "@info:tooltip, use en dash for the range"
 msgid "Loop: %1–%2"
 msgstr "الحلقة: %1–%2"
 
-#: src/qml/Actions.qml:341
+#: src/qml/Actions.qml:343
 msgctxt "@info:tooltip"
 msgid "Loop cleared"
 msgstr "امحُ الحلقة"
 
-#: src/qml/Actions.qml:362
+#: src/qml/Actions.qml:364
 msgctxt "@info:tooltip"
 msgid "Subtitles off"
 msgstr "الترجمة مغلقة"
 
-#: src/qml/Actions.qml:362
+#: src/qml/Actions.qml:364
 msgctxt "@info:tooltip"
 msgid "Subtitles on"
 msgstr "الترجمة مفعلة"
 
-#: src/qml/Actions.qml:378 src/qml/Actions.qml:385
+#: src/qml/Actions.qml:380 src/qml/Actions.qml:387
 msgctxt "@info:tooltip"
 msgid "Subtitle scale: %1"
 msgstr "تكبير الترجمة: %1"
 
-#: src/qml/Actions.qml:400
+#: src/qml/Actions.qml:402
 msgctxt "@info:tooltip"
 msgid "Deinterlace: %1"
 msgstr "التشابك: %1"
 
-#: src/qml/Actions.qml:466 src/qml/Actions.qml:473
+#: src/qml/Actions.qml:476 src/qml/Actions.qml:483
 msgctxt "@info:tooltip"
 msgid "Zoom: %1"
 msgstr "التكبير: %1"
 
-#: src/qml/Actions.qml:479
+#: src/qml/Actions.qml:489
 msgctxt "@info:tooltip"
 msgid "Zoom: 0"
 msgstr "التكبير:  0"
 
-#: src/qml/Actions.qml:486 src/qml/Actions.qml:493
+#: src/qml/Actions.qml:496 src/qml/Actions.qml:503
 msgctxt "@info:tooltip"
 msgid "Contrast: %1"
 msgstr "التباين: %1"
 
-#: src/qml/Actions.qml:499
+#: src/qml/Actions.qml:509
 msgctxt "@info:tooltip"
 msgid "Contrast: 0"
 msgstr "التباين: 0"
 
-#: src/qml/Actions.qml:506 src/qml/Actions.qml:513
+#: src/qml/Actions.qml:516 src/qml/Actions.qml:523
 msgctxt "@info:tooltip"
 msgid "Brightness: %1"
 msgstr "السطوع: %1"
 
-#: src/qml/Actions.qml:519
+#: src/qml/Actions.qml:529
 msgctxt "@info:tooltip"
 msgid "Brightness: 0"
 msgstr "السطوع: 0"
 
-#: src/qml/Actions.qml:526 src/qml/Actions.qml:533
+#: src/qml/Actions.qml:536 src/qml/Actions.qml:543
 msgctxt "@info:tooltip"
 msgid "Gamma: %1"
 msgstr "غاما: %1"
 
-#: src/qml/Actions.qml:539
+#: src/qml/Actions.qml:549
 msgctxt "@info:tooltip"
 msgid "Gamma: 0"
 msgstr "غاما: 0"
 
-#: src/qml/Actions.qml:546 src/qml/Actions.qml:553
+#: src/qml/Actions.qml:556 src/qml/Actions.qml:563
 msgctxt "@info:tooltip"
 msgid "Saturation: %1"
 msgstr "التّشبّع: %1"
 
-#: src/qml/Actions.qml:559
+#: src/qml/Actions.qml:569
 msgctxt "@info:tooltip"
 msgid "Saturation: 0"
 msgstr "التّشبّع: 0"
@@ -1715,12 +1760,12 @@ msgctxt "@action:intoolbar"
 msgid "Audio"
 msgstr "صوت"
 
-#: src/qml/HProgressBar.qml:331
+#: src/qml/HProgressBar.qml:373
 msgctxt "@action:inmenu"
 msgid "Skip Chapters"
 msgstr "تخط الفصول"
 
-#: src/qml/HProgressBar.qml:339
+#: src/qml/HProgressBar.qml:381
 msgctxt "@info:tooltip"
 msgid ""
 "Automatically skips chapters containing certain words/characters.\n"
@@ -3335,73 +3380,79 @@ msgstr ""
 "يسمح بتجاوز مؤقتًا لإعداد اختيار تنسيق yt-dlp. سيستبدل إذا غُيّر الإعداد من "
 "خلال واجهة المستخدم الرسومية"
 
-#: src/Utilities/osdutils.cpp:77
+#: src/Utilities/osdutils.cpp:78
 #, kde-format
 msgctxt "@option:check"
 msgid "AB loop"
 msgstr "تكرار AB"
 
-#: src/Utilities/osdutils.cpp:78
+#: src/Utilities/osdutils.cpp:79
 #, kde-format
 msgctxt "@option:check"
 msgid "Image adjustments (contrast, brightness, gamma and saturation)"
 msgstr "تعديلات الصورة (التباين والسطوع وغاما والتشبع)"
 
-#: src/Utilities/osdutils.cpp:79
+#: src/Utilities/osdutils.cpp:80
 #, kde-format
 msgctxt "@option:check"
 msgid "Playback speed change"
 msgstr "تغيير سرعة التشغيل"
 
-#: src/Utilities/osdutils.cpp:80
+#: src/Utilities/osdutils.cpp:81
 #, kde-format
 msgctxt "@option:check"
 msgid "Playing new file"
 msgstr "تشغيل ملف جديد"
 
-#: src/Utilities/osdutils.cpp:81
+#: src/Utilities/osdutils.cpp:82
+#, kde-format
+msgctxt "@option:check"
+msgid "On seek"
+msgstr ""
+
+#: src/Utilities/osdutils.cpp:83
 #, kde-format
 msgctxt "@option:check"
 msgid "Skip chapter"
 msgstr "تخطي الفصل"
 
-#: src/Utilities/osdutils.cpp:82
+#: src/Utilities/osdutils.cpp:84
 #, kde-format
 msgctxt "@option:check"
 msgid "Subtitle scale change"
 msgstr "تغيير مقياس الترجمة"
 
-#: src/Utilities/osdutils.cpp:83
+#: src/Utilities/osdutils.cpp:85
 #, kde-format
 msgctxt "@option:check"
 msgid "Subtitle timing change"
 msgstr "تغيير توقيت الترجمة"
 
-#: src/Utilities/osdutils.cpp:84
+#: src/Utilities/osdutils.cpp:86
 #, kde-format
 msgctxt "@option:check"
 msgid "Taking screenshot"
 msgstr "أخذ لقطة شاشة"
 
-#: src/Utilities/osdutils.cpp:85
+#: src/Utilities/osdutils.cpp:87
 #, kde-format
 msgctxt "@option:check"
 msgid "Toggle deinterlace"
 msgstr "بدّل إزالة التشابك"
 
-#: src/Utilities/osdutils.cpp:86
+#: src/Utilities/osdutils.cpp:88
 #, kde-format
 msgctxt "@option:check"
 msgid "Toggle subtitle"
 msgstr "بدّل الترجمة"
 
-#: src/Utilities/osdutils.cpp:87
+#: src/Utilities/osdutils.cpp:89
 #, kde-format
 msgctxt "@option:check"
 msgid "Track change"
 msgstr "تغيير المقطع"
 
-#: src/Utilities/osdutils.cpp:88
+#: src/Utilities/osdutils.cpp:90
 #, kde-format
 msgctxt "@option:check"
 msgid "Volume change"

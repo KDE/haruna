@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: haruna\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-25 01:24+0000\n"
+"POT-Creation-Date: 2026-12-19 00:58+0000\n"
 "PO-Revision-Date: 2026-11-25 15:15+0100\n"
 "Last-Translator: Temuri Doghonadze <temuri.doghonadze@gmail.com>\n"
 "Language-Team: Georgian <kde-i18n-doc@kde.org>\n"
@@ -28,38 +28,38 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "Temuri.doghonadze@gmail.com"
 
-#: src/application.cpp:183
+#: src/application.cpp:184
 #, kde-format
 msgctxt "application title/display name"
 msgid "Haruna"
 msgstr "Haruna"
 
-#: src/application.cpp:185
+#: src/application.cpp:186
 #, kde-format
 msgctxt "@title"
 msgid "Media player"
 msgstr "მედია დამკვრელი"
 
-#: src/application.cpp:187
+#: src/application.cpp:188
 #, kde-format
 msgctxt ""
 "copyright statement, use copyright symbol and en dash for the year range"
 msgid "© 2019–2025"
 msgstr "(c) 2019-2025"
 
-#: src/application.cpp:193
+#: src/application.cpp:196
 #, kde-format
 msgctxt "@info:credit"
 msgid "George Florea Bănuș"
 msgstr "George Florea Bănuș"
 
-#: src/application.cpp:194
+#: src/application.cpp:197
 #, kde-format
 msgctxt "@info:credit"
 msgid "Developer"
 msgstr "პროგრამისტი"
 
-#: src/application.cpp:221
+#: src/application.cpp:224
 #, kde-format
 msgid "Feature-rich command-line audio/video downloader"
 msgstr ""
@@ -482,148 +482,168 @@ msgstr "დასაკრავი სია"
 #: src/models/actionsmodel.cpp:544
 #, kde-format
 msgctxt "@action"
+msgid "Focus Playlist Search Field"
+msgstr ""
+
+#: src/models/actionsmodel.cpp:548
+#, fuzzy, kde-format
+#| msgctxt "@info:tooltip; %1 playlist with same name"
+#| msgid "Playlists with same name is not allowed: %1"
+msgctxt "@action"
+msgid "Playlist will be opened if it is closed"
+msgstr "დასაკრავი სიები იგივე სახელით დაშვებული არაა: %1"
+
+#: src/models/actionsmodel.cpp:552
+#, kde-format
+msgctxt "@action"
 msgid "Toggle Transcript Panel"
 msgstr "ტრანსკრიპციის პანელის გადართვა"
 
-#: src/models/actionsmodel.cpp:552
+#: src/models/actionsmodel.cpp:560
+#, kde-format
+msgctxt "@action"
+msgid "Toggle Chapters Popup"
+msgstr ""
+
+#: src/models/actionsmodel.cpp:568
 #, kde-format
 msgctxt "@action"
 msgid "Move Video Left"
 msgstr "ვიდეოს მარცხნივ გაწევა"
 
-#: src/models/actionsmodel.cpp:560
+#: src/models/actionsmodel.cpp:576
 #, kde-format
 msgctxt "@action"
 msgid "Move Video Right"
 msgstr "ვიდეოს მარჯვნივ გაწევა"
 
-#: src/models/actionsmodel.cpp:568
+#: src/models/actionsmodel.cpp:584
 #, kde-format
 msgctxt "@action"
 msgid "Move Video Up"
 msgstr "ვიდეოს აწევა"
 
-#: src/models/actionsmodel.cpp:576
+#: src/models/actionsmodel.cpp:592
 #, kde-format
 msgctxt "@action"
 msgid "Move Video Down"
 msgstr "ვიდეოს ჩამოწევა"
 
-#: src/models/actionsmodel.cpp:584
+#: src/models/actionsmodel.cpp:600
 #, kde-format
 msgctxt "@action"
 msgid "Rotate clockwise"
 msgstr "საათის ისრის მიმართულებით შებრუნება"
 
-#: src/models/actionsmodel.cpp:592
+#: src/models/actionsmodel.cpp:608
 #, kde-format
 msgctxt "@action"
 msgid "Rotate counter clockwise"
 msgstr "საათის ისრის მოძრაობის საწინააღმდეგო მიმართულებით"
 
-#: src/models/actionsmodel.cpp:600
+#: src/models/actionsmodel.cpp:616
 #, kde-format
 msgctxt "@action"
 msgid "Volume Up"
 msgstr "ხმის აწევა"
 
-#: src/models/actionsmodel.cpp:608
+#: src/models/actionsmodel.cpp:624
 #, kde-format
 msgctxt "@action"
 msgid "Volume Down"
 msgstr "ხმის დაწევა"
 
-#: src/models/actionsmodel.cpp:616
+#: src/models/actionsmodel.cpp:632
 #, kde-format
 msgctxt "@action"
 msgid "Zoom In"
 msgstr "გადიდება"
 
-#: src/models/actionsmodel.cpp:624
+#: src/models/actionsmodel.cpp:640
 #, kde-format
 msgctxt "@action"
 msgid "Zoom Out"
 msgstr "დაპატარავება"
 
-#: src/models/actionsmodel.cpp:632
+#: src/models/actionsmodel.cpp:648
 #, kde-format
 msgctxt "@action"
 msgid "Reset Zoom"
 msgstr "გადიდების ჩამოყრა"
 
-#: src/models/actionsmodel.cpp:640
+#: src/models/actionsmodel.cpp:656
 #, kde-format
 msgctxt "@action"
 msgid "Increase Contrast"
 msgstr "კონტრასტის გაზრდა"
 
-#: src/models/actionsmodel.cpp:648
+#: src/models/actionsmodel.cpp:664
 #, kde-format
 msgctxt "@action"
 msgid "Decrease Contrast"
 msgstr "კონტრასტის შემცირება"
 
-#: src/models/actionsmodel.cpp:656
+#: src/models/actionsmodel.cpp:672
 #, kde-format
 msgctxt "@action"
 msgid "Reset Contrast"
 msgstr "კონტრასტის ჩამოყრა"
 
-#: src/models/actionsmodel.cpp:664
+#: src/models/actionsmodel.cpp:680
 #, kde-format
 msgctxt "@action"
 msgid "Increase Brightness"
 msgstr "სიკაშკაშის გაზრდა"
 
-#: src/models/actionsmodel.cpp:672
+#: src/models/actionsmodel.cpp:688
 #, kde-format
 msgctxt "@action"
 msgid "Decrease Brightness"
 msgstr "სიკაშკაშის შემცირება"
 
-#: src/models/actionsmodel.cpp:680
+#: src/models/actionsmodel.cpp:696
 #, kde-format
 msgctxt "@action"
 msgid "Reset Brightness"
 msgstr "სიკაშკაშის ჩამოყრა"
 
-#: src/models/actionsmodel.cpp:688
+#: src/models/actionsmodel.cpp:704
 #, kde-format
 msgctxt "@action"
 msgid "Increase Gamma"
 msgstr "გამას გაზრდა"
 
-#: src/models/actionsmodel.cpp:696
+#: src/models/actionsmodel.cpp:712
 #, kde-format
 msgctxt "@action"
 msgid "Decrease Gamma"
 msgstr "გამას შემცირება"
 
-#: src/models/actionsmodel.cpp:704
+#: src/models/actionsmodel.cpp:720
 #, kde-format
 msgctxt "@action"
 msgid "Reset Gamma"
 msgstr "გამას ჩამოყრა"
 
-#: src/models/actionsmodel.cpp:712
+#: src/models/actionsmodel.cpp:728
 #, kde-format
 msgctxt "@action"
 msgid "Increase Saturation"
 msgstr "გაჯერებულობის გაზრდა"
 
-#: src/models/actionsmodel.cpp:720
+#: src/models/actionsmodel.cpp:736
 #, kde-format
 msgctxt "@action"
 msgid "Decrease Saturation"
 msgstr "გაჯერებულობის შემცირება"
 
-#: src/models/actionsmodel.cpp:728
+#: src/models/actionsmodel.cpp:744
 #, kde-format
 msgctxt "@action"
 msgid "Reset Saturation"
 msgstr "გაჯერებულობის ჩამოყრა"
 
-#: src/models/actionsmodel.cpp:879
+#: src/models/actionsmodel.cpp:895
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -633,7 +653,7 @@ msgstr ""
 "არჩეული მალსახმობი კონფლიქტშია <b>%1</b> ქმედებათან.<br><br>გნებავთ "
 "მალსახმობის თავიდან მინიჭება?"
 
-#: src/models/actionsmodel.cpp:885
+#: src/models/actionsmodel.cpp:901
 #, kde-format
 msgctxt "@action:button"
 msgid "Reassign"
@@ -705,80 +725,86 @@ msgctxt "@label meta modifier key"
 msgid "Meta"
 msgstr "მეტა"
 
-#: src/mpv/mpvitem.cpp:82
+#: src/mpv/mpvitem.cpp:84
 #, kde-format
 msgid "Command line video player"
 msgstr "ბრძანების სტრიქონის ვიდეოდამკვრელი"
 
-#: src/mpv/mpvitem.cpp:89
+#: src/mpv/mpvitem.cpp:91
 #, kde-format
 msgid "Cross-platform solution to record, convert and stream audio and video"
 msgstr ""
 "პლატფორმათაშორისი გადაწყვეტილება ვიდეოსა და აუდიოს ჩაწერის, გადაყვანის და "
 "დასტრიმვისთვის"
 
-#: src/mpv/mpvitem.cpp:323
+#: src/mpv/mpvitem.cpp:227
+#, kde-format
+msgctxt "@info:tooltip osd message shown on seek"
+msgid "%1 / %2"
+msgstr ""
+
+#: src/mpv/mpvitem.cpp:339
 #, kde-format
 msgctxt "@info:tooltip; %1 is a video title/filename"
 msgid "Could not play: %1"
 msgstr "ვერ ვუკრავ: %1"
 
-#: src/mpv/mpvitem.cpp:425
+#: src/mpv/mpvitem.cpp:441
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Volume: %1"
 msgstr "ხმა: %1"
 
-#: src/mpv/mpvitem.cpp:459
+#: src/mpv/mpvitem.cpp:475
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Subtitle timing: +%1 seconds"
 msgstr "სუბტიტრების დრო: +%1 წმ"
 
-#: src/mpv/mpvitem.cpp:461
+#: src/mpv/mpvitem.cpp:477
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Subtitle timing: %1 seconds"
 msgstr "სუბტიტრების დრო: %1 წმ"
 
-#: src/mpv/mpvitem.cpp:510
+#: src/mpv/mpvitem.cpp:526
 #, kde-format
 msgctxt "@info:tooltip; %1 is an absolute path"
 msgid "File doesn't exist: %1"
 msgstr "ფაილი არ არსებობს: %1"
 
-#: src/mpv/mpvitem.cpp:542
+#: src/mpv/mpvitem.cpp:558
 #, kde-format
 msgctxt "%1 current item number, %2 total items count, %3 item name"
 msgid "[%1/%2] %3"
 msgstr "[%1/%2] %3"
 
-#: src/mpv/mpvitem.cpp:555
+#: src/mpv/mpvitem.cpp:571
 #, kde-format
 msgctxt ""
 "@action The \"None\" subtitle track is used to clear/unset selected track"
 msgid "None"
 msgstr "არცერთი"
 
-#: src/mpv/mpvitem.cpp:614
+#: src/mpv/mpvitem.cpp:630
 #, kde-format
 msgctxt "@info:tooltip osd"
 msgid "Screenshot failed"
 msgstr "ეკრანის ანაბეჭდი ჩავარდა"
 
-#: src/mpv/mpvitem.cpp:619
+#: src/mpv/mpvitem.cpp:635
 #, kde-format
 msgctxt "@info:tooltip osd"
 msgid "Screenshot taken"
 msgstr "ეკრანის ანაბეჭდი აღებულია"
 
-#: src/mpv/mpvitem.cpp:621
+#: src/mpv/mpvitem.cpp:637
 #, kde-format
 msgctxt "@info:tooltip osd; is a filename with path"
 msgid "Screenshot: %1"
 msgstr "ეკრანის ანაბეჭდი: %1"
 
-#: src/mpv/mpvitem.cpp:660
+#: src/mpv/mpvitem.cpp:676
 #, kde-format
 msgctxt "Error message when video can't be decoded/played"
 msgid ""
@@ -788,13 +814,13 @@ msgstr ""
 "ვიდეოტრეკი აღმოჩენილი არაა. ალბათ, ვიდეოტრეკის გაშიფვრა/დაკვრა შეუძლებელია "
 "შესაბამისი კოდეკების არარსებობის გამო"
 
-#: src/mpv/mpvitem.cpp:696
+#: src/mpv/mpvitem.cpp:712
 #, kde-format
 msgctxt "@info:tooltip osd"
 msgid "Skipped chapter: %1"
 msgstr "გამოტოვებული თავი: %1"
 
-#: src/mpv/mpvitem.cpp:793
+#: src/mpv/mpvitem.cpp:827
 #, kde-format
 msgctxt ""
 "@info:tooltip; %1 is the track number, %2 is a string in the form: `track."
@@ -802,13 +828,13 @@ msgctxt ""
 msgid "Audio: %1 %2"
 msgstr "აუდიო: %1 %2"
 
-#: src/mpv/mpvitem.cpp:804
+#: src/mpv/mpvitem.cpp:838
 #, kde-format
 msgctxt "@info:tooltip; osd message when no sub is selected"
 msgid "Subtitle: none"
 msgstr "სუბტიტრები: არცერთი"
 
-#: src/mpv/mpvitem.cpp:810 src/mpv/mpvitem.cpp:827
+#: src/mpv/mpvitem.cpp:844 src/mpv/mpvitem.cpp:861
 #, kde-format
 msgctxt ""
 "@info:tooltip; %1 is the track number, %2 is a string in the form: `track."
@@ -816,158 +842,173 @@ msgctxt ""
 msgid "Subtitle: %1 %2"
 msgstr "სუბტიტრები: %1 %2"
 
-#: src/mpv/mpvitem.cpp:821
+#: src/mpv/mpvitem.cpp:855
 #, kde-format
 msgctxt "@info:tooltip; osd message when no sub is selected"
 msgid "Secondary subtitle: none"
 msgstr "დამხმარე სუბტიტრი: არცერთი"
 
-#: src/Playlist/Playlist.qml:118
+#: src/Playlist/Playlist.qml:99 src/Playlist/Playlist.qml:509
+msgctxt "@placeholder"
+msgid "playlist name"
+msgstr "დასაკრავი სიის სახელი"
+
+#: src/Playlist/Playlist.qml:100
+msgctxt "@action:button"
+msgid "Clone"
+msgstr ""
+
+#: src/Playlist/Playlist.qml:137
 msgctxt "@action:button"
 msgid "Add new playlist"
 msgstr "ახალი დასაკრავი სიის დამატება"
 
-#: src/Playlist/Playlist.qml:131
+#: src/Playlist/Playlist.qml:150
 msgctxt "@action:button"
 msgid "Search"
 msgstr "ძებნა"
 
-#: src/Playlist/Playlist.qml:153
+#: src/Playlist/Playlist.qml:182
 msgctxt "@action:button"
 msgid "Add…"
 msgstr "დამატება…"
 
-#: src/Playlist/Playlist.qml:159
+#: src/Playlist/Playlist.qml:188
 msgctxt "@action:button"
 msgid "Folder"
 msgstr "საქაღალდე"
 
-#: src/Playlist/Playlist.qml:167
+#: src/Playlist/Playlist.qml:196
 msgctxt "@action:button"
 msgid "Files"
 msgstr "ფაილები"
 
-#: src/Playlist/Playlist.qml:175
+#: src/Playlist/Playlist.qml:204
 msgctxt "@action:button"
 msgid "URL"
 msgstr "URL"
 
-#: src/Playlist/Playlist.qml:185
+#: src/Playlist/Playlist.qml:214
 msgctxt "@action:button"
 msgid "Playlist"
 msgstr "დასაკრავი სია"
 
-#: src/Playlist/Playlist.qml:194
+#: src/Playlist/Playlist.qml:223
 msgctxt "@action:button"
 msgid "Sort"
 msgstr "დალაგება"
 
-#: src/Playlist/Playlist.qml:201
+#: src/Playlist/Playlist.qml:230
 msgctxt "@action:button"
 msgid "Ascending"
 msgstr "აღმავალი"
 
-#: src/Playlist/Playlist.qml:218
+#: src/Playlist/Playlist.qml:247
 msgctxt "@action:button"
 msgid "Descending"
 msgstr "დაღმავალი"
 
-#: src/Playlist/Playlist.qml:241
+#: src/Playlist/Playlist.qml:270
 msgctxt "@action:button"
 msgid "None"
 msgstr "არცერთი"
 
-#: src/Playlist/Playlist.qml:251
+#: src/Playlist/Playlist.qml:280
 msgctxt "@action:button"
 msgid "File Name"
 msgstr "ფაილის სახელი"
 
-#: src/Playlist/Playlist.qml:261
+#: src/Playlist/Playlist.qml:290
 msgctxt "@action:button"
 msgid "Title"
 msgstr "სათაური"
 
-#: src/Playlist/Playlist.qml:271
+#: src/Playlist/Playlist.qml:300
 msgctxt "@action:button"
 msgid "Duration"
 msgstr "ხანგრძლივობა"
 
-#: src/Playlist/Playlist.qml:281
+#: src/Playlist/Playlist.qml:310
 msgctxt "@action:button"
 msgid "Modified Date"
 msgstr "შეცვლის თარიღი"
 
-#: src/Playlist/Playlist.qml:291
+#: src/Playlist/Playlist.qml:320
 msgctxt "@action:button"
 msgid "File Size"
 msgstr "ფაილის ზომა"
 
-#: src/Playlist/Playlist.qml:301
+#: src/Playlist/Playlist.qml:330
 msgctxt "@action:button, as in 'Track no on a Audio CD', not 'subtitle track'"
 msgid "Track No"
 msgstr "აუდიობილიკის #"
 
-#: src/Playlist/Playlist.qml:311
+#: src/Playlist/Playlist.qml:340
 msgctxt "@action:button"
 msgid "Sample Rate"
 msgstr "სემპლების სიხშირე"
 
-#: src/Playlist/Playlist.qml:321
+#: src/Playlist/Playlist.qml:350
 msgctxt "@action:button"
 msgid "Bitrate"
 msgstr "ბიტური სიჩქარე"
 
-#: src/Playlist/Playlist.qml:336
+#: src/Playlist/Playlist.qml:365
+msgctxt "@action:button"
+msgid "Manual"
+msgstr ""
+
+#: src/Playlist/Playlist.qml:376
 msgctxt "@action:button"
 msgid "Custom…"
 msgstr "ხელით…"
 
-#: src/Playlist/Playlist.qml:347
+#: src/Playlist/Playlist.qml:387
 msgctxt "@action:button"
 msgid "Playback"
 msgstr "დაკვრა"
 
-#: src/Playlist/Playlist.qml:353
+#: src/Playlist/Playlist.qml:393
 msgctxt "@action:button"
 msgid "Repeat playlist"
 msgstr "დასაკრავი სიის გამეორება"
 
-#: src/Playlist/Playlist.qml:364
+#: src/Playlist/Playlist.qml:404
 msgctxt "@action:button"
 msgid "Stop after last item"
 msgstr "გაჩერება ბოლო ელემენტის შემდეგ"
 
-#: src/Playlist/Playlist.qml:374
+#: src/Playlist/Playlist.qml:414
 msgctxt "@action:button"
 msgid "Repeat item"
 msgstr "გამეორება"
 
-#: src/Playlist/Playlist.qml:385
+#: src/Playlist/Playlist.qml:425
 msgctxt "@action:button"
 msgid "Stop after item"
 msgstr "გაჩერება ელემენტის შემდეგ"
 
-#: src/Playlist/Playlist.qml:395
+#: src/Playlist/Playlist.qml:435
 msgctxt "@action:button"
 msgid "Random Playback"
 msgstr "შემთხვევითი დაკვრა"
 
-#: src/Playlist/Playlist.qml:407
+#: src/Playlist/Playlist.qml:447
 msgctxt "@action:button"
 msgid "Clear"
 msgstr "გასუფთავება"
 
-#: src/Playlist/Playlist.qml:415
+#: src/Playlist/Playlist.qml:455
 msgctxt "@action:button"
 msgid "Save As"
 msgstr "შენახვა, როგორც"
 
-#: src/Playlist/Playlist.qml:425
+#: src/Playlist/Playlist.qml:465
 msgctxt "@action:inmenu"
 msgid "Update all metadata"
 msgstr "ყველა მეტამონაცემის განახლება"
 
-#: src/Playlist/Playlist.qml:433
+#: src/Playlist/Playlist.qml:473
 msgctxt "@info:tooltip"
 msgid ""
 "Update metadata for all files in the playlist\n"
@@ -980,12 +1021,12 @@ msgstr ""
 "მეტამონაცემების განახლება მონაცემთა ბაზაში, როცა მეტამონაცემები ფაილშია.\n"
 "უფრო სწრაფი მიღებისთვის მეტამონაცემების შენახვა მონაცემთა ბაზაში მოხდება."
 
-#: src/Playlist/Playlist.qml:449 src/Playlist/Playlist.qml:470
+#: src/Playlist/Playlist.qml:489 src/Playlist/Playlist.qml:510
 msgctxt "@action:button"
 msgid "Add"
 msgstr "დამატება"
 
-#: src/Playlist/Playlist.qml:452 src/qml/Main.qml:321
+#: src/Playlist/Playlist.qml:492 src/qml/Main.qml:321
 msgctxt "@info"
 msgid ""
 "Neither <a href=\"https://github.com/yt-dlp/yt-dlp\">yt-dlp</a> nor <a href="
@@ -994,32 +1035,7 @@ msgstr ""
 "აღმოჩენილია არც <a href=\"https://github.com/yt-dlp/yt-dlp\">yt-dlp</a> და "
 "არც <a href=\"https://github.com/ytdl-org/youtube-dl\">youtube-dl</a."
 
-#: src/Playlist/Playlist.qml:469
-msgctxt "@placeholder"
-msgid "playlist name"
-msgstr "დასაკრავი სიის სახელი"
-
-#: src/Playlist/Playlist.qml:557 src/Playlist/PlaylistItemContextMenu.qml:114
-msgctxt "@action:inmenu"
-msgid "Select All"
-msgstr "ყველაფრის მონიშვნა"
-
-#: src/Playlist/Playlist.qml:562 src/Playlist/PlaylistItemContextMenu.qml:119
-msgctxt "@action:inmenu"
-msgid "Deselect All"
-msgstr "მონიშვნის მოხსნა"
-
-#: src/Playlist/Playlist.qml:567 src/Playlist/PlaylistItemContextMenu.qml:124
-msgctxt "@action:inmenu"
-msgid "Invert Selection"
-msgstr "მონიშვნის ინვერსია"
-
-#: src/Playlist/Playlist.qml:574 src/Playlist/PlaylistItemContextMenu.qml:152
-msgctxt "@action:inmenu"
-msgid "Scroll to Playing Item"
-msgstr "დაკვრად ელემენტზე გადახვევა"
-
-#: src/Playlist/Playlist.qml:660 src/Settings/VideoPage.qml:74
+#: src/Playlist/Playlist.qml:611 src/Settings/VideoPage.qml:74
 msgctxt "@title:window"
 msgid "Select file"
 msgstr "აირჩიეთ ფაილი"
@@ -1039,63 +1055,27 @@ msgctxt "@label sort"
 msgid "Sorting"
 msgstr "დალაგება"
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:98
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:358
-msgctxt "@action:inmenu"
-msgid "Filter"
-msgstr "ფილტრი"
-
 #: src/Playlist/PlaylistAdvancedSortWindow.qml:117
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:377
-msgctxt "@title:menu"
-msgid "Filter"
-msgstr "ფილტრი"
-
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:124
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:384
-msgctxt "@action:inmenu all"
-msgid "All"
-msgstr "ყველა"
-
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:135
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:395
-msgctxt "@action:inmenu file"
-msgid "File"
-msgstr "ფაილი"
-
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:146
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:406
-msgctxt "@action:inmenu audio"
-msgid "Audio"
-msgstr "აუდიო"
-
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:157
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:417
-msgctxt "@action:inmenu video"
-msgid "Video"
-msgstr "ვიდეო"
-
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:204
 msgctxt "@action:inmenu"
 msgid "Ascending"
 msgstr "აღმავალი"
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:217
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:130
 msgctxt "@action:inmenu"
 msgid "Descending"
 msgstr "დაღმავალი"
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:333
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:234
 msgctxt "@label group"
 msgid "Grouping"
 msgstr "დაჯგუფება"
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:432
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:247
 msgctxt "@action:inmenu"
 msgid "Show Sections"
 msgstr "სექციების ჩვენება"
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:442
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:257
 msgctxt "@info:tooltip"
 msgid ""
 "Show/Hide section labels in the playlist view. <br>If the playlist is not "
@@ -1106,77 +1086,107 @@ msgstr ""
 "დალაგებული არაა ჩასმული ჯგუფის თვისებების მიმდევრობით, სექციები, შეიძლება, "
 "უნიკალური არ იყოს."
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:553
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:356
 msgctxt "@action:inmenu add new line button"
 msgid "Add New Line"
 msgstr "ახალი ხაზის დამატება"
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:768
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:405
+msgctxt "@action:inmenu"
+msgid "Filter"
+msgstr "ფილტრი"
+
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:424
+msgctxt "@title:menu"
+msgid "Filter"
+msgstr "ფილტრი"
+
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:431
+msgctxt "@action:inmenu all"
+msgid "All"
+msgstr "ყველა"
+
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:441
+msgctxt "@action:inmenu file"
+msgid "File"
+msgstr "ფაილი"
+
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:451
+msgctxt "@action:inmenu audio"
+msgid "Audio"
+msgstr "აუდიო"
+
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:461
+msgctxt "@action:inmenu video"
+msgid "Video"
+msgstr "ვიდეო"
+
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:637
 msgctxt "@info:tooltip show blank"
 msgid "Property is hidden if empty or not unique."
 msgstr "თვისება დამალულია, თუ ის ან ცარიელია, ან უნიკალური არაა."
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:770
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:639
 msgctxt "@info:tooltip hide blank"
 msgid "Property is shown, if empty a placeholder will be shown."
 msgstr "თვისება ნაჩვენებია, თუ ნაჩვენებია ადგილმჭერის დაცარიელება."
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:775
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:644
 msgctxt "@info:tooltip group order"
 msgid "Sort ascending"
 msgstr "დალაგება მატებით"
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:777
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:646
 msgctxt "@info:tooltip group order"
 msgid "Sort descending"
 msgstr "დალაგება კლებით"
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:779
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:648
 msgctxt "@info:tooltip group order"
 msgid "Same as primary sort order"
 msgstr "იგივე, რაც ძირითადი დალაგების მიმდევრობა"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:25
+#: src/Playlist/PlaylistItemContextMenu.qml:26
 msgctxt "@action:inmenu"
 msgid "Open Containing Folder"
 msgstr "შემცველი საქაღალდის გახსნა"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:32
+#: src/Playlist/PlaylistItemContextMenu.qml:33
 msgctxt "@action:inmenu"
 msgid "Open in Browser"
 msgstr "ბრაუზერში გახსნა"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:44
+#: src/Playlist/PlaylistItemContextMenu.qml:45
 msgctxt "@action:inmenu"
 msgid "Open in Thumbnail Generator"
 msgstr "გახსნა მინიატურების გენერატორში"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:63
+#: src/Playlist/PlaylistItemContextMenu.qml:64
 msgctxt "@action:inmenu %1 is 'MediaInfo' (app name)"
 msgid "Open in %1"
 msgstr "%1-ში გახსნა"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:76
+#: src/Playlist/PlaylistItemContextMenu.qml:77
 msgctxt "@action:inmenu"
 msgid "Copy Name"
 msgstr "სახელის კოპირება"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:83
+#: src/Playlist/PlaylistItemContextMenu.qml:84
 msgctxt "@action:inmenu"
 msgid "Copy Path"
 msgstr "ბილიკის კოპირება"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:84
+#: src/Playlist/PlaylistItemContextMenu.qml:85
 msgctxt "@action:inmenu"
 msgid "Copy URL"
 msgstr "URL-ის კოპირება"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:92
+#: src/Playlist/PlaylistItemContextMenu.qml:93
 msgctxt "@action:inmenu"
 msgid "Update metadata"
 msgstr "მეტამონაცემების განახლება"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:100
+#: src/Playlist/PlaylistItemContextMenu.qml:101
 msgctxt "@info:tooltip"
 msgid ""
 "Update metadata in the database with metadata inside the file.\n"
@@ -1185,279 +1195,309 @@ msgstr ""
 "მეტამონაცემების განახლება მონაცემთა ბაზაში, როცა მეტამონაცემები ფაილშია.\n"
 "უფრო სწრაფი მიღებისთვის მეტამონაცემების შენახვა მონაცემთა ბაზაში მოხდება."
 
-#: src/Playlist/PlaylistItemContextMenu.qml:131
+#: src/Playlist/PlaylistItemContextMenu.qml:115
+#: src/Playlist/PlaylistView.qml:78
+msgctxt "@action:inmenu"
+msgid "Select All"
+msgstr "ყველაფრის მონიშვნა"
+
+#: src/Playlist/PlaylistItemContextMenu.qml:120
+#: src/Playlist/PlaylistView.qml:83
+msgctxt "@action:inmenu"
+msgid "Deselect All"
+msgstr "მონიშვნის მოხსნა"
+
+#: src/Playlist/PlaylistItemContextMenu.qml:125
+#: src/Playlist/PlaylistView.qml:88
+msgctxt "@action:inmenu"
+msgid "Invert Selection"
+msgstr "მონიშვნის ინვერსია"
+
+#: src/Playlist/PlaylistItemContextMenu.qml:132
 msgctxt "@action:inmenu"
 msgid "Remove from Playlist"
 msgstr "დასაკრავი სიიდან წაშლა"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:138
+#: src/Playlist/PlaylistItemContextMenu.qml:139
 msgctxt "@action:inmenu"
 msgid "Remove Selected from Playlist"
 msgstr "მონიშნულის წაშლა დასაკრავი"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:145
-#: src/Playlist/PlaylistTabDelegate.qml:306
+#: src/Playlist/PlaylistItemContextMenu.qml:146
+#: src/Playlist/PlaylistTabDelegate.qml:303
 msgctxt "@action:inmenu"
 msgid "Rename"
 msgstr "სახელის გადარქმევა"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:164
+#: src/Playlist/PlaylistItemContextMenu.qml:153
+#: src/Playlist/PlaylistView.qml:95
+msgctxt "@action:inmenu"
+msgid "Scroll to Playing Item"
+msgstr "დაკვრად ელემენტზე გადახვევა"
+
+#: src/Playlist/PlaylistItemContextMenu.qml:162
 msgctxt "@action:inmenu"
 msgid "Move File to Trash"
 msgstr "ფაილის გადატანა ნაგვის ყუთში"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:171
+#: src/Playlist/PlaylistItemContextMenu.qml:169
 msgctxt "@action:inmenu"
 msgid "Move Selected Files to Trash"
 msgstr "მონიშნული ფაილების გადატანა ნაგვის ყუთში"
 
-#: src/Playlist/playlistsmanager.cpp:213
+#: src/Playlist/playlistsmanager.cpp:215
 #, kde-format
 msgctxt "@info:tooltip; %1 playlist with same name"
 msgid "Playlists with same name is not allowed: %1"
 msgstr "დასაკრავი სიები იგივე სახელით დაშვებული არაა: %1"
 
-#: src/Playlist/playlistsortproxymodel.cpp:32
+#: src/Playlist/playlistsortproxymodel.cpp:33
 #, kde-format
 msgctxt "@label:button file name"
 msgid "File Name"
 msgstr "ფაილის სახელი"
 
-#: src/Playlist/playlistsortproxymodel.cpp:38
+#: src/Playlist/playlistsortproxymodel.cpp:39
 #, kde-format
 msgctxt "@label:button duration"
 msgid "Duration"
 msgstr "ხანგრძლივობა"
 
-#: src/Playlist/playlistsortproxymodel.cpp:44
+#: src/Playlist/playlistsortproxymodel.cpp:45
 #, kde-format
 msgctxt "@label:button date"
 msgid "Date"
 msgstr "თარიღი"
 
-#: src/Playlist/playlistsortproxymodel.cpp:50
+#: src/Playlist/playlistsortproxymodel.cpp:51
 #, kde-format
 msgctxt "@label:button file size"
 msgid "File Size"
 msgstr "ფაილის ზომა"
 
-#: src/Playlist/playlistsortproxymodel.cpp:56
+#: src/Playlist/playlistsortproxymodel.cpp:57
 #, kde-format
 msgctxt "@label:button title"
 msgid "Title"
 msgstr "სათაური"
 
-#: src/Playlist/playlistsortproxymodel.cpp:62
+#: src/Playlist/playlistsortproxymodel.cpp:63
 #, kde-format
 msgctxt "@label:button, as in 'Track no on a Audio CD', not 'subtitle track'"
 msgid "Track No"
 msgstr "აუდიობილიკის #"
 
-#: src/Playlist/playlistsortproxymodel.cpp:68
+#: src/Playlist/playlistsortproxymodel.cpp:69
 #, kde-format
 msgctxt "@label:button sample rate"
 msgid "Sample Rate"
 msgstr "სემპლების სიხშირე"
 
-#: src/Playlist/playlistsortproxymodel.cpp:74
+#: src/Playlist/playlistsortproxymodel.cpp:75
 #, kde-format
 msgctxt "@label:button bitrate"
 msgid "Bitrate"
 msgstr "ბიტური სიჩქარე"
 
-#: src/Playlist/playlistsortproxymodel.cpp:81
+#: src/Playlist/playlistsortproxymodel.cpp:82
 #, kde-format
 msgctxt "@label:button folder"
 msgid "Folder"
 msgstr "საქაღალდე"
 
-#: src/Playlist/playlistsortproxymodel.cpp:88
+#: src/Playlist/playlistsortproxymodel.cpp:89
 #, kde-format
 msgctxt "@label:button file type"
 msgid "Type"
 msgstr "ტიპი"
 
-#: src/Playlist/playlistsortproxymodel.cpp:95
+#: src/Playlist/playlistsortproxymodel.cpp:96
 #, kde-format
 msgctxt "@label:button file extension"
 msgid "Extension"
 msgstr "გაფართოება"
 
-#: src/Playlist/playlistsortproxymodel.cpp:102
+#: src/Playlist/playlistsortproxymodel.cpp:103
 #, kde-format
 msgctxt "@label:button disc no"
 msgid "Disc No"
 msgstr "დისკის #"
 
-#: src/Playlist/playlistsortproxymodel.cpp:109
+#: src/Playlist/playlistsortproxymodel.cpp:110
 #, kde-format
 msgctxt "@label:button release year"
 msgid "Release Year"
 msgstr "გამოშვების წელი"
 
-#: src/Playlist/playlistsortproxymodel.cpp:116
+#: src/Playlist/playlistsortproxymodel.cpp:117
 #, kde-format
 msgctxt "@label:button genre"
 msgid "Genre"
 msgstr "ჟანრი"
 
-#: src/Playlist/playlistsortproxymodel.cpp:123
+#: src/Playlist/playlistsortproxymodel.cpp:124
 #, kde-format
 msgctxt "@label:button album"
 msgid "Album"
 msgstr "ალბომი"
 
-#: src/Playlist/playlistsortproxymodel.cpp:130
+#: src/Playlist/playlistsortproxymodel.cpp:131
 #, kde-format
 msgctxt "@label:button artist"
 msgid "Artist"
 msgstr "შემსრულებელი"
 
-#: src/Playlist/playlistsortproxymodel.cpp:137
+#: src/Playlist/playlistsortproxymodel.cpp:138
 #, kde-format
 msgctxt "@label:button album artist"
 msgid "Album Artist"
 msgstr "ალბომის შემსრულებელი"
 
-#: src/Playlist/playlistsortproxymodel.cpp:144
+#: src/Playlist/playlistsortproxymodel.cpp:145
 #, kde-format
 msgctxt "@label:button composer"
 msgid "Composer"
 msgstr "კომპოზიტორი"
 
-#: src/Playlist/playlistsortproxymodel.cpp:151
+#: src/Playlist/playlistsortproxymodel.cpp:152
 #, kde-format
 msgctxt "@label:button lyricist"
 msgid "Lyricist"
 msgstr "ლირიკოსი"
 
-#: src/Playlist/playlistsortproxymodel.cpp:158
+#: src/Playlist/playlistsortproxymodel.cpp:159
 #, kde-format
 msgctxt "@label:button audio codec"
 msgid "Audio Codec"
 msgstr "აუდიოკოდეკი"
 
-#: src/Playlist/playlistsortproxymodel.cpp:165
+#: src/Playlist/playlistsortproxymodel.cpp:166
 #, kde-format
 msgctxt "@label:button framerate"
 msgid "Framerate"
 msgstr "კადრების სიჩქარე"
 
-#: src/Playlist/playlistsortproxymodel.cpp:172
+#: src/Playlist/playlistsortproxymodel.cpp:173
 #, kde-format
 msgctxt "@label:button video codec"
 msgid "Video Codec"
 msgstr "ვიდეოკოდეკი"
 
-#: src/Playlist/playlistsortproxymodel.cpp:179
+#: src/Playlist/playlistsortproxymodel.cpp:180
 #, kde-format
 msgctxt "@label:button video orientation"
 msgid "Orientation"
 msgstr "ორიენტაცია"
 
-#: src/Playlist/playlistsortproxymodel.cpp:186
+#: src/Playlist/playlistsortproxymodel.cpp:187
 #, kde-format
 msgctxt "@label:button resolution"
 msgid "Resolution"
 msgstr "გარჩევადობა"
 
-#: src/Playlist/playlistsortproxymodel.cpp:339
+#: src/Playlist/playlistsortproxymodel.cpp:194
+#, kde-format
+msgctxt "@label:button manual sorting"
+msgid "Manual"
+msgstr ""
+
+#: src/Playlist/playlistsortproxymodel.cpp:346
 #, kde-format
 msgctxt "@label:button put new line"
 msgid "New Line"
 msgstr "ახალი ხაზი"
 
-#: src/Playlist/playlistsortproxymodel.cpp:527
+#: src/Playlist/playlistsortproxymodel.cpp:555
 #, kde-format
 msgctxt "@title:group"
 msgid "No Genre"
 msgstr "ჟანრის გარეშე"
 
-#: src/Playlist/playlistsortproxymodel.cpp:528
+#: src/Playlist/playlistsortproxymodel.cpp:556
 #, kde-format
 msgctxt "@title:group"
 msgid "No Album"
 msgstr "ალბომის გარეშე"
 
-#: src/Playlist/playlistsortproxymodel.cpp:529
+#: src/Playlist/playlistsortproxymodel.cpp:557
 #, kde-format
 msgctxt "@title:group"
 msgid "No Artist"
 msgstr "შემსრულებლის გარეშე"
 
-#: src/Playlist/playlistsortproxymodel.cpp:530
+#: src/Playlist/playlistsortproxymodel.cpp:558
 #, kde-format
 msgctxt "@title:group"
 msgid "No Album Artist"
 msgstr "ალბომის შემსრულებლის გარეშე"
 
-#: src/Playlist/playlistsortproxymodel.cpp:531
+#: src/Playlist/playlistsortproxymodel.cpp:559
 #, kde-format
 msgctxt "@title:group"
 msgid "No Composer"
 msgstr "კომპოზიტორის გარეშე"
 
-#: src/Playlist/playlistsortproxymodel.cpp:532
+#: src/Playlist/playlistsortproxymodel.cpp:560
 #, kde-format
 msgctxt "@title:group"
 msgid "No Lyricist"
 msgstr "ლირიკოსის გარეშე"
 
-#: src/Playlist/playlistsortproxymodel.cpp:533
+#: src/Playlist/playlistsortproxymodel.cpp:561
 #, kde-format
 msgctxt "@title:group"
 msgid "No Release Year"
 msgstr "გამოშვების წლის გარეშე"
 
-#: src/Playlist/playlistsortproxymodel.cpp:534
+#: src/Playlist/playlistsortproxymodel.cpp:562
 #, kde-format
 msgctxt "@title:group"
 msgid "Not a Video"
 msgstr "ვიდეო არაა"
 
-#: src/Playlist/playlistsortproxymodel.cpp:535
+#: src/Playlist/playlistsortproxymodel.cpp:563
 #, kde-format
 msgctxt "@title:group"
 msgid "No Audio Codec"
 msgstr "აუდიოკოდეკის გარეშე"
 
-#: src/Playlist/playlistsortproxymodel.cpp:536
+#: src/Playlist/playlistsortproxymodel.cpp:564
 #, kde-format
 msgctxt "@title:group"
 msgid "No Video Codec"
 msgstr "ვიდეოკოდეკის გარეშე"
 
-#: src/Playlist/playlistsortproxymodel.cpp:559
+#: src/Playlist/playlistsortproxymodel.cpp:587
 #, kde-format
 msgctxt "@title:group disc"
 msgid "Disc"
 msgstr "დისკი"
 
-#: src/Playlist/playlistsortproxymodel.cpp:614
+#: src/Playlist/playlistsortproxymodel.cpp:642
 #, kde-format
 msgctxt "@title:group"
 msgid "Video File"
 msgstr "ვიდეოფაილი"
 
-#: src/Playlist/playlistsortproxymodel.cpp:617
+#: src/Playlist/playlistsortproxymodel.cpp:645
 #, kde-format
 msgctxt "@title:group"
 msgid "Audio File"
 msgstr "აუდიო ფაილი"
 
-#: src/Playlist/playlistsortproxymodel.cpp:641
+#: src/Playlist/playlistsortproxymodel.cpp:669
 #, kde-format
 msgctxt "@title:group"
 msgid "Landscape"
 msgstr "ლანდშაფტი"
 
-#: src/Playlist/playlistsortproxymodel.cpp:645
+#: src/Playlist/playlistsortproxymodel.cpp:673
 #, kde-format
 msgctxt "@title:group"
 msgid "Portrait"
 msgstr "პორტრეტი"
 
-#: src/Playlist/playlistsortproxymodel.cpp:649
+#: src/Playlist/playlistsortproxymodel.cpp:677
 #, kde-format
 msgctxt "@title:group"
 msgid "Square"
@@ -1473,104 +1513,109 @@ msgctxt "@info:tooltip"
 msgid "Click and hold"
 msgstr "დააწკაპუნეთ და გეჭიროთ"
 
-#: src/Playlist/PlaylistTabDelegate.qml:312
+#: src/Playlist/PlaylistTabDelegate.qml:309
+msgctxt "@action:inmenu"
+msgid "Clone"
+msgstr ""
+
+#: src/Playlist/PlaylistTabDelegate.qml:315
 msgctxt "@action:inmenu"
 msgid "Remove"
 msgstr "წაშლა"
 
-#: src/qml/Actions.qml:192
+#: src/qml/Actions.qml:194
 msgctxt ""
 "osd message when trying to open subtitle selection dialog while no file is "
 "open"
 msgid "Can’t load subtitle when no file is open"
 msgstr "სუბტიტრების ჩატვირთვა შეუძლებელია, როცა ღია ფაილი არ არსებობს"
 
-#: src/qml/Actions.qml:211 src/qml/Actions.qml:217 src/qml/Actions.qml:222
+#: src/qml/Actions.qml:213 src/qml/Actions.qml:219 src/qml/Actions.qml:224
 msgctxt "@info:tooltip"
 msgid "Playback speed: %1"
 msgstr "დაკვრის სიჩქარე: %1"
 
-#: src/qml/Actions.qml:324
+#: src/qml/Actions.qml:326
 msgctxt "@info:tooltip; %1 is the timestamp where the loop starts"
 msgid "Loop start: %1"
 msgstr "მარყუჟის დასაწყისი: %1"
 
-#: src/qml/Actions.qml:333
+#: src/qml/Actions.qml:335
 msgctxt "@info:tooltip, use en dash for the range"
 msgid "Loop: %1–%2"
 msgstr "მარყუჟი: %1 - %2"
 
-#: src/qml/Actions.qml:341
+#: src/qml/Actions.qml:343
 msgctxt "@info:tooltip"
 msgid "Loop cleared"
 msgstr "მარყუჟი წაიშალა"
 
-#: src/qml/Actions.qml:362
+#: src/qml/Actions.qml:364
 msgctxt "@info:tooltip"
 msgid "Subtitles off"
 msgstr "სუბტიტრები გამორთულია"
 
-#: src/qml/Actions.qml:362
+#: src/qml/Actions.qml:364
 msgctxt "@info:tooltip"
 msgid "Subtitles on"
 msgstr "სუბტიტრები ჩართულია"
 
-#: src/qml/Actions.qml:378 src/qml/Actions.qml:385
+#: src/qml/Actions.qml:380 src/qml/Actions.qml:387
 msgctxt "@info:tooltip"
 msgid "Subtitle scale: %1"
 msgstr "სუბტიტრების მასშტაბი: %1"
 
-#: src/qml/Actions.qml:400
+#: src/qml/Actions.qml:402
 msgctxt "@info:tooltip"
 msgid "Deinterlace: %1"
 msgstr "დეინტერლეისი: %1"
 
-#: src/qml/Actions.qml:466 src/qml/Actions.qml:473
+#: src/qml/Actions.qml:476 src/qml/Actions.qml:483
 msgctxt "@info:tooltip"
 msgid "Zoom: %1"
 msgstr "გადიდება: %1"
 
-#: src/qml/Actions.qml:479
+#: src/qml/Actions.qml:489
 msgctxt "@info:tooltip"
 msgid "Zoom: 0"
 msgstr "გადიდება: 0"
 
-#: src/qml/Actions.qml:486 src/qml/Actions.qml:493
+#: src/qml/Actions.qml:496 src/qml/Actions.qml:503
 msgctxt "@info:tooltip"
 msgid "Contrast: %1"
 msgstr "კონტრასტი: %1"
 
-#: src/qml/Actions.qml:499
+#: src/qml/Actions.qml:509
 msgctxt "@info:tooltip"
 msgid "Contrast: 0"
 msgstr "კონტრასტი: 0"
 
-#: src/qml/Actions.qml:506 src/qml/Actions.qml:513
+#: src/qml/Actions.qml:516 src/qml/Actions.qml:523
 msgctxt "@info:tooltip"
 msgid "Brightness: %1"
 msgstr "სიკაშკაშე: %1"
 
-#: src/qml/Actions.qml:519
+#: src/qml/Actions.qml:529
 msgctxt "@info:tooltip"
 msgid "Brightness: 0"
 msgstr "სიკაშკაშე: 0"
 
-#: src/qml/Actions.qml:526 src/qml/Actions.qml:533
+#: src/qml/Actions.qml:536 src/qml/Actions.qml:543
 msgctxt "@info:tooltip"
 msgid "Gamma: %1"
 msgstr "გამა: %1"
 
-#: src/qml/Actions.qml:539
+#: src/qml/Actions.qml:549
 msgctxt "@info:tooltip"
 msgid "Gamma: 0"
 msgstr "გამა: 0"
 
-#: src/qml/Actions.qml:546 src/qml/Actions.qml:553
+#: src/qml/Actions.qml:556 src/qml/Actions.qml:563
 msgctxt "@info:tooltip"
 msgid "Saturation: %1"
 msgstr "გაჯერებულობა: %1"
 
-#: src/qml/Actions.qml:559
+#: src/qml/Actions.qml:569
 msgctxt "@info:tooltip"
 msgid "Saturation: 0"
 msgstr "გაჯერებულობა: 0"
@@ -1720,12 +1765,12 @@ msgctxt "@action:intoolbar"
 msgid "Audio"
 msgstr "აუდიო"
 
-#: src/qml/HProgressBar.qml:331
+#: src/qml/HProgressBar.qml:373
 msgctxt "@action:inmenu"
 msgid "Skip Chapters"
 msgstr "თავების გამოტოვება"
 
-#: src/qml/HProgressBar.qml:339
+#: src/qml/HProgressBar.qml:381
 msgctxt "@info:tooltip"
 msgid ""
 "Automatically skips chapters containing certain words/characters.\n"
@@ -3336,73 +3381,79 @@ msgstr ""
 "საშუალებას გაძლევთ დროებით გადაფაროთ yt-dlp ფორმატის არჩევანის პარამეტრი. "
 "ჩანაცვლდება, თუ პარამეტრი გრაფიკული ინტერფეისით შეიცვალა"
 
-#: src/Utilities/osdutils.cpp:77
+#: src/Utilities/osdutils.cpp:78
 #, kde-format
 msgctxt "@option:check"
 msgid "AB loop"
 msgstr "AB მარყუჟი"
 
-#: src/Utilities/osdutils.cpp:78
+#: src/Utilities/osdutils.cpp:79
 #, kde-format
 msgctxt "@option:check"
 msgid "Image adjustments (contrast, brightness, gamma and saturation)"
 msgstr "გამოსახულების გასწორება (კონტრასტი, სიკაშკაშე, გამა და გაჯერებულობა)"
 
-#: src/Utilities/osdutils.cpp:79
+#: src/Utilities/osdutils.cpp:80
 #, kde-format
 msgctxt "@option:check"
 msgid "Playback speed change"
 msgstr "დაკვრის სიჩქარის შეცვლა"
 
-#: src/Utilities/osdutils.cpp:80
+#: src/Utilities/osdutils.cpp:81
 #, kde-format
 msgctxt "@option:check"
 msgid "Playing new file"
 msgstr "მიმდინარეობს ახალი ფაილის დაკვრა"
 
-#: src/Utilities/osdutils.cpp:81
+#: src/Utilities/osdutils.cpp:82
+#, kde-format
+msgctxt "@option:check"
+msgid "On seek"
+msgstr ""
+
+#: src/Utilities/osdutils.cpp:83
 #, kde-format
 msgctxt "@option:check"
 msgid "Skip chapter"
 msgstr "თავის გამოტოვება"
 
-#: src/Utilities/osdutils.cpp:82
+#: src/Utilities/osdutils.cpp:84
 #, kde-format
 msgctxt "@option:check"
 msgid "Subtitle scale change"
 msgstr "სუბტიტრების მასშტაბის შეცვლა"
 
-#: src/Utilities/osdutils.cpp:83
+#: src/Utilities/osdutils.cpp:85
 #, kde-format
 msgctxt "@option:check"
 msgid "Subtitle timing change"
 msgstr "სუბტიტრების დროის შეცვლა"
 
-#: src/Utilities/osdutils.cpp:84
+#: src/Utilities/osdutils.cpp:86
 #, kde-format
 msgctxt "@option:check"
 msgid "Taking screenshot"
 msgstr "ეკრანის ანაბეჭდის აღება"
 
-#: src/Utilities/osdutils.cpp:85
+#: src/Utilities/osdutils.cpp:87
 #, kde-format
 msgctxt "@option:check"
 msgid "Toggle deinterlace"
 msgstr "დეინტერლეისინგის გადართვა"
 
-#: src/Utilities/osdutils.cpp:86
+#: src/Utilities/osdutils.cpp:88
 #, kde-format
 msgctxt "@option:check"
 msgid "Toggle subtitle"
 msgstr "სუბტიტრების გადართვა"
 
-#: src/Utilities/osdutils.cpp:87
+#: src/Utilities/osdutils.cpp:89
 #, kde-format
 msgctxt "@option:check"
 msgid "Track change"
 msgstr "ტრეკის შეცვლა"
 
-#: src/Utilities/osdutils.cpp:88
+#: src/Utilities/osdutils.cpp:90
 #, kde-format
 msgctxt "@option:check"
 msgid "Volume change"

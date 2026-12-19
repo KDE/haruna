@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: haruna\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-25 01:24+0000\n"
+"POT-Creation-Date: 2026-12-19 00:58+0000\n"
 "PO-Revision-Date: 2026-11-21 23:46+0100\n"
 "Last-Translator: Shinjo Park <kde@peremen.name>\n"
 "Language-Team: Korean <kde-kr@kde.org>\n"
@@ -27,38 +27,38 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "kde@peremen.name"
 
-#: src/application.cpp:183
+#: src/application.cpp:184
 #, kde-format
 msgctxt "application title/display name"
 msgid "Haruna"
 msgstr "Haruna"
 
-#: src/application.cpp:185
+#: src/application.cpp:186
 #, kde-format
 msgctxt "@title"
 msgid "Media player"
 msgstr "미디어 재생기"
 
-#: src/application.cpp:187
+#: src/application.cpp:188
 #, kde-format
 msgctxt ""
 "copyright statement, use copyright symbol and en dash for the year range"
 msgid "© 2019–2025"
 msgstr "© 2019–2025"
 
-#: src/application.cpp:193
+#: src/application.cpp:196
 #, kde-format
 msgctxt "@info:credit"
 msgid "George Florea Bănuș"
 msgstr "George Florea Bănuș"
 
-#: src/application.cpp:194
+#: src/application.cpp:197
 #, kde-format
 msgctxt "@info:credit"
 msgid "Developer"
 msgstr "개발자"
 
-#: src/application.cpp:221
+#: src/application.cpp:224
 #, kde-format
 msgid "Feature-rich command-line audio/video downloader"
 msgstr "다기능 명령행 오디오/비디오 다운로더"
@@ -479,148 +479,168 @@ msgstr "재생 목록"
 #: src/models/actionsmodel.cpp:544
 #, kde-format
 msgctxt "@action"
+msgid "Focus Playlist Search Field"
+msgstr ""
+
+#: src/models/actionsmodel.cpp:548
+#, fuzzy, kde-format
+#| msgctxt "@info:tooltip; %1 playlist with same name"
+#| msgid "Playlists with same name is not allowed: %1"
+msgctxt "@action"
+msgid "Playlist will be opened if it is closed"
+msgstr "같은 이름의 재생 목록을 사용할 수 없음: %1"
+
+#: src/models/actionsmodel.cpp:552
+#, kde-format
+msgctxt "@action"
 msgid "Toggle Transcript Panel"
 msgstr "받아쓰기 패널 전환"
 
-#: src/models/actionsmodel.cpp:552
+#: src/models/actionsmodel.cpp:560
+#, kde-format
+msgctxt "@action"
+msgid "Toggle Chapters Popup"
+msgstr ""
+
+#: src/models/actionsmodel.cpp:568
 #, kde-format
 msgctxt "@action"
 msgid "Move Video Left"
 msgstr "동영상 왼쪽으로 이동"
 
-#: src/models/actionsmodel.cpp:560
+#: src/models/actionsmodel.cpp:576
 #, kde-format
 msgctxt "@action"
 msgid "Move Video Right"
 msgstr "동영상 오른쪽으로 이동"
 
-#: src/models/actionsmodel.cpp:568
+#: src/models/actionsmodel.cpp:584
 #, kde-format
 msgctxt "@action"
 msgid "Move Video Up"
 msgstr "동영상 위로 이동"
 
-#: src/models/actionsmodel.cpp:576
+#: src/models/actionsmodel.cpp:592
 #, kde-format
 msgctxt "@action"
 msgid "Move Video Down"
 msgstr "동영상 아래로 이동"
 
-#: src/models/actionsmodel.cpp:584
+#: src/models/actionsmodel.cpp:600
 #, kde-format
 msgctxt "@action"
 msgid "Rotate clockwise"
 msgstr "시계 방향으로 회전"
 
-#: src/models/actionsmodel.cpp:592
+#: src/models/actionsmodel.cpp:608
 #, kde-format
 msgctxt "@action"
 msgid "Rotate counter clockwise"
 msgstr "반시계 방향으로 회전"
 
-#: src/models/actionsmodel.cpp:600
+#: src/models/actionsmodel.cpp:616
 #, kde-format
 msgctxt "@action"
 msgid "Volume Up"
 msgstr "음량 증가"
 
-#: src/models/actionsmodel.cpp:608
+#: src/models/actionsmodel.cpp:624
 #, kde-format
 msgctxt "@action"
 msgid "Volume Down"
 msgstr "음량 감소"
 
-#: src/models/actionsmodel.cpp:616
+#: src/models/actionsmodel.cpp:632
 #, kde-format
 msgctxt "@action"
 msgid "Zoom In"
 msgstr "확대"
 
-#: src/models/actionsmodel.cpp:624
+#: src/models/actionsmodel.cpp:640
 #, kde-format
 msgctxt "@action"
 msgid "Zoom Out"
 msgstr "축소"
 
-#: src/models/actionsmodel.cpp:632
+#: src/models/actionsmodel.cpp:648
 #, kde-format
 msgctxt "@action"
 msgid "Reset Zoom"
 msgstr "크기 조정 초기화"
 
-#: src/models/actionsmodel.cpp:640
+#: src/models/actionsmodel.cpp:656
 #, kde-format
 msgctxt "@action"
 msgid "Increase Contrast"
 msgstr "명암 증가"
 
-#: src/models/actionsmodel.cpp:648
+#: src/models/actionsmodel.cpp:664
 #, kde-format
 msgctxt "@action"
 msgid "Decrease Contrast"
 msgstr "명암 감소"
 
-#: src/models/actionsmodel.cpp:656
+#: src/models/actionsmodel.cpp:672
 #, kde-format
 msgctxt "@action"
 msgid "Reset Contrast"
 msgstr "명암 초기화"
 
-#: src/models/actionsmodel.cpp:664
+#: src/models/actionsmodel.cpp:680
 #, kde-format
 msgctxt "@action"
 msgid "Increase Brightness"
 msgstr "밝기 증가"
 
-#: src/models/actionsmodel.cpp:672
+#: src/models/actionsmodel.cpp:688
 #, kde-format
 msgctxt "@action"
 msgid "Decrease Brightness"
 msgstr "밝기 감소"
 
-#: src/models/actionsmodel.cpp:680
+#: src/models/actionsmodel.cpp:696
 #, kde-format
 msgctxt "@action"
 msgid "Reset Brightness"
 msgstr "밝기 초기화"
 
-#: src/models/actionsmodel.cpp:688
+#: src/models/actionsmodel.cpp:704
 #, kde-format
 msgctxt "@action"
 msgid "Increase Gamma"
 msgstr "감마 증가"
 
-#: src/models/actionsmodel.cpp:696
+#: src/models/actionsmodel.cpp:712
 #, kde-format
 msgctxt "@action"
 msgid "Decrease Gamma"
 msgstr "감마 감소"
 
-#: src/models/actionsmodel.cpp:704
+#: src/models/actionsmodel.cpp:720
 #, kde-format
 msgctxt "@action"
 msgid "Reset Gamma"
 msgstr "감마 초기화"
 
-#: src/models/actionsmodel.cpp:712
+#: src/models/actionsmodel.cpp:728
 #, kde-format
 msgctxt "@action"
 msgid "Increase Saturation"
 msgstr "채도 증가"
 
-#: src/models/actionsmodel.cpp:720
+#: src/models/actionsmodel.cpp:736
 #, kde-format
 msgctxt "@action"
 msgid "Decrease Saturation"
 msgstr "채도 감소"
 
-#: src/models/actionsmodel.cpp:728
+#: src/models/actionsmodel.cpp:744
 #, kde-format
 msgctxt "@action"
 msgid "Reset Saturation"
 msgstr "채도 초기화"
 
-#: src/models/actionsmodel.cpp:879
+#: src/models/actionsmodel.cpp:895
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -630,7 +650,7 @@ msgstr ""
 "선택한 단축키가 <b>%1</b> 동작의 단축키와 충돌합니다.<br><br>다시 할당하시겠"
 "습니까?"
 
-#: src/models/actionsmodel.cpp:885
+#: src/models/actionsmodel.cpp:901
 #, kde-format
 msgctxt "@action:button"
 msgid "Reassign"
@@ -702,78 +722,84 @@ msgctxt "@label meta modifier key"
 msgid "Meta"
 msgstr "Meta"
 
-#: src/mpv/mpvitem.cpp:82
+#: src/mpv/mpvitem.cpp:84
 #, kde-format
 msgid "Command line video player"
 msgstr "명령행 동영상 재생기"
 
-#: src/mpv/mpvitem.cpp:89
+#: src/mpv/mpvitem.cpp:91
 #, kde-format
 msgid "Cross-platform solution to record, convert and stream audio and video"
 msgstr "오디오와 비디오를 기록, 변환, 스트림할 수 있는 크로스 플랫폼 솔루션"
 
-#: src/mpv/mpvitem.cpp:323
+#: src/mpv/mpvitem.cpp:227
+#, kde-format
+msgctxt "@info:tooltip osd message shown on seek"
+msgid "%1 / %2"
+msgstr ""
+
+#: src/mpv/mpvitem.cpp:339
 #, kde-format
 msgctxt "@info:tooltip; %1 is a video title/filename"
 msgid "Could not play: %1"
 msgstr "재생할 수 없음: %1"
 
-#: src/mpv/mpvitem.cpp:425
+#: src/mpv/mpvitem.cpp:441
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Volume: %1"
 msgstr "음량: %1"
 
-#: src/mpv/mpvitem.cpp:459
+#: src/mpv/mpvitem.cpp:475
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Subtitle timing: +%1 seconds"
 msgstr "자막 시간 조정: +%1초"
 
-#: src/mpv/mpvitem.cpp:461
+#: src/mpv/mpvitem.cpp:477
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Subtitle timing: %1 seconds"
 msgstr "자막 시간 조정: %1초"
 
-#: src/mpv/mpvitem.cpp:510
+#: src/mpv/mpvitem.cpp:526
 #, kde-format
 msgctxt "@info:tooltip; %1 is an absolute path"
 msgid "File doesn't exist: %1"
 msgstr "파일이 없음: %1"
 
-#: src/mpv/mpvitem.cpp:542
+#: src/mpv/mpvitem.cpp:558
 #, kde-format
 msgctxt "%1 current item number, %2 total items count, %3 item name"
 msgid "[%1/%2] %3"
 msgstr "[%1/%2] %3"
 
-#: src/mpv/mpvitem.cpp:555
+#: src/mpv/mpvitem.cpp:571
 #, kde-format
 msgctxt ""
 "@action The \"None\" subtitle track is used to clear/unset selected track"
 msgid "None"
 msgstr "없음"
 
-#: src/mpv/mpvitem.cpp:614
+#: src/mpv/mpvitem.cpp:630
 #, kde-format
 msgctxt "@info:tooltip osd"
 msgid "Screenshot failed"
 msgstr "스크린샷 찍기 실패"
 
-#: src/mpv/mpvitem.cpp:619
+#: src/mpv/mpvitem.cpp:635
 #, kde-format
 msgctxt "@info:tooltip osd"
 msgid "Screenshot taken"
 msgstr "스크린샷 찍음"
 
-#: src/mpv/mpvitem.cpp:621
+#: src/mpv/mpvitem.cpp:637
 #, kde-format
 msgctxt "@info:tooltip osd; is a filename with path"
 msgid "Screenshot: %1"
 msgstr "스크린샷: %1"
 
-#: src/mpv/mpvitem.cpp:660
+#: src/mpv/mpvitem.cpp:676
 #, kde-format
 msgctxt "Error message when video can't be decoded/played"
 msgid ""
@@ -783,13 +809,13 @@ msgstr ""
 "동영상 트랙이 감지되지 않았습니다. 코덱이 없어서 동영상 트랙을 디코드/재성할 "
 "수 없습니다"
 
-#: src/mpv/mpvitem.cpp:696
+#: src/mpv/mpvitem.cpp:712
 #, kde-format
 msgctxt "@info:tooltip osd"
 msgid "Skipped chapter: %1"
 msgstr "챕터 건너뜀: %1"
 
-#: src/mpv/mpvitem.cpp:793
+#: src/mpv/mpvitem.cpp:827
 #, kde-format
 msgctxt ""
 "@info:tooltip; %1 is the track number, %2 is a string in the form: `track."
@@ -797,13 +823,13 @@ msgctxt ""
 msgid "Audio: %1 %2"
 msgstr "오디오: %1 %2"
 
-#: src/mpv/mpvitem.cpp:804
+#: src/mpv/mpvitem.cpp:838
 #, kde-format
 msgctxt "@info:tooltip; osd message when no sub is selected"
 msgid "Subtitle: none"
 msgstr "자막: 없음"
 
-#: src/mpv/mpvitem.cpp:810 src/mpv/mpvitem.cpp:827
+#: src/mpv/mpvitem.cpp:844 src/mpv/mpvitem.cpp:861
 #, kde-format
 msgctxt ""
 "@info:tooltip; %1 is the track number, %2 is a string in the form: `track."
@@ -811,158 +837,173 @@ msgctxt ""
 msgid "Subtitle: %1 %2"
 msgstr "자막: %1 %2"
 
-#: src/mpv/mpvitem.cpp:821
+#: src/mpv/mpvitem.cpp:855
 #, kde-format
 msgctxt "@info:tooltip; osd message when no sub is selected"
 msgid "Secondary subtitle: none"
 msgstr "보조 자막: 없음"
 
-#: src/Playlist/Playlist.qml:118
+#: src/Playlist/Playlist.qml:99 src/Playlist/Playlist.qml:509
+msgctxt "@placeholder"
+msgid "playlist name"
+msgstr "재생 목록 이름"
+
+#: src/Playlist/Playlist.qml:100
+msgctxt "@action:button"
+msgid "Clone"
+msgstr ""
+
+#: src/Playlist/Playlist.qml:137
 msgctxt "@action:button"
 msgid "Add new playlist"
 msgstr "새 재생 목록 추가"
 
-#: src/Playlist/Playlist.qml:131
+#: src/Playlist/Playlist.qml:150
 msgctxt "@action:button"
 msgid "Search"
 msgstr "검색"
 
-#: src/Playlist/Playlist.qml:153
+#: src/Playlist/Playlist.qml:182
 msgctxt "@action:button"
 msgid "Add…"
 msgstr "추가…"
 
-#: src/Playlist/Playlist.qml:159
+#: src/Playlist/Playlist.qml:188
 msgctxt "@action:button"
 msgid "Folder"
 msgstr "폴더"
 
-#: src/Playlist/Playlist.qml:167
+#: src/Playlist/Playlist.qml:196
 msgctxt "@action:button"
 msgid "Files"
 msgstr "파일"
 
-#: src/Playlist/Playlist.qml:175
+#: src/Playlist/Playlist.qml:204
 msgctxt "@action:button"
 msgid "URL"
 msgstr "URL"
 
-#: src/Playlist/Playlist.qml:185
+#: src/Playlist/Playlist.qml:214
 msgctxt "@action:button"
 msgid "Playlist"
 msgstr "재생 목록"
 
-#: src/Playlist/Playlist.qml:194
+#: src/Playlist/Playlist.qml:223
 msgctxt "@action:button"
 msgid "Sort"
 msgstr "정렬"
 
-#: src/Playlist/Playlist.qml:201
+#: src/Playlist/Playlist.qml:230
 msgctxt "@action:button"
 msgid "Ascending"
 msgstr "오름차순"
 
-#: src/Playlist/Playlist.qml:218
+#: src/Playlist/Playlist.qml:247
 msgctxt "@action:button"
 msgid "Descending"
 msgstr "내림차순"
 
-#: src/Playlist/Playlist.qml:241
+#: src/Playlist/Playlist.qml:270
 msgctxt "@action:button"
 msgid "None"
 msgstr "없음"
 
-#: src/Playlist/Playlist.qml:251
+#: src/Playlist/Playlist.qml:280
 msgctxt "@action:button"
 msgid "File Name"
 msgstr "파일 이름"
 
-#: src/Playlist/Playlist.qml:261
+#: src/Playlist/Playlist.qml:290
 msgctxt "@action:button"
 msgid "Title"
 msgstr "제목"
 
-#: src/Playlist/Playlist.qml:271
+#: src/Playlist/Playlist.qml:300
 msgctxt "@action:button"
 msgid "Duration"
 msgstr "시간"
 
-#: src/Playlist/Playlist.qml:281
+#: src/Playlist/Playlist.qml:310
 msgctxt "@action:button"
 msgid "Modified Date"
 msgstr "수정한 날짜"
 
-#: src/Playlist/Playlist.qml:291
+#: src/Playlist/Playlist.qml:320
 msgctxt "@action:button"
 msgid "File Size"
 msgstr "파일 크기"
 
-#: src/Playlist/Playlist.qml:301
+#: src/Playlist/Playlist.qml:330
 msgctxt "@action:button, as in 'Track no on a Audio CD', not 'subtitle track'"
 msgid "Track No"
 msgstr "트랙 번호"
 
-#: src/Playlist/Playlist.qml:311
+#: src/Playlist/Playlist.qml:340
 msgctxt "@action:button"
 msgid "Sample Rate"
 msgstr "샘플링 레이트"
 
-#: src/Playlist/Playlist.qml:321
+#: src/Playlist/Playlist.qml:350
 msgctxt "@action:button"
 msgid "Bitrate"
 msgstr "비트 전송률"
 
-#: src/Playlist/Playlist.qml:336
+#: src/Playlist/Playlist.qml:365
+msgctxt "@action:button"
+msgid "Manual"
+msgstr ""
+
+#: src/Playlist/Playlist.qml:376
 msgctxt "@action:button"
 msgid "Custom…"
 msgstr "사용자 정의…"
 
-#: src/Playlist/Playlist.qml:347
+#: src/Playlist/Playlist.qml:387
 msgctxt "@action:button"
 msgid "Playback"
 msgstr "재생"
 
-#: src/Playlist/Playlist.qml:353
+#: src/Playlist/Playlist.qml:393
 msgctxt "@action:button"
 msgid "Repeat playlist"
 msgstr "재생 목록 반복"
 
-#: src/Playlist/Playlist.qml:364
+#: src/Playlist/Playlist.qml:404
 msgctxt "@action:button"
 msgid "Stop after last item"
 msgstr "마지막 항목 이후 정지"
 
-#: src/Playlist/Playlist.qml:374
+#: src/Playlist/Playlist.qml:414
 msgctxt "@action:button"
 msgid "Repeat item"
 msgstr "항목 반복"
 
-#: src/Playlist/Playlist.qml:385
+#: src/Playlist/Playlist.qml:425
 msgctxt "@action:button"
 msgid "Stop after item"
 msgstr "항목 이후 정지"
 
-#: src/Playlist/Playlist.qml:395
+#: src/Playlist/Playlist.qml:435
 msgctxt "@action:button"
 msgid "Random Playback"
 msgstr "무작위 순서 재생"
 
-#: src/Playlist/Playlist.qml:407
+#: src/Playlist/Playlist.qml:447
 msgctxt "@action:button"
 msgid "Clear"
 msgstr "지우기"
 
-#: src/Playlist/Playlist.qml:415
+#: src/Playlist/Playlist.qml:455
 msgctxt "@action:button"
 msgid "Save As"
 msgstr "다른 이름으로 저장"
 
-#: src/Playlist/Playlist.qml:425
+#: src/Playlist/Playlist.qml:465
 msgctxt "@action:inmenu"
 msgid "Update all metadata"
 msgstr "모든 메타데이터 업데이트"
 
-#: src/Playlist/Playlist.qml:433
+#: src/Playlist/Playlist.qml:473
 msgctxt "@info:tooltip"
 msgid ""
 "Update metadata for all files in the playlist\n"
@@ -975,12 +1016,12 @@ msgstr ""
 "데이터베이스에 있는 메타데이터를 파일에 있는 것으로 업데이트합니다.\n"
 "메타데이터는 나중에 빠르게 가져오기 위해서 데이터베이스에 저장합니다."
 
-#: src/Playlist/Playlist.qml:449 src/Playlist/Playlist.qml:470
+#: src/Playlist/Playlist.qml:489 src/Playlist/Playlist.qml:510
 msgctxt "@action:button"
 msgid "Add"
 msgstr "추가"
 
-#: src/Playlist/Playlist.qml:452 src/qml/Main.qml:321
+#: src/Playlist/Playlist.qml:492 src/qml/Main.qml:321
 msgctxt "@info"
 msgid ""
 "Neither <a href=\"https://github.com/yt-dlp/yt-dlp\">yt-dlp</a> nor <a href="
@@ -989,32 +1030,7 @@ msgstr ""
 "<a href=\"https://github.com/yt-dlp/yt-dlp\">yt-dlp</a> 또는 <a href="
 "\"https://github.com/ytdl-org/youtube-dl\">youtube-dl</a>을 찾을 수 없습니다."
 
-#: src/Playlist/Playlist.qml:469
-msgctxt "@placeholder"
-msgid "playlist name"
-msgstr "재생 목록 이름"
-
-#: src/Playlist/Playlist.qml:557 src/Playlist/PlaylistItemContextMenu.qml:114
-msgctxt "@action:inmenu"
-msgid "Select All"
-msgstr "모두 선택"
-
-#: src/Playlist/Playlist.qml:562 src/Playlist/PlaylistItemContextMenu.qml:119
-msgctxt "@action:inmenu"
-msgid "Deselect All"
-msgstr "모두 선택 해제"
-
-#: src/Playlist/Playlist.qml:567 src/Playlist/PlaylistItemContextMenu.qml:124
-msgctxt "@action:inmenu"
-msgid "Invert Selection"
-msgstr "선택 반전"
-
-#: src/Playlist/Playlist.qml:574 src/Playlist/PlaylistItemContextMenu.qml:152
-msgctxt "@action:inmenu"
-msgid "Scroll to Playing Item"
-msgstr "현재 재생 중인 항목으로 스크롤"
-
-#: src/Playlist/Playlist.qml:660 src/Settings/VideoPage.qml:74
+#: src/Playlist/Playlist.qml:611 src/Settings/VideoPage.qml:74
 msgctxt "@title:window"
 msgid "Select file"
 msgstr "파일 선택"
@@ -1034,63 +1050,27 @@ msgctxt "@label sort"
 msgid "Sorting"
 msgstr "정렬"
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:98
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:358
-msgctxt "@action:inmenu"
-msgid "Filter"
-msgstr "필터"
-
 #: src/Playlist/PlaylistAdvancedSortWindow.qml:117
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:377
-msgctxt "@title:menu"
-msgid "Filter"
-msgstr "필터"
-
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:124
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:384
-msgctxt "@action:inmenu all"
-msgid "All"
-msgstr "모두"
-
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:135
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:395
-msgctxt "@action:inmenu file"
-msgid "File"
-msgstr "파일"
-
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:146
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:406
-msgctxt "@action:inmenu audio"
-msgid "Audio"
-msgstr "오디오"
-
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:157
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:417
-msgctxt "@action:inmenu video"
-msgid "Video"
-msgstr "비디오"
-
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:204
 msgctxt "@action:inmenu"
 msgid "Ascending"
 msgstr "오름차순"
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:217
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:130
 msgctxt "@action:inmenu"
 msgid "Descending"
 msgstr "내림차순"
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:333
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:234
 msgctxt "@label group"
 msgid "Grouping"
 msgstr "그룹화"
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:432
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:247
 msgctxt "@action:inmenu"
 msgid "Show Sections"
 msgstr "선택 표시"
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:442
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:257
 msgctxt "@info:tooltip"
 msgid ""
 "Show/Hide section labels in the playlist view. <br>If the playlist is not "
@@ -1101,77 +1081,107 @@ msgstr ""
 "성에 따라서 같은 순서대로 정렬되어 있지 않다면 여러 부분이 생길 수도 있습니"
 "다."
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:553
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:356
 msgctxt "@action:inmenu add new line button"
 msgid "Add New Line"
 msgstr "새 줄 추가"
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:768
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:405
+msgctxt "@action:inmenu"
+msgid "Filter"
+msgstr "필터"
+
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:424
+msgctxt "@title:menu"
+msgid "Filter"
+msgstr "필터"
+
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:431
+msgctxt "@action:inmenu all"
+msgid "All"
+msgstr "모두"
+
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:441
+msgctxt "@action:inmenu file"
+msgid "File"
+msgstr "파일"
+
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:451
+msgctxt "@action:inmenu audio"
+msgid "Audio"
+msgstr "오디오"
+
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:461
+msgctxt "@action:inmenu video"
+msgid "Video"
+msgstr "비디오"
+
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:637
 msgctxt "@info:tooltip show blank"
 msgid "Property is hidden if empty or not unique."
 msgstr "비어 있거나 유일하지 않으면 속성이 숨겨집니다."
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:770
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:639
 msgctxt "@info:tooltip hide blank"
 msgid "Property is shown, if empty a placeholder will be shown."
 msgstr "속성이 표시되며, 비어 있으면 자리 비움자를 표시합니다."
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:775
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:644
 msgctxt "@info:tooltip group order"
 msgid "Sort ascending"
 msgstr "오름차순 정렬"
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:777
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:646
 msgctxt "@info:tooltip group order"
 msgid "Sort descending"
 msgstr "내림차순 정렬"
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:779
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:648
 msgctxt "@info:tooltip group order"
 msgid "Same as primary sort order"
 msgstr "주 정렬 순서와 동일"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:25
+#: src/Playlist/PlaylistItemContextMenu.qml:26
 msgctxt "@action:inmenu"
 msgid "Open Containing Folder"
 msgstr "포함하는 폴더 열기"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:32
+#: src/Playlist/PlaylistItemContextMenu.qml:33
 msgctxt "@action:inmenu"
 msgid "Open in Browser"
 msgstr "브라우저로 열기"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:44
+#: src/Playlist/PlaylistItemContextMenu.qml:45
 msgctxt "@action:inmenu"
 msgid "Open in Thumbnail Generator"
 msgstr "섬네일 생성기에서 열기"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:63
+#: src/Playlist/PlaylistItemContextMenu.qml:64
 msgctxt "@action:inmenu %1 is 'MediaInfo' (app name)"
 msgid "Open in %1"
 msgstr "%1에서 열기"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:76
+#: src/Playlist/PlaylistItemContextMenu.qml:77
 msgctxt "@action:inmenu"
 msgid "Copy Name"
 msgstr "이름 복사"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:83
+#: src/Playlist/PlaylistItemContextMenu.qml:84
 msgctxt "@action:inmenu"
 msgid "Copy Path"
 msgstr "경로 복사"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:84
+#: src/Playlist/PlaylistItemContextMenu.qml:85
 msgctxt "@action:inmenu"
 msgid "Copy URL"
 msgstr "URL 복사"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:92
+#: src/Playlist/PlaylistItemContextMenu.qml:93
 msgctxt "@action:inmenu"
 msgid "Update metadata"
 msgstr "메타데이터 업데이트"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:100
+#: src/Playlist/PlaylistItemContextMenu.qml:101
 msgctxt "@info:tooltip"
 msgid ""
 "Update metadata in the database with metadata inside the file.\n"
@@ -1180,279 +1190,309 @@ msgstr ""
 "데이터베이스에 있는 메타데이터를 파일에 있는 것으로 업데이트합니다.\n"
 "메타데이터는 나중에 빠르게 가져오기 위해서 데이터베이스에 저장합니다."
 
-#: src/Playlist/PlaylistItemContextMenu.qml:131
+#: src/Playlist/PlaylistItemContextMenu.qml:115
+#: src/Playlist/PlaylistView.qml:78
+msgctxt "@action:inmenu"
+msgid "Select All"
+msgstr "모두 선택"
+
+#: src/Playlist/PlaylistItemContextMenu.qml:120
+#: src/Playlist/PlaylistView.qml:83
+msgctxt "@action:inmenu"
+msgid "Deselect All"
+msgstr "모두 선택 해제"
+
+#: src/Playlist/PlaylistItemContextMenu.qml:125
+#: src/Playlist/PlaylistView.qml:88
+msgctxt "@action:inmenu"
+msgid "Invert Selection"
+msgstr "선택 반전"
+
+#: src/Playlist/PlaylistItemContextMenu.qml:132
 msgctxt "@action:inmenu"
 msgid "Remove from Playlist"
 msgstr "재생 목록에서 삭제"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:138
+#: src/Playlist/PlaylistItemContextMenu.qml:139
 msgctxt "@action:inmenu"
 msgid "Remove Selected from Playlist"
 msgstr "재생 목록에서 선택 항목 삭제"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:145
-#: src/Playlist/PlaylistTabDelegate.qml:306
+#: src/Playlist/PlaylistItemContextMenu.qml:146
+#: src/Playlist/PlaylistTabDelegate.qml:303
 msgctxt "@action:inmenu"
 msgid "Rename"
 msgstr "이름 바꾸기"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:164
+#: src/Playlist/PlaylistItemContextMenu.qml:153
+#: src/Playlist/PlaylistView.qml:95
+msgctxt "@action:inmenu"
+msgid "Scroll to Playing Item"
+msgstr "현재 재생 중인 항목으로 스크롤"
+
+#: src/Playlist/PlaylistItemContextMenu.qml:162
 msgctxt "@action:inmenu"
 msgid "Move File to Trash"
 msgstr "파일을 휴지통으로 이동"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:171
+#: src/Playlist/PlaylistItemContextMenu.qml:169
 msgctxt "@action:inmenu"
 msgid "Move Selected Files to Trash"
 msgstr "선택한 파일을 휴지통으로 이동"
 
-#: src/Playlist/playlistsmanager.cpp:213
+#: src/Playlist/playlistsmanager.cpp:215
 #, kde-format
 msgctxt "@info:tooltip; %1 playlist with same name"
 msgid "Playlists with same name is not allowed: %1"
 msgstr "같은 이름의 재생 목록을 사용할 수 없음: %1"
 
-#: src/Playlist/playlistsortproxymodel.cpp:32
+#: src/Playlist/playlistsortproxymodel.cpp:33
 #, kde-format
 msgctxt "@label:button file name"
 msgid "File Name"
 msgstr "파일 이름"
 
-#: src/Playlist/playlistsortproxymodel.cpp:38
+#: src/Playlist/playlistsortproxymodel.cpp:39
 #, kde-format
 msgctxt "@label:button duration"
 msgid "Duration"
 msgstr "시간"
 
-#: src/Playlist/playlistsortproxymodel.cpp:44
+#: src/Playlist/playlistsortproxymodel.cpp:45
 #, kde-format
 msgctxt "@label:button date"
 msgid "Date"
 msgstr "날짜"
 
-#: src/Playlist/playlistsortproxymodel.cpp:50
+#: src/Playlist/playlistsortproxymodel.cpp:51
 #, kde-format
 msgctxt "@label:button file size"
 msgid "File Size"
 msgstr "파일 크기"
 
-#: src/Playlist/playlistsortproxymodel.cpp:56
+#: src/Playlist/playlistsortproxymodel.cpp:57
 #, kde-format
 msgctxt "@label:button title"
 msgid "Title"
 msgstr "제목"
 
-#: src/Playlist/playlistsortproxymodel.cpp:62
+#: src/Playlist/playlistsortproxymodel.cpp:63
 #, kde-format
 msgctxt "@label:button, as in 'Track no on a Audio CD', not 'subtitle track'"
 msgid "Track No"
 msgstr "트랙 번호"
 
-#: src/Playlist/playlistsortproxymodel.cpp:68
+#: src/Playlist/playlistsortproxymodel.cpp:69
 #, kde-format
 msgctxt "@label:button sample rate"
 msgid "Sample Rate"
 msgstr "샘플링 레이트"
 
-#: src/Playlist/playlistsortproxymodel.cpp:74
+#: src/Playlist/playlistsortproxymodel.cpp:75
 #, kde-format
 msgctxt "@label:button bitrate"
 msgid "Bitrate"
 msgstr "비트 전송률"
 
-#: src/Playlist/playlistsortproxymodel.cpp:81
+#: src/Playlist/playlistsortproxymodel.cpp:82
 #, kde-format
 msgctxt "@label:button folder"
 msgid "Folder"
 msgstr "폴더"
 
-#: src/Playlist/playlistsortproxymodel.cpp:88
+#: src/Playlist/playlistsortproxymodel.cpp:89
 #, kde-format
 msgctxt "@label:button file type"
 msgid "Type"
 msgstr "형식"
 
-#: src/Playlist/playlistsortproxymodel.cpp:95
+#: src/Playlist/playlistsortproxymodel.cpp:96
 #, kde-format
 msgctxt "@label:button file extension"
 msgid "Extension"
 msgstr "확장자"
 
-#: src/Playlist/playlistsortproxymodel.cpp:102
+#: src/Playlist/playlistsortproxymodel.cpp:103
 #, kde-format
 msgctxt "@label:button disc no"
 msgid "Disc No"
 msgstr "디스크 번호"
 
-#: src/Playlist/playlistsortproxymodel.cpp:109
+#: src/Playlist/playlistsortproxymodel.cpp:110
 #, kde-format
 msgctxt "@label:button release year"
 msgid "Release Year"
 msgstr "발매 연도"
 
-#: src/Playlist/playlistsortproxymodel.cpp:116
+#: src/Playlist/playlistsortproxymodel.cpp:117
 #, kde-format
 msgctxt "@label:button genre"
 msgid "Genre"
 msgstr "장르"
 
-#: src/Playlist/playlistsortproxymodel.cpp:123
+#: src/Playlist/playlistsortproxymodel.cpp:124
 #, kde-format
 msgctxt "@label:button album"
 msgid "Album"
 msgstr "앨범"
 
-#: src/Playlist/playlistsortproxymodel.cpp:130
+#: src/Playlist/playlistsortproxymodel.cpp:131
 #, kde-format
 msgctxt "@label:button artist"
 msgid "Artist"
 msgstr "아티스트"
 
-#: src/Playlist/playlistsortproxymodel.cpp:137
+#: src/Playlist/playlistsortproxymodel.cpp:138
 #, kde-format
 msgctxt "@label:button album artist"
 msgid "Album Artist"
 msgstr "앨범 아티스트"
 
-#: src/Playlist/playlistsortproxymodel.cpp:144
+#: src/Playlist/playlistsortproxymodel.cpp:145
 #, kde-format
 msgctxt "@label:button composer"
 msgid "Composer"
 msgstr "작곡가"
 
-#: src/Playlist/playlistsortproxymodel.cpp:151
+#: src/Playlist/playlistsortproxymodel.cpp:152
 #, kde-format
 msgctxt "@label:button lyricist"
 msgid "Lyricist"
 msgstr "작사자"
 
-#: src/Playlist/playlistsortproxymodel.cpp:158
+#: src/Playlist/playlistsortproxymodel.cpp:159
 #, kde-format
 msgctxt "@label:button audio codec"
 msgid "Audio Codec"
 msgstr "오디오 코덱"
 
-#: src/Playlist/playlistsortproxymodel.cpp:165
+#: src/Playlist/playlistsortproxymodel.cpp:166
 #, kde-format
 msgctxt "@label:button framerate"
 msgid "Framerate"
 msgstr "프레임 속도"
 
-#: src/Playlist/playlistsortproxymodel.cpp:172
+#: src/Playlist/playlistsortproxymodel.cpp:173
 #, kde-format
 msgctxt "@label:button video codec"
 msgid "Video Codec"
 msgstr "비디오 코덱"
 
-#: src/Playlist/playlistsortproxymodel.cpp:179
+#: src/Playlist/playlistsortproxymodel.cpp:180
 #, kde-format
 msgctxt "@label:button video orientation"
 msgid "Orientation"
 msgstr "방향"
 
-#: src/Playlist/playlistsortproxymodel.cpp:186
+#: src/Playlist/playlistsortproxymodel.cpp:187
 #, kde-format
 msgctxt "@label:button resolution"
 msgid "Resolution"
 msgstr "해상도"
 
-#: src/Playlist/playlistsortproxymodel.cpp:339
+#: src/Playlist/playlistsortproxymodel.cpp:194
+#, kde-format
+msgctxt "@label:button manual sorting"
+msgid "Manual"
+msgstr ""
+
+#: src/Playlist/playlistsortproxymodel.cpp:346
 #, kde-format
 msgctxt "@label:button put new line"
 msgid "New Line"
 msgstr "새 줄"
 
-#: src/Playlist/playlistsortproxymodel.cpp:527
+#: src/Playlist/playlistsortproxymodel.cpp:555
 #, kde-format
 msgctxt "@title:group"
 msgid "No Genre"
 msgstr "장르 없음"
 
-#: src/Playlist/playlistsortproxymodel.cpp:528
+#: src/Playlist/playlistsortproxymodel.cpp:556
 #, kde-format
 msgctxt "@title:group"
 msgid "No Album"
 msgstr "앨범 없음"
 
-#: src/Playlist/playlistsortproxymodel.cpp:529
+#: src/Playlist/playlistsortproxymodel.cpp:557
 #, kde-format
 msgctxt "@title:group"
 msgid "No Artist"
 msgstr "아티스트 없음"
 
-#: src/Playlist/playlistsortproxymodel.cpp:530
+#: src/Playlist/playlistsortproxymodel.cpp:558
 #, kde-format
 msgctxt "@title:group"
 msgid "No Album Artist"
 msgstr "앨범 아티스트 없음"
 
-#: src/Playlist/playlistsortproxymodel.cpp:531
+#: src/Playlist/playlistsortproxymodel.cpp:559
 #, kde-format
 msgctxt "@title:group"
 msgid "No Composer"
 msgstr "작곡가 없음"
 
-#: src/Playlist/playlistsortproxymodel.cpp:532
+#: src/Playlist/playlistsortproxymodel.cpp:560
 #, kde-format
 msgctxt "@title:group"
 msgid "No Lyricist"
 msgstr "작사가 없음"
 
-#: src/Playlist/playlistsortproxymodel.cpp:533
+#: src/Playlist/playlistsortproxymodel.cpp:561
 #, kde-format
 msgctxt "@title:group"
 msgid "No Release Year"
 msgstr "발매 연도 없음"
 
-#: src/Playlist/playlistsortproxymodel.cpp:534
+#: src/Playlist/playlistsortproxymodel.cpp:562
 #, kde-format
 msgctxt "@title:group"
 msgid "Not a Video"
 msgstr "비디오가 아님"
 
-#: src/Playlist/playlistsortproxymodel.cpp:535
+#: src/Playlist/playlistsortproxymodel.cpp:563
 #, kde-format
 msgctxt "@title:group"
 msgid "No Audio Codec"
 msgstr "오디오 코덱 없음"
 
-#: src/Playlist/playlistsortproxymodel.cpp:536
+#: src/Playlist/playlistsortproxymodel.cpp:564
 #, kde-format
 msgctxt "@title:group"
 msgid "No Video Codec"
 msgstr "비디오 코덱 없음"
 
-#: src/Playlist/playlistsortproxymodel.cpp:559
+#: src/Playlist/playlistsortproxymodel.cpp:587
 #, kde-format
 msgctxt "@title:group disc"
 msgid "Disc"
 msgstr "디스크"
 
-#: src/Playlist/playlistsortproxymodel.cpp:614
+#: src/Playlist/playlistsortproxymodel.cpp:642
 #, kde-format
 msgctxt "@title:group"
 msgid "Video File"
 msgstr "비디오 파일"
 
-#: src/Playlist/playlistsortproxymodel.cpp:617
+#: src/Playlist/playlistsortproxymodel.cpp:645
 #, kde-format
 msgctxt "@title:group"
 msgid "Audio File"
 msgstr "오디오 파일"
 
-#: src/Playlist/playlistsortproxymodel.cpp:641
+#: src/Playlist/playlistsortproxymodel.cpp:669
 #, kde-format
 msgctxt "@title:group"
 msgid "Landscape"
 msgstr "가로"
 
-#: src/Playlist/playlistsortproxymodel.cpp:645
+#: src/Playlist/playlistsortproxymodel.cpp:673
 #, kde-format
 msgctxt "@title:group"
 msgid "Portrait"
 msgstr "세로"
 
-#: src/Playlist/playlistsortproxymodel.cpp:649
+#: src/Playlist/playlistsortproxymodel.cpp:677
 #, kde-format
 msgctxt "@title:group"
 msgid "Square"
@@ -1468,104 +1508,109 @@ msgctxt "@info:tooltip"
 msgid "Click and hold"
 msgstr "클릭하고 누르고 있기"
 
-#: src/Playlist/PlaylistTabDelegate.qml:312
+#: src/Playlist/PlaylistTabDelegate.qml:309
+msgctxt "@action:inmenu"
+msgid "Clone"
+msgstr ""
+
+#: src/Playlist/PlaylistTabDelegate.qml:315
 msgctxt "@action:inmenu"
 msgid "Remove"
 msgstr "삭제"
 
-#: src/qml/Actions.qml:192
+#: src/qml/Actions.qml:194
 msgctxt ""
 "osd message when trying to open subtitle selection dialog while no file is "
 "open"
 msgid "Can’t load subtitle when no file is open"
 msgstr "연 파일이 없을 때 자막을 불러올 수 없음"
 
-#: src/qml/Actions.qml:211 src/qml/Actions.qml:217 src/qml/Actions.qml:222
+#: src/qml/Actions.qml:213 src/qml/Actions.qml:219 src/qml/Actions.qml:224
 msgctxt "@info:tooltip"
 msgid "Playback speed: %1"
 msgstr "재생 속도: %1"
 
-#: src/qml/Actions.qml:324
+#: src/qml/Actions.qml:326
 msgctxt "@info:tooltip; %1 is the timestamp where the loop starts"
 msgid "Loop start: %1"
 msgstr "반복 시작: %1"
 
-#: src/qml/Actions.qml:333
+#: src/qml/Actions.qml:335
 msgctxt "@info:tooltip, use en dash for the range"
 msgid "Loop: %1–%2"
 msgstr "반복: %1 - %2"
 
-#: src/qml/Actions.qml:341
+#: src/qml/Actions.qml:343
 msgctxt "@info:tooltip"
 msgid "Loop cleared"
 msgstr "반복 해제됨"
 
-#: src/qml/Actions.qml:362
+#: src/qml/Actions.qml:364
 msgctxt "@info:tooltip"
 msgid "Subtitles off"
 msgstr "자막 꺼짐"
 
-#: src/qml/Actions.qml:362
+#: src/qml/Actions.qml:364
 msgctxt "@info:tooltip"
 msgid "Subtitles on"
 msgstr "자막 켜짐"
 
-#: src/qml/Actions.qml:378 src/qml/Actions.qml:385
+#: src/qml/Actions.qml:380 src/qml/Actions.qml:387
 msgctxt "@info:tooltip"
 msgid "Subtitle scale: %1"
 msgstr "자막 크기 조정: %1"
 
-#: src/qml/Actions.qml:400
+#: src/qml/Actions.qml:402
 msgctxt "@info:tooltip"
 msgid "Deinterlace: %1"
 msgstr "디인터레이스: %1"
 
-#: src/qml/Actions.qml:466 src/qml/Actions.qml:473
+#: src/qml/Actions.qml:476 src/qml/Actions.qml:483
 msgctxt "@info:tooltip"
 msgid "Zoom: %1"
 msgstr "확대: %1"
 
-#: src/qml/Actions.qml:479
+#: src/qml/Actions.qml:489
 msgctxt "@info:tooltip"
 msgid "Zoom: 0"
 msgstr "확대: 0"
 
-#: src/qml/Actions.qml:486 src/qml/Actions.qml:493
+#: src/qml/Actions.qml:496 src/qml/Actions.qml:503
 msgctxt "@info:tooltip"
 msgid "Contrast: %1"
 msgstr "명암: %1"
 
-#: src/qml/Actions.qml:499
+#: src/qml/Actions.qml:509
 msgctxt "@info:tooltip"
 msgid "Contrast: 0"
 msgstr "명암: 0"
 
-#: src/qml/Actions.qml:506 src/qml/Actions.qml:513
+#: src/qml/Actions.qml:516 src/qml/Actions.qml:523
 msgctxt "@info:tooltip"
 msgid "Brightness: %1"
 msgstr "밝기: %1"
 
-#: src/qml/Actions.qml:519
+#: src/qml/Actions.qml:529
 msgctxt "@info:tooltip"
 msgid "Brightness: 0"
 msgstr "밝기: 0"
 
-#: src/qml/Actions.qml:526 src/qml/Actions.qml:533
+#: src/qml/Actions.qml:536 src/qml/Actions.qml:543
 msgctxt "@info:tooltip"
 msgid "Gamma: %1"
 msgstr "감마: %1"
 
-#: src/qml/Actions.qml:539
+#: src/qml/Actions.qml:549
 msgctxt "@info:tooltip"
 msgid "Gamma: 0"
 msgstr "감마: 0"
 
-#: src/qml/Actions.qml:546 src/qml/Actions.qml:553
+#: src/qml/Actions.qml:556 src/qml/Actions.qml:563
 msgctxt "@info:tooltip"
 msgid "Saturation: %1"
 msgstr "채도: %1"
 
-#: src/qml/Actions.qml:559
+#: src/qml/Actions.qml:569
 msgctxt "@info:tooltip"
 msgid "Saturation: 0"
 msgstr "채도: 0"
@@ -1715,12 +1760,12 @@ msgctxt "@action:intoolbar"
 msgid "Audio"
 msgstr "오디오"
 
-#: src/qml/HProgressBar.qml:331
+#: src/qml/HProgressBar.qml:373
 msgctxt "@action:inmenu"
 msgid "Skip Chapters"
 msgstr "챕터 건너뛰기"
 
-#: src/qml/HProgressBar.qml:339
+#: src/qml/HProgressBar.qml:381
 msgctxt "@info:tooltip"
 msgid ""
 "Automatically skips chapters containing certain words/characters.\n"
@@ -3304,73 +3349,79 @@ msgstr ""
 "yt-dlp 형식 설정 문자열을 재정의합니다. GUI에서 설정을 변경하면 이 설정이 무"
 "시됩니다"
 
-#: src/Utilities/osdutils.cpp:77
+#: src/Utilities/osdutils.cpp:78
 #, kde-format
 msgctxt "@option:check"
 msgid "AB loop"
 msgstr "AB 반복"
 
-#: src/Utilities/osdutils.cpp:78
+#: src/Utilities/osdutils.cpp:79
 #, kde-format
 msgctxt "@option:check"
 msgid "Image adjustments (contrast, brightness, gamma and saturation)"
 msgstr "이미지 조정(명암, 밝기, 감마, 색 농도)"
 
-#: src/Utilities/osdutils.cpp:79
+#: src/Utilities/osdutils.cpp:80
 #, kde-format
 msgctxt "@option:check"
 msgid "Playback speed change"
 msgstr "재생 속도 변경"
 
-#: src/Utilities/osdutils.cpp:80
+#: src/Utilities/osdutils.cpp:81
 #, kde-format
 msgctxt "@option:check"
 msgid "Playing new file"
 msgstr "새 파일 재생"
 
-#: src/Utilities/osdutils.cpp:81
+#: src/Utilities/osdutils.cpp:82
+#, kde-format
+msgctxt "@option:check"
+msgid "On seek"
+msgstr ""
+
+#: src/Utilities/osdutils.cpp:83
 #, kde-format
 msgctxt "@option:check"
 msgid "Skip chapter"
 msgstr "챕터 건너뛰기"
 
-#: src/Utilities/osdutils.cpp:82
+#: src/Utilities/osdutils.cpp:84
 #, kde-format
 msgctxt "@option:check"
 msgid "Subtitle scale change"
 msgstr "자막 크기 조정"
 
-#: src/Utilities/osdutils.cpp:83
+#: src/Utilities/osdutils.cpp:85
 #, kde-format
 msgctxt "@option:check"
 msgid "Subtitle timing change"
 msgstr "자막 시간 조정"
 
-#: src/Utilities/osdutils.cpp:84
+#: src/Utilities/osdutils.cpp:86
 #, kde-format
 msgctxt "@option:check"
 msgid "Taking screenshot"
 msgstr "스크린샷 찍기"
 
-#: src/Utilities/osdutils.cpp:85
+#: src/Utilities/osdutils.cpp:87
 #, kde-format
 msgctxt "@option:check"
 msgid "Toggle deinterlace"
 msgstr "디인터레이싱 전환"
 
-#: src/Utilities/osdutils.cpp:86
+#: src/Utilities/osdutils.cpp:88
 #, kde-format
 msgctxt "@option:check"
 msgid "Toggle subtitle"
 msgstr "자막 전환"
 
-#: src/Utilities/osdutils.cpp:87
+#: src/Utilities/osdutils.cpp:89
 #, kde-format
 msgctxt "@option:check"
 msgid "Track change"
 msgstr "트랙 변경"
 
-#: src/Utilities/osdutils.cpp:88
+#: src/Utilities/osdutils.cpp:90
 #, kde-format
 msgctxt "@option:check"
 msgid "Volume change"

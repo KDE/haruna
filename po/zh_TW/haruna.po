@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: haruna\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-25 01:24+0000\n"
+"POT-Creation-Date: 2026-12-19 00:58+0000\n"
 "PO-Revision-Date: 2026-12-09 00:42+0900\n"
 "Last-Translator: Kisaragi Hiu <mail@kisaragi-hiu.com>\n"
 "Language-Team: Traditional Chinese <zh-l10n@lists.slat.org>\n"
@@ -30,38 +30,38 @@ msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
 msgstr "mail@kisaragi-hiu.com"
 
-#: src/application.cpp:183
+#: src/application.cpp:184
 #, kde-format
 msgctxt "application title/display name"
 msgid "Haruna"
 msgstr "Haruna"
 
-#: src/application.cpp:185
+#: src/application.cpp:186
 #, kde-format
 msgctxt "@title"
 msgid "Media player"
 msgstr "媒體播放器"
 
-#: src/application.cpp:187
+#: src/application.cpp:188
 #, kde-format
 msgctxt ""
 "copyright statement, use copyright symbol and en dash for the year range"
 msgid "© 2019–2025"
 msgstr "© 2019–2025"
 
-#: src/application.cpp:193
+#: src/application.cpp:196
 #, kde-format
 msgctxt "@info:credit"
 msgid "George Florea Bănuș"
 msgstr "George Florea Bănuș"
 
-#: src/application.cpp:194
+#: src/application.cpp:197
 #, kde-format
 msgctxt "@info:credit"
 msgid "Developer"
 msgstr "開發者"
 
-#: src/application.cpp:221
+#: src/application.cpp:224
 #, kde-format
 msgid "Feature-rich command-line audio/video downloader"
 msgstr "多功能的命令列影音下載工具"
@@ -482,148 +482,168 @@ msgstr "播放清單"
 #: src/models/actionsmodel.cpp:544
 #, kde-format
 msgctxt "@action"
+msgid "Focus Playlist Search Field"
+msgstr ""
+
+#: src/models/actionsmodel.cpp:548
+#, fuzzy, kde-format
+#| msgctxt "@info:tooltip; %1 playlist with same name"
+#| msgid "Playlists with same name is not allowed: %1"
+msgctxt "@action"
+msgid "Playlist will be opened if it is closed"
+msgstr "不允許播放清單名稱相同：%1"
+
+#: src/models/actionsmodel.cpp:552
+#, kde-format
+msgctxt "@action"
 msgid "Toggle Transcript Panel"
 msgstr "切換逐字稿面板"
 
-#: src/models/actionsmodel.cpp:552
+#: src/models/actionsmodel.cpp:560
+#, kde-format
+msgctxt "@action"
+msgid "Toggle Chapters Popup"
+msgstr ""
+
+#: src/models/actionsmodel.cpp:568
 #, kde-format
 msgctxt "@action"
 msgid "Move Video Left"
 msgstr "向左移動影片"
 
-#: src/models/actionsmodel.cpp:560
+#: src/models/actionsmodel.cpp:576
 #, kde-format
 msgctxt "@action"
 msgid "Move Video Right"
 msgstr "向右移動影片"
 
-#: src/models/actionsmodel.cpp:568
+#: src/models/actionsmodel.cpp:584
 #, kde-format
 msgctxt "@action"
 msgid "Move Video Up"
 msgstr "向上移動影片"
 
-#: src/models/actionsmodel.cpp:576
+#: src/models/actionsmodel.cpp:592
 #, kde-format
 msgctxt "@action"
 msgid "Move Video Down"
 msgstr "向下移動影片"
 
-#: src/models/actionsmodel.cpp:584
+#: src/models/actionsmodel.cpp:600
 #, kde-format
 msgctxt "@action"
 msgid "Rotate clockwise"
 msgstr "順時針旋轉"
 
-#: src/models/actionsmodel.cpp:592
+#: src/models/actionsmodel.cpp:608
 #, kde-format
 msgctxt "@action"
 msgid "Rotate counter clockwise"
 msgstr "逆時針旋轉"
 
-#: src/models/actionsmodel.cpp:600
+#: src/models/actionsmodel.cpp:616
 #, kde-format
 msgctxt "@action"
 msgid "Volume Up"
 msgstr "音量提高"
 
-#: src/models/actionsmodel.cpp:608
+#: src/models/actionsmodel.cpp:624
 #, kde-format
 msgctxt "@action"
 msgid "Volume Down"
 msgstr "音量降低"
 
-#: src/models/actionsmodel.cpp:616
+#: src/models/actionsmodel.cpp:632
 #, kde-format
 msgctxt "@action"
 msgid "Zoom In"
 msgstr "放大"
 
-#: src/models/actionsmodel.cpp:624
+#: src/models/actionsmodel.cpp:640
 #, kde-format
 msgctxt "@action"
 msgid "Zoom Out"
 msgstr "縮小"
 
-#: src/models/actionsmodel.cpp:632
+#: src/models/actionsmodel.cpp:648
 #, kde-format
 msgctxt "@action"
 msgid "Reset Zoom"
 msgstr "重設縮放"
 
-#: src/models/actionsmodel.cpp:640
+#: src/models/actionsmodel.cpp:656
 #, kde-format
 msgctxt "@action"
 msgid "Increase Contrast"
 msgstr "提高對比度"
 
-#: src/models/actionsmodel.cpp:648
+#: src/models/actionsmodel.cpp:664
 #, kde-format
 msgctxt "@action"
 msgid "Decrease Contrast"
 msgstr "降低對比度"
 
-#: src/models/actionsmodel.cpp:656
+#: src/models/actionsmodel.cpp:672
 #, kde-format
 msgctxt "@action"
 msgid "Reset Contrast"
 msgstr "重設對比度"
 
-#: src/models/actionsmodel.cpp:664
+#: src/models/actionsmodel.cpp:680
 #, kde-format
 msgctxt "@action"
 msgid "Increase Brightness"
 msgstr "提高亮度"
 
-#: src/models/actionsmodel.cpp:672
+#: src/models/actionsmodel.cpp:688
 #, kde-format
 msgctxt "@action"
 msgid "Decrease Brightness"
 msgstr "降低亮度"
 
-#: src/models/actionsmodel.cpp:680
+#: src/models/actionsmodel.cpp:696
 #, kde-format
 msgctxt "@action"
 msgid "Reset Brightness"
 msgstr "重設亮度"
 
-#: src/models/actionsmodel.cpp:688
+#: src/models/actionsmodel.cpp:704
 #, kde-format
 msgctxt "@action"
 msgid "Increase Gamma"
 msgstr "提升 Gamma"
 
-#: src/models/actionsmodel.cpp:696
+#: src/models/actionsmodel.cpp:712
 #, kde-format
 msgctxt "@action"
 msgid "Decrease Gamma"
 msgstr "降低 Gamma"
 
-#: src/models/actionsmodel.cpp:704
+#: src/models/actionsmodel.cpp:720
 #, kde-format
 msgctxt "@action"
 msgid "Reset Gamma"
 msgstr "重設 Gamma"
 
-#: src/models/actionsmodel.cpp:712
+#: src/models/actionsmodel.cpp:728
 #, kde-format
 msgctxt "@action"
 msgid "Increase Saturation"
 msgstr "提高飽和度"
 
-#: src/models/actionsmodel.cpp:720
+#: src/models/actionsmodel.cpp:736
 #, kde-format
 msgctxt "@action"
 msgid "Decrease Saturation"
 msgstr "降低飽和度"
 
-#: src/models/actionsmodel.cpp:728
+#: src/models/actionsmodel.cpp:744
 #, kde-format
 msgctxt "@action"
 msgid "Reset Saturation"
 msgstr "重設飽和度"
 
-#: src/models/actionsmodel.cpp:879
+#: src/models/actionsmodel.cpp:895
 #, kde-format
 msgctxt "@info"
 msgid ""
@@ -632,7 +652,7 @@ msgid ""
 msgstr ""
 "選取的快捷鍵與 <b>%1</b> 動作的快捷鍵衝突。<br><br>您要重新指派快捷鍵嗎？"
 
-#: src/models/actionsmodel.cpp:885
+#: src/models/actionsmodel.cpp:901
 #, kde-format
 msgctxt "@action:button"
 msgid "Reassign"
@@ -704,78 +724,84 @@ msgctxt "@label meta modifier key"
 msgid "Meta"
 msgstr "Meta"
 
-#: src/mpv/mpvitem.cpp:82
+#: src/mpv/mpvitem.cpp:84
 #, kde-format
 msgid "Command line video player"
 msgstr "命令列影片播放器"
 
-#: src/mpv/mpvitem.cpp:89
+#: src/mpv/mpvitem.cpp:91
 #, kde-format
 msgid "Cross-platform solution to record, convert and stream audio and video"
 msgstr "跨平台的影音錄製、轉換與串流解決方案"
 
-#: src/mpv/mpvitem.cpp:323
+#: src/mpv/mpvitem.cpp:227
+#, kde-format
+msgctxt "@info:tooltip osd message shown on seek"
+msgid "%1 / %2"
+msgstr ""
+
+#: src/mpv/mpvitem.cpp:339
 #, kde-format
 msgctxt "@info:tooltip; %1 is a video title/filename"
 msgid "Could not play: %1"
 msgstr "無法播放：%1"
 
-#: src/mpv/mpvitem.cpp:425
+#: src/mpv/mpvitem.cpp:441
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Volume: %1"
 msgstr "音量：%1"
 
-#: src/mpv/mpvitem.cpp:459
+#: src/mpv/mpvitem.cpp:475
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Subtitle timing: +%1 seconds"
 msgstr "字幕延遲：+%1 秒"
 
-#: src/mpv/mpvitem.cpp:461
+#: src/mpv/mpvitem.cpp:477
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Subtitle timing: %1 seconds"
 msgstr "字幕延遲：%1 秒"
 
-#: src/mpv/mpvitem.cpp:510
+#: src/mpv/mpvitem.cpp:526
 #, kde-format
 msgctxt "@info:tooltip; %1 is an absolute path"
 msgid "File doesn't exist: %1"
 msgstr "檔案不存在：%1"
 
-#: src/mpv/mpvitem.cpp:542
+#: src/mpv/mpvitem.cpp:558
 #, kde-format
 msgctxt "%1 current item number, %2 total items count, %3 item name"
 msgid "[%1/%2] %3"
 msgstr "[%1/%2] %3"
 
-#: src/mpv/mpvitem.cpp:555
+#: src/mpv/mpvitem.cpp:571
 #, kde-format
 msgctxt ""
 "@action The \"None\" subtitle track is used to clear/unset selected track"
 msgid "None"
 msgstr "無"
 
-#: src/mpv/mpvitem.cpp:614
+#: src/mpv/mpvitem.cpp:630
 #, kde-format
 msgctxt "@info:tooltip osd"
 msgid "Screenshot failed"
 msgstr "螢幕截圖失敗"
 
-#: src/mpv/mpvitem.cpp:619
+#: src/mpv/mpvitem.cpp:635
 #, kde-format
 msgctxt "@info:tooltip osd"
 msgid "Screenshot taken"
 msgstr "已擷取螢幕截圖"
 
-#: src/mpv/mpvitem.cpp:621
+#: src/mpv/mpvitem.cpp:637
 #, kde-format
 msgctxt "@info:tooltip osd; is a filename with path"
 msgid "Screenshot: %1"
 msgstr "螢幕截圖：%1"
 
-#: src/mpv/mpvitem.cpp:660
+#: src/mpv/mpvitem.cpp:676
 #, kde-format
 msgctxt "Error message when video can't be decoded/played"
 msgid ""
@@ -783,13 +809,13 @@ msgid ""
 "due to missing codecs"
 msgstr "未偵測到視訊軌，這大概是因為缺乏解碼器而無法解碼/播放視訊軌"
 
-#: src/mpv/mpvitem.cpp:696
+#: src/mpv/mpvitem.cpp:712
 #, kde-format
 msgctxt "@info:tooltip osd"
 msgid "Skipped chapter: %1"
 msgstr "已跳過章節：%1"
 
-#: src/mpv/mpvitem.cpp:793
+#: src/mpv/mpvitem.cpp:827
 #, kde-format
 msgctxt ""
 "@info:tooltip; %1 is the track number, %2 is a string in the form: `track."
@@ -797,13 +823,13 @@ msgctxt ""
 msgid "Audio: %1 %2"
 msgstr "音訊：%1 %2"
 
-#: src/mpv/mpvitem.cpp:804
+#: src/mpv/mpvitem.cpp:838
 #, kde-format
 msgctxt "@info:tooltip; osd message when no sub is selected"
 msgid "Subtitle: none"
 msgstr "字幕：無"
 
-#: src/mpv/mpvitem.cpp:810 src/mpv/mpvitem.cpp:827
+#: src/mpv/mpvitem.cpp:844 src/mpv/mpvitem.cpp:861
 #, kde-format
 msgctxt ""
 "@info:tooltip; %1 is the track number, %2 is a string in the form: `track."
@@ -811,158 +837,173 @@ msgctxt ""
 msgid "Subtitle: %1 %2"
 msgstr "字幕：%1 %2"
 
-#: src/mpv/mpvitem.cpp:821
+#: src/mpv/mpvitem.cpp:855
 #, kde-format
 msgctxt "@info:tooltip; osd message when no sub is selected"
 msgid "Secondary subtitle: none"
 msgstr "第二字幕：無"
 
-#: src/Playlist/Playlist.qml:118
+#: src/Playlist/Playlist.qml:99 src/Playlist/Playlist.qml:509
+msgctxt "@placeholder"
+msgid "playlist name"
+msgstr "播放清單名稱"
+
+#: src/Playlist/Playlist.qml:100
+msgctxt "@action:button"
+msgid "Clone"
+msgstr ""
+
+#: src/Playlist/Playlist.qml:137
 msgctxt "@action:button"
 msgid "Add new playlist"
 msgstr "新增播放清單"
 
-#: src/Playlist/Playlist.qml:131
+#: src/Playlist/Playlist.qml:150
 msgctxt "@action:button"
 msgid "Search"
 msgstr "搜尋"
 
-#: src/Playlist/Playlist.qml:153
+#: src/Playlist/Playlist.qml:182
 msgctxt "@action:button"
 msgid "Add…"
 msgstr "新增…"
 
-#: src/Playlist/Playlist.qml:159
+#: src/Playlist/Playlist.qml:188
 msgctxt "@action:button"
 msgid "Folder"
 msgstr "資料夾"
 
-#: src/Playlist/Playlist.qml:167
+#: src/Playlist/Playlist.qml:196
 msgctxt "@action:button"
 msgid "Files"
 msgstr "檔案"
 
-#: src/Playlist/Playlist.qml:175
+#: src/Playlist/Playlist.qml:204
 msgctxt "@action:button"
 msgid "URL"
 msgstr "URL"
 
-#: src/Playlist/Playlist.qml:185
+#: src/Playlist/Playlist.qml:214
 msgctxt "@action:button"
 msgid "Playlist"
 msgstr "播放清單"
 
-#: src/Playlist/Playlist.qml:194
+#: src/Playlist/Playlist.qml:223
 msgctxt "@action:button"
 msgid "Sort"
 msgstr "排序"
 
-#: src/Playlist/Playlist.qml:201
+#: src/Playlist/Playlist.qml:230
 msgctxt "@action:button"
 msgid "Ascending"
 msgstr "遞增"
 
-#: src/Playlist/Playlist.qml:218
+#: src/Playlist/Playlist.qml:247
 msgctxt "@action:button"
 msgid "Descending"
 msgstr "遞減"
 
-#: src/Playlist/Playlist.qml:241
+#: src/Playlist/Playlist.qml:270
 msgctxt "@action:button"
 msgid "None"
 msgstr "無"
 
-#: src/Playlist/Playlist.qml:251
+#: src/Playlist/Playlist.qml:280
 msgctxt "@action:button"
 msgid "File Name"
 msgstr "檔案名稱"
 
-#: src/Playlist/Playlist.qml:261
+#: src/Playlist/Playlist.qml:290
 msgctxt "@action:button"
 msgid "Title"
 msgstr "標題"
 
-#: src/Playlist/Playlist.qml:271
+#: src/Playlist/Playlist.qml:300
 msgctxt "@action:button"
 msgid "Duration"
 msgstr "長度"
 
-#: src/Playlist/Playlist.qml:281
+#: src/Playlist/Playlist.qml:310
 msgctxt "@action:button"
 msgid "Modified Date"
 msgstr "修改日期"
 
-#: src/Playlist/Playlist.qml:291
+#: src/Playlist/Playlist.qml:320
 msgctxt "@action:button"
 msgid "File Size"
 msgstr "檔案大小"
 
-#: src/Playlist/Playlist.qml:301
+#: src/Playlist/Playlist.qml:330
 msgctxt "@action:button, as in 'Track no on a Audio CD', not 'subtitle track'"
 msgid "Track No"
 msgstr "音軌編號"
 
-#: src/Playlist/Playlist.qml:311
+#: src/Playlist/Playlist.qml:340
 msgctxt "@action:button"
 msgid "Sample Rate"
 msgstr "取樣頻率"
 
-#: src/Playlist/Playlist.qml:321
+#: src/Playlist/Playlist.qml:350
 msgctxt "@action:button"
 msgid "Bitrate"
 msgstr "位元率"
 
-#: src/Playlist/Playlist.qml:336
+#: src/Playlist/Playlist.qml:365
+msgctxt "@action:button"
+msgid "Manual"
+msgstr ""
+
+#: src/Playlist/Playlist.qml:376
 msgctxt "@action:button"
 msgid "Custom…"
 msgstr "自訂…"
 
-#: src/Playlist/Playlist.qml:347
+#: src/Playlist/Playlist.qml:387
 msgctxt "@action:button"
 msgid "Playback"
 msgstr "播放"
 
-#: src/Playlist/Playlist.qml:353
+#: src/Playlist/Playlist.qml:393
 msgctxt "@action:button"
 msgid "Repeat playlist"
 msgstr "重複播放清單"
 
-#: src/Playlist/Playlist.qml:364
+#: src/Playlist/Playlist.qml:404
 msgctxt "@action:button"
 msgid "Stop after last item"
 msgstr "在最後一個項目之後停止"
 
-#: src/Playlist/Playlist.qml:374
+#: src/Playlist/Playlist.qml:414
 msgctxt "@action:button"
 msgid "Repeat item"
 msgstr "重複播放項目"
 
-#: src/Playlist/Playlist.qml:385
+#: src/Playlist/Playlist.qml:425
 msgctxt "@action:button"
 msgid "Stop after item"
 msgstr "在項目之後停止"
 
-#: src/Playlist/Playlist.qml:395
+#: src/Playlist/Playlist.qml:435
 msgctxt "@action:button"
 msgid "Random Playback"
 msgstr "隨機播放"
 
-#: src/Playlist/Playlist.qml:407
+#: src/Playlist/Playlist.qml:447
 msgctxt "@action:button"
 msgid "Clear"
 msgstr "清除"
 
-#: src/Playlist/Playlist.qml:415
+#: src/Playlist/Playlist.qml:455
 msgctxt "@action:button"
 msgid "Save As"
 msgstr "另存新檔"
 
-#: src/Playlist/Playlist.qml:425
+#: src/Playlist/Playlist.qml:465
 msgctxt "@action:inmenu"
 msgid "Update all metadata"
 msgstr "更新所有中繼資料"
 
-#: src/Playlist/Playlist.qml:433
+#: src/Playlist/Playlist.qml:473
 msgctxt "@info:tooltip"
 msgid ""
 "Update metadata for all files in the playlist\n"
@@ -975,12 +1016,12 @@ msgstr ""
 "用檔案的中繼資料更新資料庫裡的中繼資料。\n"
 "中繼資料存在資料庫裡能讓資料取得更快。"
 
-#: src/Playlist/Playlist.qml:449 src/Playlist/Playlist.qml:470
+#: src/Playlist/Playlist.qml:489 src/Playlist/Playlist.qml:510
 msgctxt "@action:button"
 msgid "Add"
 msgstr "新增"
 
-#: src/Playlist/Playlist.qml:452 src/qml/Main.qml:321
+#: src/Playlist/Playlist.qml:492 src/qml/Main.qml:321
 msgctxt "@info"
 msgid ""
 "Neither <a href=\"https://github.com/yt-dlp/yt-dlp\">yt-dlp</a> nor <a href="
@@ -989,32 +1030,7 @@ msgstr ""
 "沒有找到 <a href=\"https://github.com/yt-dlp/yt-dlp\">yt-dlp</a> 或是 <a "
 "href=\"https://github.com/ytdl-org/youtube-dl\">youtube-dl</a>。"
 
-#: src/Playlist/Playlist.qml:469
-msgctxt "@placeholder"
-msgid "playlist name"
-msgstr "播放清單名稱"
-
-#: src/Playlist/Playlist.qml:557 src/Playlist/PlaylistItemContextMenu.qml:114
-msgctxt "@action:inmenu"
-msgid "Select All"
-msgstr "全部選取"
-
-#: src/Playlist/Playlist.qml:562 src/Playlist/PlaylistItemContextMenu.qml:119
-msgctxt "@action:inmenu"
-msgid "Deselect All"
-msgstr "全部取消選取"
-
-#: src/Playlist/Playlist.qml:567 src/Playlist/PlaylistItemContextMenu.qml:124
-msgctxt "@action:inmenu"
-msgid "Invert Selection"
-msgstr "反轉選取"
-
-#: src/Playlist/Playlist.qml:574 src/Playlist/PlaylistItemContextMenu.qml:152
-msgctxt "@action:inmenu"
-msgid "Scroll to Playing Item"
-msgstr "捲動到目前播放的項目"
-
-#: src/Playlist/Playlist.qml:660 src/Settings/VideoPage.qml:74
+#: src/Playlist/Playlist.qml:611 src/Settings/VideoPage.qml:74
 msgctxt "@title:window"
 msgid "Select file"
 msgstr "選擇檔案"
@@ -1034,63 +1050,27 @@ msgctxt "@label sort"
 msgid "Sorting"
 msgstr "排序"
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:98
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:358
-msgctxt "@action:inmenu"
-msgid "Filter"
-msgstr "過濾"
-
 #: src/Playlist/PlaylistAdvancedSortWindow.qml:117
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:377
-msgctxt "@title:menu"
-msgid "Filter"
-msgstr "過濾"
-
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:124
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:384
-msgctxt "@action:inmenu all"
-msgid "All"
-msgstr "全部"
-
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:135
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:395
-msgctxt "@action:inmenu file"
-msgid "File"
-msgstr "檔案"
-
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:146
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:406
-msgctxt "@action:inmenu audio"
-msgid "Audio"
-msgstr "音效"
-
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:157
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:417
-msgctxt "@action:inmenu video"
-msgid "Video"
-msgstr "影片"
-
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:204
 msgctxt "@action:inmenu"
 msgid "Ascending"
 msgstr "遞增"
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:217
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:130
 msgctxt "@action:inmenu"
 msgid "Descending"
 msgstr "遞減"
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:333
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:234
 msgctxt "@label group"
 msgid "Grouping"
 msgstr "分組"
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:432
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:247
 msgctxt "@action:inmenu"
 msgid "Show Sections"
 msgstr "顯示區塊"
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:442
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:257
 msgctxt "@info:tooltip"
 msgid ""
 "Show/Hide section labels in the playlist view. <br>If the playlist is not "
@@ -1100,77 +1080,107 @@ msgstr ""
 "在播放清單檢視中顯示/隱藏區塊標題。<br>如果播放清單並非以內含的群組屬性以相同"
 "方向排序，則區塊可能會重複。"
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:553
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:356
 msgctxt "@action:inmenu add new line button"
 msgid "Add New Line"
 msgstr "新增行"
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:768
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:405
+msgctxt "@action:inmenu"
+msgid "Filter"
+msgstr "過濾"
+
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:424
+msgctxt "@title:menu"
+msgid "Filter"
+msgstr "過濾"
+
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:431
+msgctxt "@action:inmenu all"
+msgid "All"
+msgstr "全部"
+
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:441
+msgctxt "@action:inmenu file"
+msgid "File"
+msgstr "檔案"
+
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:451
+msgctxt "@action:inmenu audio"
+msgid "Audio"
+msgstr "音效"
+
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:461
+msgctxt "@action:inmenu video"
+msgid "Video"
+msgstr "影片"
+
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:637
 msgctxt "@info:tooltip show blank"
 msgid "Property is hidden if empty or not unique."
 msgstr "屬性空白或重複時隱藏。"
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:770
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:639
 msgctxt "@info:tooltip hide blank"
 msgid "Property is shown, if empty a placeholder will be shown."
 msgstr "屬性已顯示，空白時會顯示佔位文字。"
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:775
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:644
 msgctxt "@info:tooltip group order"
 msgid "Sort ascending"
 msgstr "遞增排序"
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:777
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:646
 msgctxt "@info:tooltip group order"
 msgid "Sort descending"
 msgstr "遞減排序"
 
-#: src/Playlist/PlaylistAdvancedSortWindow.qml:779
+#: src/Playlist/PlaylistAdvancedSortWindow.qml:648
 msgctxt "@info:tooltip group order"
 msgid "Same as primary sort order"
 msgstr "與主排序方向相同"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:25
+#: src/Playlist/PlaylistItemContextMenu.qml:26
 msgctxt "@action:inmenu"
 msgid "Open Containing Folder"
 msgstr "開啟包含資料夾"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:32
+#: src/Playlist/PlaylistItemContextMenu.qml:33
 msgctxt "@action:inmenu"
 msgid "Open in Browser"
 msgstr "在瀏覽器開啟"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:44
+#: src/Playlist/PlaylistItemContextMenu.qml:45
 msgctxt "@action:inmenu"
 msgid "Open in Thumbnail Generator"
 msgstr "在縮圖產生器中開啟"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:63
+#: src/Playlist/PlaylistItemContextMenu.qml:64
 msgctxt "@action:inmenu %1 is 'MediaInfo' (app name)"
 msgid "Open in %1"
 msgstr "在 %1 開啟"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:76
+#: src/Playlist/PlaylistItemContextMenu.qml:77
 msgctxt "@action:inmenu"
 msgid "Copy Name"
 msgstr "複製名稱"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:83
+#: src/Playlist/PlaylistItemContextMenu.qml:84
 msgctxt "@action:inmenu"
 msgid "Copy Path"
 msgstr "複製路徑"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:84
+#: src/Playlist/PlaylistItemContextMenu.qml:85
 msgctxt "@action:inmenu"
 msgid "Copy URL"
 msgstr "複製 URL"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:92
+#: src/Playlist/PlaylistItemContextMenu.qml:93
 msgctxt "@action:inmenu"
 msgid "Update metadata"
 msgstr "更新中繼資料"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:100
+#: src/Playlist/PlaylistItemContextMenu.qml:101
 msgctxt "@info:tooltip"
 msgid ""
 "Update metadata in the database with metadata inside the file.\n"
@@ -1179,279 +1189,309 @@ msgstr ""
 "用檔案的中繼資料更新資料庫裡的中繼資料。\n"
 "中繼資料存在資料庫裡能讓資料取得更快。"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:131
+#: src/Playlist/PlaylistItemContextMenu.qml:115
+#: src/Playlist/PlaylistView.qml:78
+msgctxt "@action:inmenu"
+msgid "Select All"
+msgstr "全部選取"
+
+#: src/Playlist/PlaylistItemContextMenu.qml:120
+#: src/Playlist/PlaylistView.qml:83
+msgctxt "@action:inmenu"
+msgid "Deselect All"
+msgstr "全部取消選取"
+
+#: src/Playlist/PlaylistItemContextMenu.qml:125
+#: src/Playlist/PlaylistView.qml:88
+msgctxt "@action:inmenu"
+msgid "Invert Selection"
+msgstr "反轉選取"
+
+#: src/Playlist/PlaylistItemContextMenu.qml:132
 msgctxt "@action:inmenu"
 msgid "Remove from Playlist"
 msgstr "從播放清單移除"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:138
+#: src/Playlist/PlaylistItemContextMenu.qml:139
 msgctxt "@action:inmenu"
 msgid "Remove Selected from Playlist"
 msgstr "從播放清單移除所選"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:145
-#: src/Playlist/PlaylistTabDelegate.qml:306
+#: src/Playlist/PlaylistItemContextMenu.qml:146
+#: src/Playlist/PlaylistTabDelegate.qml:303
 msgctxt "@action:inmenu"
 msgid "Rename"
 msgstr "重新命名"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:164
+#: src/Playlist/PlaylistItemContextMenu.qml:153
+#: src/Playlist/PlaylistView.qml:95
+msgctxt "@action:inmenu"
+msgid "Scroll to Playing Item"
+msgstr "捲動到目前播放的項目"
+
+#: src/Playlist/PlaylistItemContextMenu.qml:162
 msgctxt "@action:inmenu"
 msgid "Move File to Trash"
 msgstr "將檔案移到垃圾桶"
 
-#: src/Playlist/PlaylistItemContextMenu.qml:171
+#: src/Playlist/PlaylistItemContextMenu.qml:169
 msgctxt "@action:inmenu"
 msgid "Move Selected Files to Trash"
 msgstr "將所選檔案移到垃圾桶"
 
-#: src/Playlist/playlistsmanager.cpp:213
+#: src/Playlist/playlistsmanager.cpp:215
 #, kde-format
 msgctxt "@info:tooltip; %1 playlist with same name"
 msgid "Playlists with same name is not allowed: %1"
 msgstr "不允許播放清單名稱相同：%1"
 
-#: src/Playlist/playlistsortproxymodel.cpp:32
+#: src/Playlist/playlistsortproxymodel.cpp:33
 #, kde-format
 msgctxt "@label:button file name"
 msgid "File Name"
 msgstr "檔案名稱"
 
-#: src/Playlist/playlistsortproxymodel.cpp:38
+#: src/Playlist/playlistsortproxymodel.cpp:39
 #, kde-format
 msgctxt "@label:button duration"
 msgid "Duration"
 msgstr "長度"
 
-#: src/Playlist/playlistsortproxymodel.cpp:44
+#: src/Playlist/playlistsortproxymodel.cpp:45
 #, kde-format
 msgctxt "@label:button date"
 msgid "Date"
 msgstr "日期"
 
-#: src/Playlist/playlistsortproxymodel.cpp:50
+#: src/Playlist/playlistsortproxymodel.cpp:51
 #, kde-format
 msgctxt "@label:button file size"
 msgid "File Size"
 msgstr "檔案大小"
 
-#: src/Playlist/playlistsortproxymodel.cpp:56
+#: src/Playlist/playlistsortproxymodel.cpp:57
 #, kde-format
 msgctxt "@label:button title"
 msgid "Title"
 msgstr "標題"
 
-#: src/Playlist/playlistsortproxymodel.cpp:62
+#: src/Playlist/playlistsortproxymodel.cpp:63
 #, kde-format
 msgctxt "@label:button, as in 'Track no on a Audio CD', not 'subtitle track'"
 msgid "Track No"
 msgstr "音軌編號"
 
-#: src/Playlist/playlistsortproxymodel.cpp:68
+#: src/Playlist/playlistsortproxymodel.cpp:69
 #, kde-format
 msgctxt "@label:button sample rate"
 msgid "Sample Rate"
 msgstr "取樣頻率"
 
-#: src/Playlist/playlistsortproxymodel.cpp:74
+#: src/Playlist/playlistsortproxymodel.cpp:75
 #, kde-format
 msgctxt "@label:button bitrate"
 msgid "Bitrate"
 msgstr "位元率"
 
-#: src/Playlist/playlistsortproxymodel.cpp:81
+#: src/Playlist/playlistsortproxymodel.cpp:82
 #, kde-format
 msgctxt "@label:button folder"
 msgid "Folder"
 msgstr "資料夾"
 
-#: src/Playlist/playlistsortproxymodel.cpp:88
+#: src/Playlist/playlistsortproxymodel.cpp:89
 #, kde-format
 msgctxt "@label:button file type"
 msgid "Type"
 msgstr "類型"
 
-#: src/Playlist/playlistsortproxymodel.cpp:95
+#: src/Playlist/playlistsortproxymodel.cpp:96
 #, kde-format
 msgctxt "@label:button file extension"
 msgid "Extension"
 msgstr "副檔名"
 
-#: src/Playlist/playlistsortproxymodel.cpp:102
+#: src/Playlist/playlistsortproxymodel.cpp:103
 #, kde-format
 msgctxt "@label:button disc no"
 msgid "Disc No"
 msgstr "碟片編號"
 
-#: src/Playlist/playlistsortproxymodel.cpp:109
+#: src/Playlist/playlistsortproxymodel.cpp:110
 #, kde-format
 msgctxt "@label:button release year"
 msgid "Release Year"
 msgstr "發行年份"
 
-#: src/Playlist/playlistsortproxymodel.cpp:116
+#: src/Playlist/playlistsortproxymodel.cpp:117
 #, kde-format
 msgctxt "@label:button genre"
 msgid "Genre"
 msgstr "曲風"
 
-#: src/Playlist/playlistsortproxymodel.cpp:123
+#: src/Playlist/playlistsortproxymodel.cpp:124
 #, kde-format
 msgctxt "@label:button album"
 msgid "Album"
 msgstr "專輯"
 
-#: src/Playlist/playlistsortproxymodel.cpp:130
+#: src/Playlist/playlistsortproxymodel.cpp:131
 #, kde-format
 msgctxt "@label:button artist"
 msgid "Artist"
 msgstr "藝人"
 
-#: src/Playlist/playlistsortproxymodel.cpp:137
+#: src/Playlist/playlistsortproxymodel.cpp:138
 #, kde-format
 msgctxt "@label:button album artist"
 msgid "Album Artist"
 msgstr "專輯藝人"
 
-#: src/Playlist/playlistsortproxymodel.cpp:144
+#: src/Playlist/playlistsortproxymodel.cpp:145
 #, kde-format
 msgctxt "@label:button composer"
 msgid "Composer"
 msgstr "作曲者"
 
-#: src/Playlist/playlistsortproxymodel.cpp:151
+#: src/Playlist/playlistsortproxymodel.cpp:152
 #, kde-format
 msgctxt "@label:button lyricist"
 msgid "Lyricist"
 msgstr "作詞者"
 
-#: src/Playlist/playlistsortproxymodel.cpp:158
+#: src/Playlist/playlistsortproxymodel.cpp:159
 #, kde-format
 msgctxt "@label:button audio codec"
 msgid "Audio Codec"
 msgstr "音訊編碼器"
 
-#: src/Playlist/playlistsortproxymodel.cpp:165
+#: src/Playlist/playlistsortproxymodel.cpp:166
 #, kde-format
 msgctxt "@label:button framerate"
 msgid "Framerate"
 msgstr "影格率"
 
-#: src/Playlist/playlistsortproxymodel.cpp:172
+#: src/Playlist/playlistsortproxymodel.cpp:173
 #, kde-format
 msgctxt "@label:button video codec"
 msgid "Video Codec"
 msgstr "視訊編碼器"
 
-#: src/Playlist/playlistsortproxymodel.cpp:179
+#: src/Playlist/playlistsortproxymodel.cpp:180
 #, kde-format
 msgctxt "@label:button video orientation"
 msgid "Orientation"
 msgstr "方向"
 
-#: src/Playlist/playlistsortproxymodel.cpp:186
+#: src/Playlist/playlistsortproxymodel.cpp:187
 #, kde-format
 msgctxt "@label:button resolution"
 msgid "Resolution"
 msgstr "解析度"
 
-#: src/Playlist/playlistsortproxymodel.cpp:339
+#: src/Playlist/playlistsortproxymodel.cpp:194
+#, kde-format
+msgctxt "@label:button manual sorting"
+msgid "Manual"
+msgstr ""
+
+#: src/Playlist/playlistsortproxymodel.cpp:346
 #, kde-format
 msgctxt "@label:button put new line"
 msgid "New Line"
 msgstr "新行"
 
-#: src/Playlist/playlistsortproxymodel.cpp:527
+#: src/Playlist/playlistsortproxymodel.cpp:555
 #, kde-format
 msgctxt "@title:group"
 msgid "No Genre"
 msgstr "無曲風"
 
-#: src/Playlist/playlistsortproxymodel.cpp:528
+#: src/Playlist/playlistsortproxymodel.cpp:556
 #, kde-format
 msgctxt "@title:group"
 msgid "No Album"
 msgstr "沒有專輯"
 
-#: src/Playlist/playlistsortproxymodel.cpp:529
+#: src/Playlist/playlistsortproxymodel.cpp:557
 #, kde-format
 msgctxt "@title:group"
 msgid "No Artist"
 msgstr "沒有藝人"
 
-#: src/Playlist/playlistsortproxymodel.cpp:530
+#: src/Playlist/playlistsortproxymodel.cpp:558
 #, kde-format
 msgctxt "@title:group"
 msgid "No Album Artist"
 msgstr "沒有專輯藝人"
 
-#: src/Playlist/playlistsortproxymodel.cpp:531
+#: src/Playlist/playlistsortproxymodel.cpp:559
 #, kde-format
 msgctxt "@title:group"
 msgid "No Composer"
 msgstr "沒有作曲家"
 
-#: src/Playlist/playlistsortproxymodel.cpp:532
+#: src/Playlist/playlistsortproxymodel.cpp:560
 #, kde-format
 msgctxt "@title:group"
 msgid "No Lyricist"
 msgstr "沒有作詞家"
 
-#: src/Playlist/playlistsortproxymodel.cpp:533
+#: src/Playlist/playlistsortproxymodel.cpp:561
 #, kde-format
 msgctxt "@title:group"
 msgid "No Release Year"
 msgstr "沒有發行年份"
 
-#: src/Playlist/playlistsortproxymodel.cpp:534
+#: src/Playlist/playlistsortproxymodel.cpp:562
 #, kde-format
 msgctxt "@title:group"
 msgid "Not a Video"
 msgstr "不是影片"
 
-#: src/Playlist/playlistsortproxymodel.cpp:535
+#: src/Playlist/playlistsortproxymodel.cpp:563
 #, kde-format
 msgctxt "@title:group"
 msgid "No Audio Codec"
 msgstr "沒有音訊編碼器"
 
-#: src/Playlist/playlistsortproxymodel.cpp:536
+#: src/Playlist/playlistsortproxymodel.cpp:564
 #, kde-format
 msgctxt "@title:group"
 msgid "No Video Codec"
 msgstr "沒有視訊編碼器"
 
-#: src/Playlist/playlistsortproxymodel.cpp:559
+#: src/Playlist/playlistsortproxymodel.cpp:587
 #, kde-format
 msgctxt "@title:group disc"
 msgid "Disc"
 msgstr "碟片"
 
-#: src/Playlist/playlistsortproxymodel.cpp:614
+#: src/Playlist/playlistsortproxymodel.cpp:642
 #, kde-format
 msgctxt "@title:group"
 msgid "Video File"
 msgstr "影片檔"
 
-#: src/Playlist/playlistsortproxymodel.cpp:617
+#: src/Playlist/playlistsortproxymodel.cpp:645
 #, kde-format
 msgctxt "@title:group"
 msgid "Audio File"
 msgstr "音效檔"
 
-#: src/Playlist/playlistsortproxymodel.cpp:641
+#: src/Playlist/playlistsortproxymodel.cpp:669
 #, kde-format
 msgctxt "@title:group"
 msgid "Landscape"
 msgstr "橫向"
 
-#: src/Playlist/playlistsortproxymodel.cpp:645
+#: src/Playlist/playlistsortproxymodel.cpp:673
 #, kde-format
 msgctxt "@title:group"
 msgid "Portrait"
 msgstr "縱向"
 
-#: src/Playlist/playlistsortproxymodel.cpp:649
+#: src/Playlist/playlistsortproxymodel.cpp:677
 #, kde-format
 msgctxt "@title:group"
 msgid "Square"
@@ -1467,104 +1507,109 @@ msgctxt "@info:tooltip"
 msgid "Click and hold"
 msgstr "點擊並按住"
 
-#: src/Playlist/PlaylistTabDelegate.qml:312
+#: src/Playlist/PlaylistTabDelegate.qml:309
+msgctxt "@action:inmenu"
+msgid "Clone"
+msgstr ""
+
+#: src/Playlist/PlaylistTabDelegate.qml:315
 msgctxt "@action:inmenu"
 msgid "Remove"
 msgstr "移除"
 
-#: src/qml/Actions.qml:192
+#: src/qml/Actions.qml:194
 msgctxt ""
 "osd message when trying to open subtitle selection dialog while no file is "
 "open"
 msgid "Can’t load subtitle when no file is open"
 msgstr "無法在沒有開啟檔案時載入字幕"
 
-#: src/qml/Actions.qml:211 src/qml/Actions.qml:217 src/qml/Actions.qml:222
+#: src/qml/Actions.qml:213 src/qml/Actions.qml:219 src/qml/Actions.qml:224
 msgctxt "@info:tooltip"
 msgid "Playback speed: %1"
 msgstr "播放速度：%1"
 
-#: src/qml/Actions.qml:324
+#: src/qml/Actions.qml:326
 msgctxt "@info:tooltip; %1 is the timestamp where the loop starts"
 msgid "Loop start: %1"
 msgstr "循環開始：%1"
 
-#: src/qml/Actions.qml:333
+#: src/qml/Actions.qml:335
 msgctxt "@info:tooltip, use en dash for the range"
 msgid "Loop: %1–%2"
 msgstr "循環：%1–%2"
 
-#: src/qml/Actions.qml:341
+#: src/qml/Actions.qml:343
 msgctxt "@info:tooltip"
 msgid "Loop cleared"
 msgstr "已清除循環"
 
-#: src/qml/Actions.qml:362
+#: src/qml/Actions.qml:364
 msgctxt "@info:tooltip"
 msgid "Subtitles off"
 msgstr "字幕關閉"
 
-#: src/qml/Actions.qml:362
+#: src/qml/Actions.qml:364
 msgctxt "@info:tooltip"
 msgid "Subtitles on"
 msgstr "字幕開啟"
 
-#: src/qml/Actions.qml:378 src/qml/Actions.qml:385
+#: src/qml/Actions.qml:380 src/qml/Actions.qml:387
 msgctxt "@info:tooltip"
 msgid "Subtitle scale: %1"
 msgstr "字幕縮放：%1"
 
-#: src/qml/Actions.qml:400
+#: src/qml/Actions.qml:402
 msgctxt "@info:tooltip"
 msgid "Deinterlace: %1"
 msgstr "解交錯：%1"
 
-#: src/qml/Actions.qml:466 src/qml/Actions.qml:473
+#: src/qml/Actions.qml:476 src/qml/Actions.qml:483
 msgctxt "@info:tooltip"
 msgid "Zoom: %1"
 msgstr "縮放：%1"
 
-#: src/qml/Actions.qml:479
+#: src/qml/Actions.qml:489
 msgctxt "@info:tooltip"
 msgid "Zoom: 0"
 msgstr "縮放：0"
 
-#: src/qml/Actions.qml:486 src/qml/Actions.qml:493
+#: src/qml/Actions.qml:496 src/qml/Actions.qml:503
 msgctxt "@info:tooltip"
 msgid "Contrast: %1"
 msgstr "對比度：%1"
 
-#: src/qml/Actions.qml:499
+#: src/qml/Actions.qml:509
 msgctxt "@info:tooltip"
 msgid "Contrast: 0"
 msgstr "對比度：0"
 
-#: src/qml/Actions.qml:506 src/qml/Actions.qml:513
+#: src/qml/Actions.qml:516 src/qml/Actions.qml:523
 msgctxt "@info:tooltip"
 msgid "Brightness: %1"
 msgstr "亮度：%1"
 
-#: src/qml/Actions.qml:519
+#: src/qml/Actions.qml:529
 msgctxt "@info:tooltip"
 msgid "Brightness: 0"
 msgstr "亮度：0"
 
-#: src/qml/Actions.qml:526 src/qml/Actions.qml:533
+#: src/qml/Actions.qml:536 src/qml/Actions.qml:543
 msgctxt "@info:tooltip"
 msgid "Gamma: %1"
 msgstr "Gamma：%1"
 
-#: src/qml/Actions.qml:539
+#: src/qml/Actions.qml:549
 msgctxt "@info:tooltip"
 msgid "Gamma: 0"
 msgstr "Gamma：0"
 
-#: src/qml/Actions.qml:546 src/qml/Actions.qml:553
+#: src/qml/Actions.qml:556 src/qml/Actions.qml:563
 msgctxt "@info:tooltip"
 msgid "Saturation: %1"
 msgstr "飽和度：%1"
 
-#: src/qml/Actions.qml:559
+#: src/qml/Actions.qml:569
 msgctxt "@info:tooltip"
 msgid "Saturation: 0"
 msgstr "飽和度：0"
@@ -1714,12 +1759,12 @@ msgctxt "@action:intoolbar"
 msgid "Audio"
 msgstr "音效"
 
-#: src/qml/HProgressBar.qml:331
+#: src/qml/HProgressBar.qml:373
 msgctxt "@action:inmenu"
 msgid "Skip Chapters"
 msgstr "跳過章節"
 
-#: src/qml/HProgressBar.qml:339
+#: src/qml/HProgressBar.qml:381
 msgctxt "@info:tooltip"
 msgid ""
 "Automatically skips chapters containing certain words/characters.\n"
@@ -3285,73 +3330,79 @@ msgid ""
 "overwritten if the setting is changed through the GUI"
 msgstr "允許暫時無視 yt-dlp 的格式選取設定。該設定從圖形介面中修改時會被覆寫"
 
-#: src/Utilities/osdutils.cpp:77
+#: src/Utilities/osdutils.cpp:78
 #, kde-format
 msgctxt "@option:check"
 msgid "AB loop"
 msgstr "AB 循環"
 
-#: src/Utilities/osdutils.cpp:78
+#: src/Utilities/osdutils.cpp:79
 #, kde-format
 msgctxt "@option:check"
 msgid "Image adjustments (contrast, brightness, gamma and saturation)"
 msgstr "影像調整（對比、亮度、Gamma 與飽和度）"
 
-#: src/Utilities/osdutils.cpp:79
+#: src/Utilities/osdutils.cpp:80
 #, kde-format
 msgctxt "@option:check"
 msgid "Playback speed change"
 msgstr "播放速度變更"
 
-#: src/Utilities/osdutils.cpp:80
+#: src/Utilities/osdutils.cpp:81
 #, kde-format
 msgctxt "@option:check"
 msgid "Playing new file"
 msgstr "播放新檔案"
 
-#: src/Utilities/osdutils.cpp:81
+#: src/Utilities/osdutils.cpp:82
+#, kde-format
+msgctxt "@option:check"
+msgid "On seek"
+msgstr ""
+
+#: src/Utilities/osdutils.cpp:83
 #, kde-format
 msgctxt "@option:check"
 msgid "Skip chapter"
 msgstr "跳過章節"
 
-#: src/Utilities/osdutils.cpp:82
+#: src/Utilities/osdutils.cpp:84
 #, kde-format
 msgctxt "@option:check"
 msgid "Subtitle scale change"
 msgstr "字幕縮放變更"
 
-#: src/Utilities/osdutils.cpp:83
+#: src/Utilities/osdutils.cpp:85
 #, kde-format
 msgctxt "@option:check"
 msgid "Subtitle timing change"
 msgstr "字幕延遲變更"
 
-#: src/Utilities/osdutils.cpp:84
+#: src/Utilities/osdutils.cpp:86
 #, kde-format
 msgctxt "@option:check"
 msgid "Taking screenshot"
 msgstr "正在擷取螢幕截圖"
 
-#: src/Utilities/osdutils.cpp:85
+#: src/Utilities/osdutils.cpp:87
 #, kde-format
 msgctxt "@option:check"
 msgid "Toggle deinterlace"
 msgstr "切換解交錯"
 
-#: src/Utilities/osdutils.cpp:86
+#: src/Utilities/osdutils.cpp:88
 #, kde-format
 msgctxt "@option:check"
 msgid "Toggle subtitle"
 msgstr "切換字幕"
 
-#: src/Utilities/osdutils.cpp:87
+#: src/Utilities/osdutils.cpp:89
 #, kde-format
 msgctxt "@option:check"
 msgid "Track change"
 msgstr "軌道變更"
 
-#: src/Utilities/osdutils.cpp:88
+#: src/Utilities/osdutils.cpp:90
 #, kde-format
 msgctxt "@option:check"
 msgid "Volume change"
