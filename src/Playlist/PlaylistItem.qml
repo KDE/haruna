@@ -124,6 +124,7 @@ Loader {
                 visible: active
                 sourceComponent: ThumbnailItem {}
                 Layout.alignment: Qt.AlignCenter
+                Layout.rightMargin: Kirigami.Units.smallSpacing
             }
 
             Kirigami.Icon {
