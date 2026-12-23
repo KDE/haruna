@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the haruna package.
 #
 # SPDX-FileCopyrightText: 2024, 2025, 2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: haruna\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-19 00:58+0000\n"
-"PO-Revision-Date: 2026-03-04 17:35+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:40+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -45,7 +46,7 @@ msgstr "Multivides atskaņotājs"
 msgctxt ""
 "copyright statement, use copyright symbol and en dash for the year range"
 msgid "© 2019–2025"
-msgstr "© 2019—2025"
+msgstr "© 2019–2025"
 
 #: src/application.cpp:196
 #, kde-format
@@ -71,11 +72,13 @@ msgid ""
 "lower than the version of the database file (%2). Changes are not persisted. "
 "Either update to the latest version of delete/rename the database file (%3)."
 msgstr ""
+"Tiek izmantota atmiņas datubāze, jo lietotnes datubāzes versija (%1) ir "
+"zemāka par datubāzes datnes versiju (%2). Izmaiņas netiek saglabātas. "
+"Atjauniniet lietotni uz jaunāko versiju vai izdzēsiet/pārdēvējiet datubāzes "
+"datni (%3)."
 
 #: src/lockmanager.cpp:49
-#, fuzzy, kde-format
-#| msgctxt "@info reason for blocking sleep and screen slocking"
-#| msgid "Playing media file"
+#, kde-format
 msgctxt "@info reason for blocking sleep and screen locking"
 msgid "Playing media file"
 msgstr "Atskaņo multivides datni"
@@ -84,7 +87,7 @@ msgstr "Atskaņo multivides datni"
 #, kde-format
 msgctxt "@action"
 msgid "Open Actions Dialog"
-msgstr "Atver darbības lodziņu"
+msgstr "Atvērt darbību dialoglodziņu"
 
 #: src/models/actionsmodel.cpp:32
 #, kde-format
@@ -108,13 +111,13 @@ msgstr "Sponsorēt „Haruna“"
 #, kde-format
 msgctxt "@action"
 msgid "Cycle Up Audio Track"
-msgstr "Pārslēgties uz audio celiņu augšup"
+msgstr "Pārslēgt audio celiņu augšup"
 
 #: src/models/actionsmodel.cpp:64
 #, kde-format
 msgctxt "@action"
 msgid "Cycle Down Audio Track"
-msgstr "Pārslēgties uz audio celiņu lejup"
+msgstr "Pārslēgt audio celiņu lejup"
 
 #: src/models/actionsmodel.cpp:72
 #, kde-format
@@ -126,57 +129,49 @@ msgstr "Iestatījumi"
 #, kde-format
 msgctxt "@action"
 msgid "Open General Settings"
-msgstr ""
+msgstr "Atvērt vispārīgos iestatījumus"
 
 #: src/models/actionsmodel.cpp:88
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Settings"
+#, kde-format
 msgctxt "@action"
 msgid "Open Osd Settings"
-msgstr "Iestatījumi"
+msgstr "Atvērt OSD iestatījumus"
 
 #: src/models/actionsmodel.cpp:96
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Open Playlist"
+#, kde-format
 msgctxt "@action"
 msgid "Open Playback Settings"
-msgstr "Atvērt repertuāru"
+msgstr "Atvērt atskaņošanas iestatījumus"
 
 #: src/models/actionsmodel.cpp:104
 #, kde-format
 msgctxt "@action"
 msgid "Open Video Settings"
-msgstr ""
+msgstr "Atvērt video iestatījumus"
 
 #: src/models/actionsmodel.cpp:112
 #, kde-format
 msgctxt "@action"
 msgid "Open Audio Settings"
-msgstr ""
+msgstr "Atvērt audio iestatījumus"
 
 #: src/models/actionsmodel.cpp:120
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Subtitles on"
+#, kde-format
 msgctxt "@action"
 msgid "Open Subtitles Settings"
-msgstr "Subtitri ir ieslēgti"
+msgstr "Atvērt subtitru iestatījumus"
 
 #: src/models/actionsmodel.cpp:128
-#, fuzzy, kde-format
-#| msgctxt "@action:button"
-#| msgid "Open Playlist"
+#, kde-format
 msgctxt "@action"
 msgid "Open Playlist Settings"
-msgstr "Atvērt repertuāru"
+msgstr "Atvērt atskaņošanas saraksta iestatījumus"
 
 #: src/models/actionsmodel.cpp:136
 #, kde-format
 msgctxt "@action"
 msgid "Open Mouse Settings"
-msgstr ""
+msgstr "Atvērt peles iestatījumus"
 
 #: src/models/actionsmodel.cpp:144
 #, kde-format
@@ -185,24 +180,22 @@ msgid "Configure Keyboard Shortcuts"
 msgstr "Konfigurēt tastatūras saīsnes"
 
 #: src/models/actionsmodel.cpp:152
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Open custom commands config file"
+#, kde-format
 msgctxt "@action"
 msgid "Open Custom Commands Settings"
-msgstr "Atvērt pielāgoto komandu konfigurācijas datni"
+msgstr "Atvērt pielāgoto komandu iestatījumus"
 
 #: src/models/actionsmodel.cpp:160
 #, kde-format
 msgctxt "@action"
 msgid "Open Database Settings"
-msgstr ""
+msgstr "Atvērt datubāzes iestatījumus"
 
 #: src/models/actionsmodel.cpp:168
 #, kde-format
 msgctxt "@action"
 msgid "Open Debug Settings"
-msgstr ""
+msgstr "Atvērt atkļūdošanas iestatījumus"
 
 #: src/models/actionsmodel.cpp:176
 #, kde-format
@@ -253,18 +246,16 @@ msgid "Open File"
 msgstr "Atvērt datni"
 
 #: src/models/actionsmodel.cpp:232
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Open File"
+#, kde-format
 msgctxt "@action"
 msgid "Open Folder"
-msgstr "Atvērt datni"
+msgstr "Atvērt mapi"
 
 #: src/models/actionsmodel.cpp:240
 #, kde-format
 msgctxt "@action"
 msgid "Add External Subtitle…"
-msgstr "Atvērt ārējus subtitrus…"
+msgstr "Pievienot ārējus subtitrus…"
 
 #: src/models/actionsmodel.cpp:248
 #, kde-format
@@ -414,7 +405,7 @@ msgstr "Pārslēgt subtitrus"
 #, kde-format
 msgctxt "@action"
 msgid "Increase Subtitle Font Size"
-msgstr "Palielināt subtitra fonta izmēru"
+msgstr "Palielināt subtitru fonta izmēru"
 
 #: src/models/actionsmodel.cpp:448
 #, kde-format
@@ -450,69 +441,67 @@ msgstr "Rādīt subtitrus vēlāk"
 #, kde-format
 msgctxt "@action"
 msgid "Cycle Up Subtitle"
-msgstr "Pārslēgt uz iepriekšējo subtitru"
+msgstr "Pārslēgt subtitrus augšup"
 
 #: src/models/actionsmodel.cpp:496
 #, kde-format
 msgctxt "@action"
 msgid "Cycle Down Subtitle"
-msgstr "Pārslēgt uz nākamo subtitru"
+msgstr "Pārslēgt subtitrus lejup"
 
 #: src/models/actionsmodel.cpp:504
 #, kde-format
 msgctxt "@action"
 msgid "Toggle Deinterlacing"
-msgstr "Iesl/izsl. rindpārleces noņemšanu"
+msgstr "Pārslēgt rindpārleces novēršanu"
 
 #: src/models/actionsmodel.cpp:512
 #, kde-format
 msgctxt "@action"
 msgid "Toggle Fullscreen"
-msgstr "Iesl./izsl. pilnerkānu"
+msgstr "Pārslēgt pilnekrāna režīmu"
 
 #: src/models/actionsmodel.cpp:520
 #, kde-format
 msgctxt "@action"
 msgid "Toggle Menu Bar"
-msgstr "Iesl./izsl. izvēļņu joslu"
+msgstr "Pārslēgt izvēļņu joslu"
 
 #: src/models/actionsmodel.cpp:528
 #, kde-format
 msgctxt "@action"
 msgid "Toggle Header"
-msgstr "Iesl./izsk. galveni"
+msgstr "Pārslēgt galveni"
 
 #: src/models/actionsmodel.cpp:536 src/Settings/SettingsWindow.qml:145
 #, kde-format
 msgctxt "@action"
 msgid "Playlist"
-msgstr "Repertuārs"
+msgstr "Atskaņošanas saraksts"
 
 #: src/models/actionsmodel.cpp:544
 #, kde-format
 msgctxt "@action"
 msgid "Focus Playlist Search Field"
-msgstr ""
+msgstr "Fokusēt atskaņošanas saraksta meklēšanas lauku"
 
 #: src/models/actionsmodel.cpp:548
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip; %1 playlist with same name"
-#| msgid "Playlists with same name is not allowed: %1"
+#, kde-format
 msgctxt "@action"
 msgid "Playlist will be opened if it is closed"
-msgstr "Nav atļauti repertuāri ar vienādiem nosaukumiem: %1"
+msgstr "Ja atskaņošanas saraksts ir aizvērts, tas tiks atvērts"
 
 #: src/models/actionsmodel.cpp:552
 #, kde-format
 msgctxt "@action"
 msgid "Toggle Transcript Panel"
-msgstr ""
+msgstr "Pārslēgt transkripcijas paneli"
 
 #: src/models/actionsmodel.cpp:560
 #, kde-format
 msgctxt "@action"
 msgid "Toggle Chapters Popup"
-msgstr ""
+msgstr "Pārslēgt nodaļu uznirstošo lodziņu"
 
 #: src/models/actionsmodel.cpp:568
 #, kde-format
@@ -602,19 +591,19 @@ msgstr "Atiestatīt kontrastu"
 #, kde-format
 msgctxt "@action"
 msgid "Increase Brightness"
-msgstr "Palielināt gaišumu"
+msgstr "Palielināt spilgtumu"
 
 #: src/models/actionsmodel.cpp:688
 #, kde-format
 msgctxt "@action"
 msgid "Decrease Brightness"
-msgstr "Samazināt gaišumu"
+msgstr "Samazināt spilgtumu"
 
 #: src/models/actionsmodel.cpp:696
 #, kde-format
 msgctxt "@action"
 msgid "Reset Brightness"
-msgstr "Atiestatīt gaišumu"
+msgstr "Atiestatīt spilgtumu"
 
 #: src/models/actionsmodel.cpp:704
 #, kde-format
@@ -669,89 +658,67 @@ msgid "Reassign"
 msgstr "Norādīt jaunu"
 
 #: src/models/mouseactionsmodel.cpp:263
-#, fuzzy, kde-format
-#| msgctxt "@item:listbox left mouse button"
-#| msgid "Left"
+#, kde-format
 msgctxt "@label left mouse button"
 msgid "Left"
 msgstr "Kreisā"
 
 #: src/models/mouseactionsmodel.cpp:265
-#, fuzzy, kde-format
-#| msgctxt "@item:listbox right mouse button"
-#| msgid "Right"
+#, kde-format
 msgctxt "@label right mouse button"
 msgid "Right"
 msgstr "Labā"
 
 #: src/models/mouseactionsmodel.cpp:267
-#, fuzzy, kde-format
-#| msgctxt "@item:listbox middle mouse button"
-#| msgid "Middle"
+#, kde-format
 msgctxt "@label middle mouse button"
 msgid "Middle"
 msgstr "Vidējā"
 
 #: src/models/mouseactionsmodel.cpp:269
-#, fuzzy, kde-format
-#| msgctxt "@item:listbox forward mouse button"
-#| msgid "Forward"
+#, kde-format
 msgctxt "@label forward mouse button"
 msgid "Forward"
 msgstr "Uz priekšu"
 
 #: src/models/mouseactionsmodel.cpp:271
-#, fuzzy, kde-format
-#| msgctxt "@item:listbox back mouse button"
-#| msgid "Back"
+#, kde-format
 msgctxt "@label back mouse button"
 msgid "Back"
 msgstr "Atpakaļ"
 
 #: src/models/mouseactionsmodel.cpp:273
-#, fuzzy, kde-format
-#| msgctxt "@item:listbox mouse scroll up"
-#| msgid "Scroll up"
+#, kde-format
 msgctxt "@label mouse scroll up"
 msgid "ScrollUp"
 msgstr "Ritināt augšup"
 
 #: src/models/mouseactionsmodel.cpp:275
-#, fuzzy, kde-format
-#| msgctxt "@item:listbox mouse scroll down"
-#| msgid "Scroll down"
+#, kde-format
 msgctxt "@label mouse scroll down"
 msgid "ScrollDown"
 msgstr "Ritināt lejup"
 
 #: src/models/mouseactionsmodel.cpp:323
-#, fuzzy, kde-format
-#| msgctxt "@item:listbox control modifier key"
-#| msgid "Control"
+#, kde-format
 msgctxt "@label control modifier key"
 msgid "Control"
 msgstr "Ctrl"
 
 #: src/models/mouseactionsmodel.cpp:325
-#, fuzzy, kde-format
-#| msgctxt "@item:listbox shift modifier key"
-#| msgid "Shift"
+#, kde-format
 msgctxt "@label shift modifier key"
 msgid "Shift"
 msgstr "Shift"
 
 #: src/models/mouseactionsmodel.cpp:327
-#, fuzzy, kde-format
-#| msgctxt "@item:listbox alt modifier key"
-#| msgid "Alt"
+#, kde-format
 msgctxt "@label alt modifier key"
 msgid "Alt"
 msgstr "Alt"
 
 #: src/models/mouseactionsmodel.cpp:329
-#, fuzzy, kde-format
-#| msgctxt "@item:listbox meta modifier key"
-#| msgid "Meta"
+#, kde-format
 msgctxt "@label meta modifier key"
 msgid "Meta"
 msgstr "Meta"
@@ -772,7 +739,7 @@ msgstr ""
 #, kde-format
 msgctxt "@info:tooltip osd message shown on seek"
 msgid "%1 / %2"
-msgstr ""
+msgstr "%1 / %2"
 
 #: src/mpv/mpvitem.cpp:339
 #, kde-format
@@ -787,12 +754,10 @@ msgid "Volume: %1"
 msgstr "Skaļums: %1"
 
 #: src/mpv/mpvitem.cpp:475
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Subtitle timing: %1 seconds"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Subtitle timing: +%1 seconds"
-msgstr "Subtitru laiks: %1 sekundes"
+msgstr "Subtitru laiks: +%1 sekundes"
 
 #: src/mpv/mpvitem.cpp:477
 #, kde-format
@@ -810,7 +775,7 @@ msgstr "Datne nepastāv: %1"
 #, kde-format
 msgctxt "%1 current item number, %2 total items count, %3 item name"
 msgid "[%1/%2] %3"
-msgstr ""
+msgstr "[%1/%2] %3"
 
 #: src/mpv/mpvitem.cpp:571
 #, kde-format
@@ -832,9 +797,7 @@ msgid "Screenshot taken"
 msgstr "Ekrānattēls ir uzņemts"
 
 #: src/mpv/mpvitem.cpp:637
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip osd; %1 is a filename with path"
-#| msgid "Screenshot: %1"
+#, kde-format
 msgctxt "@info:tooltip osd; is a filename with path"
 msgid "Screenshot: %1"
 msgstr "Ekrānattēls: %1"
@@ -846,8 +809,8 @@ msgid ""
 "No video track detected, most likely the video track can't be decoded/played "
 "due to missing codecs"
 msgstr ""
-"Nav atrasts video celiņš. Iespējams, video celiņu neizdodas atkodēt/atskaņot "
-"trūkstoša kodeka dēļ."
+"Nav atrasts video celiņš. Visticamāk, video celiņu nevar atkodēt/atskaņot "
+"trūkstošu kodeku dēļ"
 
 #: src/mpv/mpvitem.cpp:712
 #, kde-format
@@ -856,9 +819,7 @@ msgid "Skipped chapter: %1"
 msgstr "Izlaista nodaļa: %1"
 
 #: src/mpv/mpvitem.cpp:827
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip; %1 is an ID, %2 is a language code (e.g. eng)"
-#| msgid "Audio: %1 %2"
+#, kde-format
 msgctxt ""
 "@info:tooltip; %1 is the track number, %2 is a string in the form: `track."
 "title track.language track.codec`"
@@ -866,17 +827,13 @@ msgid "Audio: %1 %2"
 msgstr "Audio: %1 %2"
 
 #: src/mpv/mpvitem.cpp:838
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Subtitle: None"
+#, kde-format
 msgctxt "@info:tooltip; osd message when no sub is selected"
 msgid "Subtitle: none"
 msgstr "Subtitri: nav"
 
 #: src/mpv/mpvitem.cpp:844 src/mpv/mpvitem.cpp:861
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip; %1 is an ID, %2 is a language code (e.g. eng)"
-#| msgid "Subtitle: %1 %2"
+#, kde-format
 msgctxt ""
 "@info:tooltip; %1 is the track number, %2 is a string in the form: `track."
 "title track.language track.codec`"
@@ -884,27 +841,25 @@ msgid "Subtitle: %1 %2"
 msgstr "Subtitri: %1 %2"
 
 #: src/mpv/mpvitem.cpp:855
-#, fuzzy, kde-format
-#| msgctxt "@title:menu"
-#| msgid "Secondary Subtitle"
+#, kde-format
 msgctxt "@info:tooltip; osd message when no sub is selected"
 msgid "Secondary subtitle: none"
-msgstr "Sekundārie subtitri"
+msgstr "Sekundārie subtitri: nav"
 
 #: src/Playlist/Playlist.qml:99 src/Playlist/Playlist.qml:509
 msgctxt "@placeholder"
 msgid "playlist name"
-msgstr "repertuāra nosaukums"
+msgstr "atskaņošanas saraksta nosaukums"
 
 #: src/Playlist/Playlist.qml:100
 msgctxt "@action:button"
 msgid "Clone"
-msgstr ""
+msgstr "Klonēt"
 
 #: src/Playlist/Playlist.qml:137
 msgctxt "@action:button"
 msgid "Add new playlist"
-msgstr "Pievienot jaunu repertuāru"
+msgstr "Pievienot jaunu atskaņošanas sarakstu"
 
 #: src/Playlist/Playlist.qml:150
 msgctxt "@action:button"
@@ -917,9 +872,6 @@ msgid "Add…"
 msgstr "Pievienot…"
 
 #: src/Playlist/Playlist.qml:188
-#, fuzzy
-#| msgctxt "@label:button folder"
-#| msgid "Folder"
 msgctxt "@action:button"
 msgid "Folder"
 msgstr "Mape"
@@ -937,7 +889,7 @@ msgstr "URL"
 #: src/Playlist/Playlist.qml:214
 msgctxt "@action:button"
 msgid "Playlist"
-msgstr "Repertuārs"
+msgstr "Atskaņošanas saraksts"
 
 #: src/Playlist/Playlist.qml:223
 msgctxt "@action:button"
@@ -977,7 +929,7 @@ msgstr "Ilgums"
 #: src/Playlist/Playlist.qml:310
 msgctxt "@action:button"
 msgid "Modified Date"
-msgstr "Modificēšanas datums"
+msgstr "Mainīšanas datums"
 
 #: src/Playlist/Playlist.qml:320
 msgctxt "@action:button"
@@ -1002,7 +954,7 @@ msgstr "Bitātrums"
 #: src/Playlist/Playlist.qml:365
 msgctxt "@action:button"
 msgid "Manual"
-msgstr ""
+msgstr "Manuāli"
 
 #: src/Playlist/Playlist.qml:376
 msgctxt "@action:button"
@@ -1017,7 +969,7 @@ msgstr "Atskaņošana"
 #: src/Playlist/Playlist.qml:393
 msgctxt "@action:button"
 msgid "Repeat playlist"
-msgstr "Atkārtot repertuāru"
+msgstr "Atkārtot atskaņošanas sarakstu"
 
 #: src/Playlist/Playlist.qml:404
 msgctxt "@action:button"
@@ -1052,7 +1004,7 @@ msgstr "Saglabāt kā"
 #: src/Playlist/Playlist.qml:465
 msgctxt "@action:inmenu"
 msgid "Update all metadata"
-msgstr ""
+msgstr "Atjaunināt visus metadatus"
 
 #: src/Playlist/Playlist.qml:473
 msgctxt "@info:tooltip"
@@ -1062,6 +1014,10 @@ msgid ""
 "Update metadata in the database with metadata inside the file.\n"
 "Metadata is stored in the database for faster retrieval."
 msgstr ""
+"Atjaunināt visu atskaņošanas saraksta datņu metadatus\n"
+"\n"
+"Atjaunināt datubāzē esošos metadatus ar datnē esošajiem metadatiem.\n"
+"Metadati tiek glabāti datubāzē ātrākai izgūšanai."
 
 #: src/Playlist/Playlist.qml:489 src/Playlist/Playlist.qml:510
 msgctxt "@action:button"
@@ -1074,8 +1030,8 @@ msgid ""
 "Neither <a href=\"https://github.com/yt-dlp/yt-dlp\">yt-dlp</a> nor <a href="
 "\"https://github.com/ytdl-org/youtube-dl\">youtube-dl</a> was found."
 msgstr ""
-"Nedz „<a href=\"https://github.com/yt-dlp/yt-dlp\">yt-dlp</a>“, nedz arī „<a "
-"href=\"https://github.com/ytdl-org/youtube-dl\">youtube-dl</a>“ nav atrasts."
+"Netika atrasts ne <a href=\"https://github.com/yt-dlp/yt-dlp\">yt-dlp</a>, "
+"ne <a href=\"https://github.com/ytdl-org/youtube-dl\">youtube-dl</a>."
 
 #: src/Playlist/Playlist.qml:611 src/Settings/VideoPage.qml:74
 msgctxt "@title:window"
@@ -1085,12 +1041,12 @@ msgstr "Atlasiet datni"
 #: src/Playlist/PlaylistAdvancedSortWindow.qml:52
 msgctxt "@title:configure sort window"
 msgid "Advanced Sort and Group By"
-msgstr "Paplašināta kārtošana un grupēšana"
+msgstr "Papildu kārtošana un grupēšana"
 
 #: src/Playlist/PlaylistAdvancedSortWindow.qml:67
 msgctxt "@label which playlist is affected, %1 is the playlist name"
 msgid "Playlist: %1"
-msgstr "Repertuārs: %1"
+msgstr "Atskaņošanas saraksts: %1"
 
 #: src/Playlist/PlaylistAdvancedSortWindow.qml:72
 msgctxt "@label sort"
@@ -1124,9 +1080,9 @@ msgid ""
 "sorted by the included group properties in the same order, then the sections "
 "might not be unique."
 msgstr ""
-"Repertuāra skatā rādīt/slēpt sadaļu etiķetes. <br>Ja repertuārs netiek "
-"kārtots pēc iekļautajām grupu tādā pašā kārtībā, tad sadaļas var nebūt "
-"unikālas."
+"Rādīt/slēpt sadaļu etiķetes atskaņošanas saraksta skatā. <br>Ja atskaņošanas "
+"saraksts nav kārtots pēc iekļautajām grupēšanas īpašībām tādā pašā secībā, "
+"sadaļas var nebūt unikālas."
 
 #: src/Playlist/PlaylistAdvancedSortWindow.qml:356
 msgctxt "@action:inmenu add new line button"
@@ -1136,15 +1092,12 @@ msgstr "Pievienot jaunu rindu"
 #: src/Playlist/PlaylistAdvancedSortWindow.qml:405
 msgctxt "@action:inmenu"
 msgid "Filter"
-msgstr "FIltrēt"
+msgstr "Filtrēt"
 
 #: src/Playlist/PlaylistAdvancedSortWindow.qml:424
-#, fuzzy
-#| msgctxt "@action:inmenu"
-#| msgid "Filter"
 msgctxt "@title:menu"
 msgid "Filter"
-msgstr "FIltrēt"
+msgstr "Filtrs"
 
 #: src/Playlist/PlaylistAdvancedSortWindow.qml:431
 msgctxt "@action:inmenu all"
@@ -1174,8 +1127,7 @@ msgstr "Īpašība ir paslēpta, ja tā ir tukša vai nav unikāla."
 #: src/Playlist/PlaylistAdvancedSortWindow.qml:639
 msgctxt "@info:tooltip hide blank"
 msgid "Property is shown, if empty a placeholder will be shown."
-msgstr ""
-"Īpašība tiek rādīta, ja tā ir tukša, tās vietā tiks parādīts vietturis."
+msgstr "Īpašība tiek rādīta; ja tā ir tukša, tiks parādīts vietturis."
 
 #: src/Playlist/PlaylistAdvancedSortWindow.qml:644
 msgctxt "@info:tooltip group order"
@@ -1208,12 +1160,9 @@ msgid "Open in Thumbnail Generator"
 msgstr "Atvērt sīktēlu ģeneratorā"
 
 #: src/Playlist/PlaylistItemContextMenu.qml:64
-#, fuzzy
-#| msgctxt "@action:inmenu"
-#| msgid "Open in Browser"
 msgctxt "@action:inmenu %1 is 'MediaInfo' (app name)"
 msgid "Open in %1"
-msgstr "Atvērt pārlūkā"
+msgstr "Atvērt ar %1"
 
 #: src/Playlist/PlaylistItemContextMenu.qml:77
 msgctxt "@action:inmenu"
@@ -1233,7 +1182,7 @@ msgstr "Kopēt URL"
 #: src/Playlist/PlaylistItemContextMenu.qml:93
 msgctxt "@action:inmenu"
 msgid "Update metadata"
-msgstr ""
+msgstr "Atjaunināt metadatus"
 
 #: src/Playlist/PlaylistItemContextMenu.qml:101
 msgctxt "@info:tooltip"
@@ -1241,6 +1190,8 @@ msgid ""
 "Update metadata in the database with metadata inside the file.\n"
 "Metadata is stored in the database for faster retrieval."
 msgstr ""
+"Atjaunināt datubāzē esošos metadatus ar datnē esošajiem metadatiem.\n"
+"Metadati tiek glabāti datubāzē ātrākai izgūšanai."
 
 #: src/Playlist/PlaylistItemContextMenu.qml:115
 #: src/Playlist/PlaylistView.qml:78
@@ -1252,7 +1203,7 @@ msgstr "Atlasīt visu"
 #: src/Playlist/PlaylistView.qml:83
 msgctxt "@action:inmenu"
 msgid "Deselect All"
-msgstr "Noņemt atlasi visam"
+msgstr "Noņemt visu atlasi"
 
 #: src/Playlist/PlaylistItemContextMenu.qml:125
 #: src/Playlist/PlaylistView.qml:88
@@ -1263,12 +1214,12 @@ msgstr "Invertēt atlasi"
 #: src/Playlist/PlaylistItemContextMenu.qml:132
 msgctxt "@action:inmenu"
 msgid "Remove from Playlist"
-msgstr "Noņemt no repertuāra"
+msgstr "Noņemt no atskaņošanas saraksta"
 
 #: src/Playlist/PlaylistItemContextMenu.qml:139
 msgctxt "@action:inmenu"
 msgid "Remove Selected from Playlist"
-msgstr "Noņemt atlasīto no repertuāra"
+msgstr "Noņemt atlasītos no atskaņošanas saraksta"
 
 #: src/Playlist/PlaylistItemContextMenu.qml:146
 #: src/Playlist/PlaylistTabDelegate.qml:303
@@ -1296,7 +1247,7 @@ msgstr "Pārvietot atlasītās datnes uz atkritni"
 #, kde-format
 msgctxt "@info:tooltip; %1 playlist with same name"
 msgid "Playlists with same name is not allowed: %1"
-msgstr "Nav atļauti repertuāri ar vienādiem nosaukumiem: %1"
+msgstr "Atskaņošanas sarakstiem nedrīkst būt vienādi nosaukumi: %1"
 
 #: src/Playlist/playlistsortproxymodel.cpp:33
 #, kde-format
@@ -1404,7 +1355,7 @@ msgstr "Albuma izpildītājs"
 #, kde-format
 msgctxt "@label:button composer"
 msgid "Composer"
-msgstr "Mūzikas autors"
+msgstr "Komponists"
 
 #: src/Playlist/playlistsortproxymodel.cpp:152
 #, kde-format
@@ -1446,7 +1397,7 @@ msgstr "Izšķirtspēja"
 #, kde-format
 msgctxt "@label:button manual sorting"
 msgid "Manual"
-msgstr ""
+msgstr "Manuāli"
 
 #: src/Playlist/playlistsortproxymodel.cpp:346
 #, kde-format
@@ -1482,7 +1433,7 @@ msgstr "Bez albuma izpildītāja"
 #, kde-format
 msgctxt "@title:group"
 msgid "No Composer"
-msgstr "Bez mūzika autora"
+msgstr "Bez komponista"
 
 #: src/Playlist/playlistsortproxymodel.cpp:560
 #, kde-format
@@ -1506,13 +1457,13 @@ msgstr "Nav video"
 #, kde-format
 msgctxt "@title:group"
 msgid "No Audio Codec"
-msgstr "Nav audio kodeks"
+msgstr "Bez audio kodeka"
 
 #: src/Playlist/playlistsortproxymodel.cpp:564
 #, kde-format
 msgctxt "@title:group"
 msgid "No Video Codec"
-msgstr "Nav video kodeks"
+msgstr "Bez video kodeka"
 
 #: src/Playlist/playlistsortproxymodel.cpp:587
 #, kde-format
@@ -1558,12 +1509,12 @@ msgstr "Noklusējums"
 #: src/Playlist/PlaylistTabDelegate.qml:210
 msgctxt "@info:tooltip"
 msgid "Click and hold"
-msgstr ""
+msgstr "Noklikšķiniet un turiet"
 
 #: src/Playlist/PlaylistTabDelegate.qml:309
 msgctxt "@action:inmenu"
 msgid "Clone"
-msgstr ""
+msgstr "Klonēt"
 
 #: src/Playlist/PlaylistTabDelegate.qml:315
 msgctxt "@action:inmenu"
@@ -1590,7 +1541,7 @@ msgstr "Cikla sākums: %1"
 #: src/qml/Actions.qml:335
 msgctxt "@info:tooltip, use en dash for the range"
 msgid "Loop: %1–%2"
-msgstr "Cikls: %1 — %2"
+msgstr "Cikls: %1–%2"
 
 #: src/qml/Actions.qml:343
 msgctxt "@info:tooltip"
@@ -1640,12 +1591,12 @@ msgstr "Kontrasts: 0"
 #: src/qml/Actions.qml:516 src/qml/Actions.qml:523
 msgctxt "@info:tooltip"
 msgid "Brightness: %1"
-msgstr "Gaišums: %1"
+msgstr "Spilgtums: %1"
 
 #: src/qml/Actions.qml:529
 msgctxt "@info:tooltip"
 msgid "Brightness: 0"
-msgstr "Gaišums: 0"
+msgstr "Spilgtums: 0"
 
 #: src/qml/Actions.qml:536 src/qml/Actions.qml:543
 msgctxt "@info:tooltip"
@@ -1705,7 +1656,7 @@ msgstr "Atlasīt krāsu"
 #: src/qml/Haruna/Components/ColorPickerButton.qml:55
 msgctxt "@title:window"
 msgid "Select Color"
-msgstr "Krāsu atlasīšana"
+msgstr "Atlasīt krāsu"
 
 #: src/qml/Haruna/Components/HamburgerMenu.qml:68 src/qml/Menus/FileMenu.qml:33
 #: src/qml/Menus/Global/GlobalFileMenu.qml:48
@@ -1733,9 +1684,6 @@ msgid "Audio Track"
 msgstr "Audio celiņš"
 
 #: src/qml/Haruna/Components/HamburgerMenu.qml:135
-#, fuzzy
-#| msgctxt "@action:inmenu"
-#| msgid "&More"
 msgctxt "@title:menu"
 msgid "&More"
 msgstr "&Vairāk"
@@ -1757,9 +1705,10 @@ msgid ""
 "enabled, all folders containing that name will be searched.\n"
 "Relative folders are relative to the playing file's folder."
 msgstr ""
-"Kad relatīvas mapes nosaukums sākas ar * (zvaigznīti) un ir ieslēgta "
-"rekursīva meklēšana, tiks meklēts visās mapēs, kas satur šo vārdu.\n"
-"Relatīvās mapes atrodas relatīvi atskaņotās datnes mapei."
+"Ja relatīvās mapes nosaukums sākas ar * (zvaigznīti) un ir ieslēgta "
+"rekursīvā meklēšana, tiks pārmeklētas visas mapes, kuru nosaukumā ir šis "
+"vārds.\n"
+"Relatīvās mapes ir relatīvas pret atskaņotās datnes mapi."
 
 #: src/qml/Haruna/Components/SubtitlesFolders.qml:118
 msgctxt "@action:button"
@@ -1802,8 +1751,8 @@ msgid ""
 "setting.\n"
 "Only relative folders are searched."
 msgstr ""
-"Subtitrus meklē rekursīvi mapē, kas ir norādīta „%1“ iestatījumā\n"
-"Meklē tikai relatīvās mapēs."
+"Subtitri tiek meklēti rekursīvi mapēs, kas norādītas iestatījumā „%1“.\n"
+"Meklē tikai relatīvajās mapēs."
 
 #: src/qml/Header.qml:77
 msgctxt "@action:intoolbar"
@@ -1884,7 +1833,7 @@ msgstr "&Atskaņošana"
 #: src/qml/Menus/PlaybackMenu.qml:35
 msgctxt "@title:menu"
 msgid "Seek"
-msgstr "Iet"
+msgstr "Pārvietoties"
 
 #: src/qml/Menus/Global/GlobalSettingsMenu.qml:15
 #: src/qml/Menus/SettingsMenu.qml:15
@@ -1896,13 +1845,13 @@ msgstr "&Iestatījumi"
 #: src/qml/Menus/SettingsMenu.qml:19
 msgctxt "@action:inmenu"
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: src/qml/Menus/Global/GlobalSettingsMenu.qml:24
 #: src/qml/Menus/SettingsMenu.qml:23
 msgctxt "@action:inmenu"
 msgid "Osd"
-msgstr ""
+msgstr "OSD"
 
 #: src/qml/Menus/Global/GlobalSettingsMenu.qml:30
 #: src/qml/Menus/SettingsMenu.qml:27
@@ -1932,7 +1881,7 @@ msgstr "Subtitri"
 #: src/qml/Menus/SettingsMenu.qml:43
 msgctxt "@action:inmenu"
 msgid "Playlist"
-msgstr "Repertuārs"
+msgstr "Atskaņošanas saraksts"
 
 #: src/qml/Menus/Global/GlobalSettingsMenu.qml:60
 #: src/qml/Menus/SettingsMenu.qml:47
@@ -1956,13 +1905,13 @@ msgstr "Pielāgotas komandas"
 #: src/qml/Menus/SettingsMenu.qml:59
 msgctxt "@action:inmenu"
 msgid "Database"
-msgstr ""
+msgstr "Datubāze"
 
 #: src/qml/Menus/Global/GlobalSettingsMenu.qml:85
 #: src/qml/Menus/SettingsMenu.qml:63
 msgctxt "@action:inmenu"
 msgid "Debug"
-msgstr "Atkļūdot"
+msgstr "Atkļūdošana"
 
 #: src/qml/Menus/Global/GlobalSubtitlesMenu.qml:22
 #: src/qml/Menus/SubtitlesMenu.qml:20
@@ -2013,7 +1962,7 @@ msgstr "Atskaņošanas ātrums"
 #: src/qml/MpvVideo.qml:244
 msgctxt "@info:drag&drop append items"
 msgid "Add to Playlist"
-msgstr "Pievienot repertuāram"
+msgstr "Pievienot atskaņošanas sarakstam"
 
 #: src/qml/MpvVideo.qml:293
 msgctxt "@info:drag&drop play now"
@@ -2028,7 +1977,7 @@ msgstr "Ielādē…"
 #: src/Settings/AudioPage.qml:26 src/Settings/SubtitlesPage.qml:123
 msgctxt "@label:textbox"
 msgid "Preferred language"
-msgstr "Priekšroka valodai"
+msgstr "Vēlamā valoda"
 
 #: src/Settings/AudioPage.qml:53 src/Settings/AudioPage.qml:80
 #: src/Settings/SubtitlesPage.qml:152 src/Settings/SubtitlesPage.qml:180
@@ -2037,14 +1986,13 @@ msgid ""
 "Track selection priority:<br>- preferred track id<br>- track matching the "
 "preferred language<br>- default track<br>- no track"
 msgstr ""
+"Celiņa izvēles prioritāte:<br>- vēlamā celiņa ID<br>- celiņš, kas atbilst "
+"vēlamajai valodai<br>- noklusējuma celiņš<br>- bez celiņa"
 
 #: src/Settings/AudioPage.qml:62
-#, fuzzy
-#| msgctxt "@label:spinbox"
-#| msgid "Preferred track"
 msgctxt "@label:spinbox"
 msgid "Preferred track id"
-msgstr "Priekšroka celiņam"
+msgstr "Vēlamā celiņa ID"
 
 #: src/Settings/AudioPage.qml:90
 msgctxt "@label:spinbox"
@@ -2123,12 +2071,11 @@ msgid ""
 "replaygain setting is enabled and the file has no replaygain metadata<br>If "
 "this is in effect, other replaygain settings are ignored."
 msgstr ""
-"Pastiprinājums decibelos, ko izmantot, ja datnei nav atskaņošanas "
-"normalizēšanas („ReplayGain“) birku.<br><br>Šis iestatījums tiek izmantots "
-"tikai tad, kad:<br>— skaļuma normalizēšana ir izslēgta<br>— skaļuma "
-"normalizēšana ir ieslēgta, bet datnei nav skaļuma normalizēšanas "
-"metadatu<br>Kad šis iestatījums ir spēkā, visi pārēji skaļuma normalizēšanas "
-"iestatījumi tiek ignorēti."
+"Pastiprinājums decibelos, ko lietot, ja datnei nav skaļuma normalizēšanas "
+"(„ReplayGain“) birku.<br><br>Šis iestatījums darbojas tikai tad, ja:<br>- "
+"skaļuma normalizēšana ir izslēgta<br>- skaļuma normalizēšana ir ieslēgta, "
+"bet datnei nav skaļuma normalizēšanas metadatu<br>Ja tas darbojas, pārējie "
+"skaļuma normalizēšanas iestatījumi tiek ignorēti."
 
 #: src/Settings/CustomCommandsPage.qml:48
 msgctxt "@label:textbox"
@@ -2146,8 +2093,8 @@ msgid ""
 "Checked: property will be set at startup\n"
 "Unchecked: property will not be set at startup"
 msgstr ""
-"Atzīmēts: īpašība būs iestatīta ieslēdzoties\n"
-"Nav atzīmēts: īpašība nebūs iestatīta ieslēdzoties"
+"Atzīmēts: īpašība tiks iestatīta palaišanas laikā\n"
+"Nav atzīmēts: īpašība netiks iestatīta palaišanas laikā"
 
 #: src/Settings/CustomCommandsPage.qml:184
 msgctxt "@action:intoolbar"
@@ -2155,55 +2102,40 @@ msgid "&Add"
 msgstr "&Pievienot"
 
 #: src/Settings/DatabasePage.qml:25
-#, fuzzy
-#| msgctxt "@label:spinbox"
-#| msgid "Maximum recent files"
 msgctxt "@label"
 msgid "Clear recent files"
-msgstr "Maksimālais neseno datņu skaits"
+msgstr "Notīrīt nesenās datnes"
 
 #: src/Settings/DatabasePage.qml:32 src/Settings/DatabasePage.qml:48
 #: src/Settings/DatabasePage.qml:64
-#, fuzzy
-#| msgctxt "@action:button"
-#| msgid "Clear"
 msgctxt "@action:button:"
 msgid "Clear"
 msgstr "Notīrīt"
 
 #: src/Settings/DatabasePage.qml:36
-#, fuzzy
-#| msgctxt "@info:tooltip"
-#| msgid "Deletes recent files from the database"
 msgctxt "@info:tooltip"
 msgid "Deletes all recent files saved in the database"
-msgstr "Dzēš datubāzē saglabātās nesenās datnes"
+msgstr "Dzēš visas datubāzē saglabātās nesenās datnes"
 
 #: src/Settings/DatabasePage.qml:41
 msgctxt "@label"
 msgid "Clear metadata"
-msgstr ""
+msgstr "Notīrīt metadatus"
 
 #: src/Settings/DatabasePage.qml:52
-#, fuzzy
-#| msgctxt "@info:tooltip"
-#| msgid "Deletes recent files from the database"
 msgctxt "@info:tooltip"
 msgid "Deletes all metadata saved in the database"
-msgstr "Dzēš datubāzē saglabātās nesenās datnes"
+msgstr "Dzēš visus datubāzē saglabātos metadatus"
 
 #: src/Settings/DatabasePage.qml:57
-#, fuzzy
-#| msgctxt "@option:check"
-#| msgid "Restore playback position"
 msgctxt "@label"
 msgid "Clear playback positions"
-msgstr "Atjaunot atskaņošanas pozīciju"
+msgstr "Notīrīt atskaņošanas pozīcijas"
 
 #: src/Settings/DatabasePage.qml:68
 msgctxt "@info:tooltip"
 msgid "Deletes all playback positions saved in the database"
-msgstr ""
+msgstr "Dzēš visas datubāzē saglabātās atskaņošanas pozīcijas"
 
 #: src/Settings/DebugPage.qml:26
 msgctxt "@label:textbox"
@@ -2223,7 +2155,7 @@ msgstr "Saīšņu konfigurācijas datne"
 #: src/Settings/DebugPage.qml:62
 msgctxt "@label:textbox"
 msgid "Playlists config file"
-msgstr "Repertuāru konfigurēšanas datne"
+msgstr "Atskaņošanas sarakstu konfigurācijas datne"
 
 #: src/Settings/DebugPage.qml:74
 msgctxt "@info:usagetip"
@@ -2297,9 +2229,9 @@ msgid ""
 "<br>Use ${property_name} to display the value of a property <strong>Volume: "
 "${volume}</strong>"
 msgstr ""
-"OSD ziņojums, ko programma parādīs, ievadot pielāgotu komandu.<br>Rakstiet "
-"${property_name}, lai parādītu īpašības vērtību <strong>Skaļums: ${volume}</"
-"strong>"
+"OSD ziņojums, ko parādīt, kad tiek izsaukta darbības tipa pielāgotā komanda."
+"<br>Izmantojiet ${property_name}, lai parādītu īpašības vērtību "
+"<strong>Skaļums: ${volume}</strong>"
 
 #: src/Settings/EditCustomCommand.qml:104
 msgctxt "@label"
@@ -2322,12 +2254,12 @@ msgstr ""
 #: src/Settings/EditCustomCommand.qml:135
 msgctxt "@option:radio"
 msgid "Run at startup"
-msgstr "Palaist ieslēdzot"
+msgstr "Palaist startēšanas laikā"
 
 #: src/Settings/EditCustomCommand.qml:136
 msgctxt "@info:tooltip"
 msgid "The command will be run at application startup."
-msgstr "Komandu programma palaidīs pēc tās ieslēgšanas."
+msgstr "Komanda tiks palaista lietotnes startēšanas laikā."
 
 #: src/Settings/EditCustomCommand.qml:148
 msgctxt "@action:intoolbar"
@@ -2357,10 +2289,10 @@ msgid ""
 "url actions and from external apps (command line, file manager, drag and "
 "drop etc.)."
 msgstr ""
-"Parādāmais neseno datņu skaits. Rakstiet 0 (nulle), lai izslēgtu.<br>Tiek "
-"saglabāta katra atvērtā datne.<br>Ierakst treknrakstā ir datnes, kas "
-"atvērtas caur datnes/URL atvēršanas darbībām un no ārējām programmām "
-"(komandrindas, datņu pārvaldnieka, vilkšanas un nomešanas u.c.)."
+"Parādāmais neseno datņu skaits. Ievadiet 0 (nulli), lai izslēgtu.<br>Tiek "
+"saglabāta katra atvērtā datne.<br>Ieraksti treknrakstā ir datnes, kas "
+"atvērtas ar datnes/URL atvēršanas darbībām un no ārējām lietotnēm "
+"(komandrindas, datņu pārvaldnieka, vilkšanas un nomešanas utt.)."
 
 #: src/Settings/GeneralPage.qml:58
 msgctxt "@option:check"
@@ -2379,12 +2311,12 @@ msgstr ""
 #: src/Settings/GeneralPage.qml:78
 msgctxt "@option:check"
 msgid "Add file to playlist"
-msgstr "Pievienot datni repertuāram"
+msgstr "Pievienot datni atskaņošanas sarakstam"
 
 #: src/Settings/GeneralPage.qml:88
 msgctxt "@info:tooltip"
 msgid "File will be added to the end of the playlist."
-msgstr "Datne tiks pievienota repertuāra beigām."
+msgstr "Datne tiks pievienota atskaņošanas saraksta beigās."
 
 #: src/Settings/GeneralPage.qml:97
 msgctxt "@option:check"
@@ -2414,17 +2346,17 @@ msgstr "Peldošs"
 #: src/Settings/GeneralPage.qml:146
 msgctxt "@label:listbox"
 msgid "Show floating footer on"
-msgstr "Rādīt peldošu kājeni pēc"
+msgstr "Rādīt peldošo kājeni, kad notiek"
 
 #: src/Settings/GeneralPage.qml:161
 msgctxt "@item:listbox how to trigger the floating footer"
 msgid "Every mouse movement"
-msgstr "Katras peles kustības"
+msgstr "Jebkura peles kustība"
 
 #: src/Settings/GeneralPage.qml:167
 msgctxt "@item:listbox how to trigger the floating footer"
 msgid "Bottom mouse movement"
-msgstr "Peles kustības apakšējā daļā"
+msgstr "Peles kustība apakšā"
 
 #: src/Settings/GeneralPage.qml:182
 msgctxt "@info:tooltip"
@@ -2433,15 +2365,14 @@ msgid ""
 "every mouse movement over the video area<br><strong>Bottom mouse movement</"
 "strong> — mouse movement on the bottom of the video area"
 msgstr ""
-"Kādas darbības parāda kājeni.<br><strong>Katras peles kustības</strong> — "
-"pēc katras peles kustības virs video atskaņošanas laukam<br><strong>Peles "
-"kustības apakšā</strong> — pēc peles pakustināšanas video atskaņošanas "
-"apgabala apakšējā daļā"
+"Kura darbība parāda kājeni.<br><strong>Jebkura peles kustība</strong> — "
+"jebkura peles kustība virs video apgabala<br><strong>Peles kustība apakšā</"
+"strong> — peles kustība video apgabala apakšējā daļā"
 
 #: src/Settings/GeneralPage.qml:190
 msgctxt "@label:spinbox"
 msgid "Preview thumbnail"
-msgstr "Priekšskatīt sīktēlu"
+msgstr "Priekšskatījuma sīktēls"
 
 #: src/Settings/GeneralPage.qml:195
 msgctxt "@option:check"
@@ -2452,8 +2383,7 @@ msgstr "Rādīt priekšskatījuma sīktēlu"
 msgctxt "@info:tooltip"
 msgid "Shows a preview while hovering the seek/progress bar."
 msgstr ""
-"Rāda priekšskatījumu, pārliekot pāri peli progresa joslai vai tajā "
-"pārvietojoties."
+"Rāda priekšskatījumu, turot peles rādītāju virs pārtīšanas/progresa joslas."
 
 #: src/Settings/GeneralPage.qml:211
 msgctxt "@option:check"
@@ -2491,8 +2421,8 @@ msgid ""
 "The window is resized according to the video resolution.<br>The maximum size "
 "is not constrained, this is left to the operating system."
 msgstr ""
-"Loga izmērs ir mainīts atbilstoši video izšķirtspējai.<br>Maksimālais izmērs "
-"nav ierobežots — šo iestatījumu pārvalda operētājsistēma."
+"Loga izmērs tiek mainīts atbilstoši video izšķirtspējai.<br>Maksimālais "
+"izmērs nav ierobežots — to nosaka operētājsistēma."
 
 #: src/Settings/GeneralPage.qml:275
 msgctxt "@option:check"
@@ -2505,9 +2435,9 @@ msgid ""
 "Enter fullscreen mode when the application starts.<br>This takes precedence "
 "over Resize to fit video, and Remember window size and position settings."
 msgstr ""
-"Programmu ieslēgt pilnekrāna režīmā.<br>Šim iestatījumam ir priekšroka pār "
-"iestatījumiem „Mainīt izmēru, lai ietilpinātu video“ un „Atcerēties loga "
-"izmēru un novietojumu“."
+"Palaižot lietotni, ieslēgt pilnekrāna režīmu.<br>Šim iestatījumam ir "
+"priekšroka pār iestatījumiem „Mainīt izmēru, lai ietilpinātu video“ un "
+"„Atcerēties loga izmēru un novietojumu“."
 
 #: src/Settings/GeneralPage.qml:295
 msgctxt "@option:check"
@@ -2528,9 +2458,9 @@ msgid ""
 "Changes to the window’s size and position are saved and used for newly "
 "opened windows.<br><br>%1The “Resize to fit video” setting takes precedence."
 msgstr ""
-"Loga izmēra un novietojuma vērtības izmaiņas tiek saglabātas izmantošanai no "
-"jauna atvērtajos logos.<br><br>%1Priekšroka ir iestatījumam „Mainīt loga "
-"izmēru, lai ietilpinātu video“."
+"Loga izmēra un novietojuma izmaiņas tiek saglabātas un izmantotas no jauna "
+"atvērtiem logiem.<br><br>%1Priekšroka ir iestatījumam „Mainīt izmēru, lai "
+"ietilpinātu video“."
 
 #: src/Settings/GeneralPage.qml:322
 msgctxt "@option:check"
@@ -2545,7 +2475,7 @@ msgstr "Rādīt rīkjoslu"
 #: src/Settings/GeneralPage.qml:345
 msgctxt "@option:check"
 msgid "Show explanatory tooltips"
-msgstr ""
+msgstr "Rādīt skaidrojošas paskaidres"
 
 #: src/Settings/GeneralPage.qml:354
 msgctxt "@info:tooltip"
@@ -2555,6 +2485,10 @@ msgid ""
 "seekbar tooltip showing the time at the mouse position, tooltips for "
 "truncated text)."
 msgstr ""
+"Ietekmē tikai paskaidres, kas skaidro, kā kaut kas darbojas vai ko tas dara."
+"<br><br>Paskaidres, kas rāda papildu informāciju, netiks izslēgtas "
+"(piemēram, pārtīšanas joslas paskaidre, kas rāda laiku peles rādītāja "
+"pozīcijā, vai paskaidres saīsinātam tekstam)."
 
 #: src/Settings/GeneralPage.qml:364
 msgctxt "@option:check"
@@ -2564,7 +2498,7 @@ msgstr "Rādīt nodaļu marķierus"
 #: src/Settings/GeneralPage.qml:375
 msgctxt "@option:check"
 msgid "Show progress on taskbar icon"
-msgstr ""
+msgstr "Rādīt progresu uzdevumjoslas ikonā"
 
 #: src/Settings/GeneralPage.qml:384
 msgctxt "@label:listbox"
@@ -2584,7 +2518,7 @@ msgstr "Noklusējums"
 #: src/Settings/MousePage.qml:51
 msgctxt "@label represents a mouse double click, for example `Right x2`"
 msgid "x2"
-msgstr ""
+msgstr "x2"
 
 #: src/Settings/MousePage.qml:93
 msgctxt "@label:action change action associated with mouse event"
@@ -2680,7 +2614,7 @@ msgstr "Meta"
 msgctxt ""
 "@label:check whether mouse button action should trigger on double click"
 msgid "Trigger on double click"
-msgstr "Ieslēgt ar dubultklikšķi"
+msgstr "Izsaukt ar dubultklikšķi"
 
 #: src/Settings/MousePage.qml:309
 msgctxt "@label"
@@ -2715,12 +2649,12 @@ msgstr "OSD fonta izmērs"
 #: src/Settings/OsdPage.qml:43
 msgctxt "@title"
 msgid "Choose when to show osd"
-msgstr ""
+msgstr "Izvēlieties, kad rādīt OSD"
 
 #: src/Settings/PlaybackPage.qml:27
 msgctxt "@label:spinbox"
 msgid "Seek small step"
-msgstr "Iet maziem soļiem"
+msgstr "Pārtīšanas mazais solis"
 
 #: src/Settings/PlaybackPage.qml:47
 msgctxt "@info:tooltip seek small step setting"
@@ -2729,14 +2663,14 @@ msgid ""
 "href='https://mpv.io/manual/stable/#command-interface-seek-<target>-"
 "[<flags>]'>exact</a>"
 msgstr ""
-"Cik tālu iet progresa joslā, palaižot attiecīgo darbību. Iešanas režīms ir "
-"<a href='https://mpv.io/manual/stable/#command-interface-seek-<target>-"
+"Cik tālu pārtīt, izsaucot attiecīgo darbību. Pārtīšanas režīms ir <a "
+"href='https://mpv.io/manual/stable/#command-interface-seek-<target>-"
 "[<flags>]'>precīzs</a>"
 
 #: src/Settings/PlaybackPage.qml:54
 msgctxt "@label:spinbox"
 msgid "Seek medium step"
-msgstr "Iet vidējiem soļiem"
+msgstr "Pārtīšanas vidējais solis"
 
 #: src/Settings/PlaybackPage.qml:74
 msgctxt "@info:tooltip seek medium step setting"
@@ -2746,15 +2680,15 @@ msgid ""
 "[<flags>]'>exact</a>.<br>This is also used for mouse wheel seeking, when "
 "mouse is over the progress bar."
 msgstr ""
-"Cik tālu iet progresa joslā, palaižot attiecīgo darbību. Iešanas režīms ir "
-"<a href='https://mpv.io/manual/stable/#command-interface-seek-<target>-"
-"[<flags>]'>precīzs</a>.<br>Šis iestatījums tiek izmantotas arī, tad, ja "
-"iešanu veicat, kad virs progresa joslas ir peles kursors."
+"Cik tālu pārtīt, izsaucot attiecīgo darbību. Pārtīšanas režīms ir <a "
+"href='https://mpv.io/manual/stable/#command-interface-seek-<target>-"
+"[<flags>]'>precīzs</a>.<br>To izmanto arī pārtīšanai ar peles ritenīti, kad "
+"peles rādītājs ir virs progresa joslas."
 
 #: src/Settings/PlaybackPage.qml:82
 msgctxt "@label:spinbox"
 msgid "Seek big step"
-msgstr "Iet lieliem soļiem"
+msgstr "Pārtīšanas lielais solis"
 
 #: src/Settings/PlaybackPage.qml:101
 msgctxt "@info:tooltip seek big step setting"
@@ -2763,8 +2697,8 @@ msgid ""
 "href='https://mpv.io/manual/stable/#command-interface-seek-<target>-"
 "[<flags>]'>exact</a>"
 msgstr ""
-"Cik tālu iet progresa joslā, palaižot attiecīgo darbību. Iešanas režīms ir "
-"<a href='https://mpv.io/manual/stable/#command-interface-seek-<target>-"
+"Cik tālu pārtīt, izsaucot attiecīgo darbību. Pārtīšanas režīms ir <a "
+"href='https://mpv.io/manual/stable/#command-interface-seek-<target>-"
 "[<flags>]'>precīzs</a>"
 
 #: src/Settings/PlaybackPage.qml:107
@@ -2792,29 +2726,29 @@ msgid ""
 "another hardware decoder by creating a startup custom command <strong>set "
 "hwdec <i>decoder_name</i></strong>."
 msgstr ""
-"Precizēt aparatūras video dekodēšanas API, ko programmai izmantot, ja "
-"iespējams. Tas, vai dekodēšanu faktiski veic aparatūra ir atkarīgs no video "
-"kodeka. Ja aparatūras dekodēšana nav iespējama, „mpv“ izmantos "
-"programmatūras dekodēšanu. <br><br><ul><li><strong>auto</strong> mēģina "
-"automātiski ieslēgt aparatūras dekodēšanu, izmantojot pirmo pieejamo metodi."
-"</li><li><strong>auto-safe</strong> līdzīgi „auto“ iestatījumam, bet mēģina "
-"tikai baltajā sarakstā ievietotas metodes, kuras uzskata par „drošām“.</"
-"li><li><strong>vaapi</strong> darbojas tikai ar „Intel“ un AMD video "
-"procesoriem. Tāpat tam nepieciešama „opengl EGL“ aizmugursistēma.</"
+"Norādiet aparatūras video dekodēšanas API, ko izmantot, ja iespējams. Tas, "
+"vai dekodēšanu faktiski veic aparatūra, ir atkarīgs no video kodeka. Ja "
+"aparatūras dekodēšana nav iespējama, „mpv“ izmantos programmatūras "
+"dekodēšanu.<br><br><ul><li><strong>auto</strong> mēģina automātiski ieslēgt "
+"aparatūras dekodēšanu, izmantojot pirmo pieejamo metodi.</"
+"li><li><strong>auto-safe</strong> līdzīgi kā „auto“, bet atļauj tikai "
+"baltajā sarakstā iekļautas metodes, kuras uzskata par „drošām“.</"
+"li><li><strong>vaapi</strong> darbojas tikai ar „Intel“ un AMD grafiskajiem "
+"procesoriem. Tam nepieciešama arī „opengl EGL“ aizmugursistēma.</"
 "li><li><strong>nvdec</strong> jaunākā un ieteicamā metode aparatūras "
-"dekodēšanai, ja izmantojat „Nvidia“ video procesoru.</li><li><strong>cuda</"
-"strong> vecāka aparatūras kodēšanas sistēma, izmantojot „Nvidia“ video "
-"procesoru.</li><li><strong>videotoolbox</strong></li><li><strong>d3d11va</"
-"strong></li></ul><br><br>Vairāk par aparatūras dekodēšanu varat uzzināt te: "
-"<a href='https://mpv.io/manual/stable/#options-hwdec'>https://mpv.io/manual/"
-"stable/#options-hwdec</a><br><br>Citu aparatūras dekodēšanu varat norādīt, "
-"izveidojot pielāgotu palaišanas komandu <strong>set hwdec <i>decoder_name</"
+"dekodēšanai „Nvidia“ grafiskajos procesoros.</li><li><strong>cuda</strong> "
+"vecāka aparatūras dekodēšanas realizācija „Nvidia“ grafiskajos procesoros.</"
+"li><li><strong>videotoolbox</strong></li><li><strong>d3d11va</strong></li></"
+"ul><br><br>Vairāk par aparatūras dekodēšanu varat uzzināt šeit: <a "
+"href='https://mpv.io/manual/stable/#options-hwdec'>https://mpv.io/manual/"
+"stable/#options-hwdec</a><br><br>Citu aparatūras dekodētāju varat iestatīt, "
+"izveidojot startēšanas pielāgoto komandu <strong>set hwdec <i>decoder_name</"
 "i></strong>."
 
 #: src/Settings/PlaybackPage.qml:173
 msgctxt "@option:check"
 msgid "Open last played file on startup"
-msgstr "Palaižot programmu, atvērt pēdējo atskaņoto datni"
+msgstr "Startēšanas laikā atvērt pēdējo atskaņoto datni"
 
 #: src/Settings/PlaybackPage.qml:182
 msgctxt "@info:tooltip open last played file setting"
@@ -2822,7 +2756,8 @@ msgid ""
 "On startup it opens the file that was playing when the application was "
 "closed."
 msgstr ""
-"Palaižot programmu, atver datni, kuru atskaņojāt, kad programmu aizvērāt."
+"Startēšanas laikā atver datni, kas tika atskaņota, kad lietotne tika "
+"aizvērta."
 
 #: src/Settings/PlaybackPage.qml:194
 msgctxt "@option:check"
@@ -2835,7 +2770,7 @@ msgid ""
 "Pauses the player while the window is minimized, playback resumes when "
 "restored."
 msgstr ""
-"Atskaņošanu pauzē, kad logs ir minimizēts, atskaņošana atsākas pēc "
+"Pauzē atskaņotāju, kamēr logs ir minimizēts; atskaņošana atsākas pēc loga "
 "atjaunošanas."
 
 #: src/Settings/PlaybackPage.qml:215
@@ -2861,19 +2796,19 @@ msgid_plural ""
 "Position is saved every %1 seconds, except for the last 10 seconds of the "
 "video."
 msgstr[0] ""
-"Saglabā datnes atskaņošanas pozīciju, lai, vēlreiz atverot šo pašu datni, "
-"varētu turpināt skatīties no pēdējās atskaņošanas vietas.\n"
-"Pozīciju programma saglabā ik pēc %1 sekundes, izņemot videoklipa pēdējās 10 "
+"Atskaņošanas laikā saglabā pozīciju datnē; atkārtoti atverot to pašu datni, "
+"tiks pārtīts uz saglabāto pozīciju.\n"
+"Pozīcija tiek saglabāta ik pēc %1 sekundes, izņemot video pēdējās 10 "
 "sekundes."
 msgstr[1] ""
-"Saglabā datnes atskaņošanas pozīciju, lai, vēlreiz atverot šo pašu datni, "
-"varētu turpināt skatīties no pēdējās atskaņošanas vietas.\n"
-"Pozīciju programma saglabā ik pēc %1 sekundēm, izņemot videoklipa pēdējās 10 "
+"Atskaņošanas laikā saglabā pozīciju datnē; atkārtoti atverot to pašu datni, "
+"tiks pārtīts uz saglabāto pozīciju.\n"
+"Pozīcija tiek saglabāta ik pēc %1 sekundēm, izņemot video pēdējās 10 "
 "sekundes."
 msgstr[2] ""
-"Saglabā datnes atskaņošanas pozīciju, lai, vēlreiz atverot šo pašu datni, "
-"varētu turpināt skatīties no pēdējās atskaņošanas vietas.\n"
-"Pozīciju programma saglabā ik pēc %1 sekundēm, izņemot videoklipa pēdējās 10 "
+"Atskaņošanas laikā saglabā pozīciju datnē; atkārtoti atverot to pašu datni, "
+"tiks pārtīts uz saglabāto pozīciju.\n"
+"Pozīcija tiek saglabāta ik pēc %1 sekundēm, izņemot video pēdējās 10 "
 "sekundes."
 
 #: src/Settings/PlaybackPage.qml:251
@@ -2887,44 +2822,30 @@ msgid "The file will be playing after restoring the playback position"
 msgstr "Datni atskaņos pēc atskaņošanas pozīcijas atjaunošanas"
 
 #: src/Settings/PlaybackPage.qml:269
-#, fuzzy
-#| msgctxt "@title"
-#| msgid "Playback position"
 msgctxt "@label:spinbox when to save position"
 msgid "Save position"
-msgstr "Atskaņošanas pozīcija"
+msgstr "Saglabāt pozīciju"
 
 #: src/Settings/PlaybackPage.qml:290
-#, fuzzy
-#| msgctxt "@info"
-#| msgid "For any duration"
 msgctxt "@info when to save position"
 msgid "for any duration"
-msgstr "Jebkādam ilgumam"
+msgstr "jebkuram ilgumam"
 
 #: src/Settings/PlaybackPage.qml:293
-#, fuzzy
-#| msgctxt "@info"
-#| msgid "If duration is longer than %1 minute"
-#| msgid_plural "If duration is longer than %1 minutes"
 msgctxt "@info when to save position"
 msgid "if duration is longer than %1 minute"
 msgid_plural "if duration is longer than %1 minutes"
-msgstr[0] "Ja ilgums pārsniedz %1 minūti"
-msgstr[1] "Ja ilgums pārsniedz %1 minūtes"
-msgstr[2] "Ja ilgums pārsniedz %1 minūšu"
+msgstr[0] "ja ilgums pārsniedz %1 minūti"
+msgstr[1] "ja ilgums pārsniedz %1 minūtes"
+msgstr[2] "ja ilgums pārsniedz %1 minūšu"
 
 #: src/Settings/PlaybackPage.qml:320
-#, fuzzy
-#| msgctxt "@info:tooltip restore playback position > save interval"
-#| msgid "Save position every %1 second"
-#| msgid_plural "Save position every %1 seconds"
 msgctxt "@info:tooltip how often to save position"
 msgid "every %1 second"
 msgid_plural "every %1 seconds"
-msgstr[0] "Saglabāt pozīciju ik pēc %1 sekundes"
-msgstr[1] "Saglabāt pozīciju ik pēc %1 sekundēm"
-msgstr[2] "Saglabāt pozīciju ik pēc %1 sekundēm"
+msgstr[0] "ik pēc %1 sekundes"
+msgstr[1] "ik pēc %1 sekundēm"
+msgstr[2] "ik pēc %1 sekundēm"
 
 #: src/Settings/PlaybackPage.qml:333
 msgctxt "@title"
@@ -2962,9 +2883,9 @@ msgid ""
 "exact, meaning <strong>op</strong> will match words containing it like "
 "<strong><u>op</u>ening</strong>."
 msgstr ""
-"Izlaist nodaļas, kas satur šos vārdus. Ar komatu atdalāms saraksts. Atbilsme "
-"nav precīza, kas nozīmē <strong>rek</strong> atbildēs vārdiem, kas to satur, "
-"piemēram, <strong><u>rek</u>lāma</strong>."
+"Izlaist nodaļas, kuru nosaukumā ir šie vārdi. Ar komatiem atdalīts saraksts. "
+"Atbilstība nav precīza — <strong>op</strong> atbildīs vārdiem, kas to satur, "
+"piemēram, <strong><u>op</u>ening</strong>."
 
 #: src/Settings/PlaybackPage.qml:395
 msgctxt "@title"
@@ -2972,8 +2893,6 @@ msgid "Youtube-dl"
 msgstr "Youtube-dl"
 
 #: src/Settings/PlaybackPage.qml:401
-#, fuzzy
-#| msgid "Format selection"
 msgctxt "@label"
 msgid "Format selection"
 msgstr "Formāta atlase"
@@ -3011,7 +2930,7 @@ msgstr "Pa labi"
 #: src/Settings/PlaylistPage.qml:59
 msgctxt "@label:listbox"
 msgid "Playlist style"
-msgstr "Repertuāra stils"
+msgstr "Atskaņošanas saraksta stils"
 
 #: src/Settings/PlaylistPage.qml:71
 msgctxt "@item:listbox the style of the playlist"
@@ -3031,7 +2950,7 @@ msgstr "Atskaņošanas uzvedība"
 #: src/Settings/PlaylistPage.qml:106
 msgctxt "@item:listbox the playback behavior of the playlist"
 msgid "Repeat playlist"
-msgstr "Atkārtot repertuāru"
+msgstr "Atkārtot atskaņošanas sarakstu"
 
 #: src/Settings/PlaylistPage.qml:112
 msgctxt "@item:listbox the playback behavior of the playlist"
@@ -3057,12 +2976,12 @@ msgid ""
 "playing item is repeated indefinitely<br><strong>Stop after item</strong>: "
 "playback stops after the current playing item"
 msgstr ""
-"<strong>Atkārtot repertuāru</strong>: repertuārs tiek visu laiku atkārtots "
-"(sākts no sākuma)<br><strong>Apturēt pēc pēdējā vienuma</strong>: "
-"atskaņošana beidzas, kad ir atskaņots pēdējais repertuāra "
-"vienums<br><strong>Atkārtot vienumu</strong>: programma visu laiku atkārtos "
-"pašreiz atskaņoto vienumu<br><strong>Apturēt pēc vienuma</strong>: "
-"atskaņošana apstāsies pēc pašreizējā vienuma atskaņošanas"
+"<strong>Atkārtot atskaņošanas sarakstu</strong>: atskaņošanas saraksts tiek "
+"atkārtots bezgalīgi<br><strong>Apturēt pēc pēdējā vienuma</strong>: "
+"atskaņošana apstājas pēc pēdējā atskaņošanas saraksta "
+"vienuma<br><strong>Atkārtot vienumu</strong>: pašlaik atskaņotais vienums "
+"tiek atkārtots bezgalīgi<br><strong>Apturēt pēc vienuma</strong>: "
+"atskaņošana apstājas pēc pašlaik atskaņotā vienuma"
 
 #: src/Settings/PlaylistPage.qml:159
 msgctxt "@item:listbox the playback behavior of the playlist"
@@ -3072,7 +2991,7 @@ msgstr "Nejauša atskaņošana"
 #: src/Settings/PlaylistPage.qml:181
 msgctxt "@option:check"
 msgid "Overlay video"
-msgstr "Pārklāt pāri video"
+msgstr "Pārklāt video"
 
 #: src/Settings/PlaylistPage.qml:188
 msgctxt "@info:tooltip"
@@ -3080,8 +2999,8 @@ msgid ""
 "When checked the playlist goes on top of the video\n"
 "When unchecked the video is resized"
 msgstr ""
-"Kad atzīmēts, repertuārs pārklājas video\n"
-"Kad nav atzīmēts, video maina izmēru"
+"Ja atzīmēts, atskaņošanas saraksts tiek novietots virs video\n"
+"Ja nav atzīmēts, video izmērs tiek mainīts"
 
 #: src/Settings/PlaylistPage.qml:198
 msgctxt "@option:check"
@@ -3091,7 +3010,7 @@ msgstr "Datnes nosaukuma vietā rādīt multivides nosaukumu"
 #: src/Settings/PlaylistPage.qml:208
 msgctxt "@option:check"
 msgid "Auto load videos from same folder"
-msgstr "Automātiski ielādēt video no tās pašas datnes"
+msgstr "Automātiski ielādēt video no tās pašas mapes"
 
 #: src/Settings/PlaylistPage.qml:218
 msgctxt "@option:check"
@@ -3111,7 +3030,7 @@ msgstr "Palielināt fonta izmēru, atrodoties pilnekrāna režīmā"
 #: src/Settings/PlaylistPage.qml:250
 msgctxt "@option:check"
 msgid "Remember last playlist state"
-msgstr "Atcerēties pēdējo repertuāra stāvokli"
+msgstr "Atcerēties pēdējo atskaņošanas saraksta stāvokli"
 
 #: src/Settings/PlaylistPage.qml:257
 msgctxt "@info:tooltip"
@@ -3119,8 +3038,8 @@ msgid ""
 "When checked the playlist state (visible/hidden) is remembered across "
 "launches"
 msgstr ""
-"Kad atzīmēts, repertuāra stāvoklis (redzams/slēpts) nemainīsies, atkārtoti "
-"ieslēdzot programmu"
+"Ja atzīmēts, atskaņošanas saraksta stāvoklis (redzams/paslēpts) tiek "
+"atcerēts arī pēc lietotnes atkārtotas palaišanas"
 
 #: src/Settings/PlaylistPage.qml:268
 msgctxt "@option:check"
@@ -3135,12 +3054,12 @@ msgstr "Iestatījumi"
 #: src/Settings/SettingsWindow.qml:90
 msgctxt "@action"
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #: src/Settings/SettingsWindow.qml:99
 msgctxt "@action"
 msgid "Osd"
-msgstr ""
+msgstr "OSD"
 
 #: src/Settings/SettingsWindow.qml:108
 msgctxt "@action"
@@ -3180,12 +3099,12 @@ msgstr "Pielāgotas komandas"
 #: src/Settings/SettingsWindow.qml:181
 msgctxt "@action"
 msgid "Database"
-msgstr ""
+msgstr "Datubāze"
 
 #: src/Settings/SettingsWindow.qml:190
 msgctxt "@action"
 msgid "Debug"
-msgstr "Atkļūdot"
+msgstr "Atkļūdošana"
 
 #: src/Settings/SettingsWindow.qml:199
 msgctxt "@action"
@@ -3206,7 +3125,7 @@ msgstr "Kad atzīmēts, programma automātiski atlasīs un parādīs subtitru ce
 #: src/Settings/SubtitlesPage.qml:161
 msgctxt "@label:spinbox"
 msgid "Preferred track"
-msgstr "Priekšroka celiņam"
+msgstr "Vēlamais celiņš"
 
 #: src/Settings/SubtitlesPage.qml:193
 msgctxt "@option:check"
@@ -3219,8 +3138,8 @@ msgid ""
 "When checked the subtitles can be rendered outside the video, in the black "
 "borders. Might not work for all .ass subtitles."
 msgstr ""
-"Kad atzīmēts, subtitrus iespējams parādīt ārpus video melnajās apmalēs. Var "
-"nedarboties visiem „.ass“ subtitriem"
+"Ja atzīmēts, subtitrus var renderēt ārpus video, melnajās apmalēs. Var "
+"nedarboties visiem „.ass“ subtitriem."
 
 #: src/Settings/SubtitlesPage.qml:208
 msgctxt "@title"
@@ -3235,7 +3154,7 @@ msgstr "Fonta saime"
 #: src/Settings/SubtitlesPage.qml:230
 msgctxt "@info:tooltip"
 msgid "Click to change font"
-msgstr ""
+msgstr "Noklikšķiniet, lai mainītu fontu"
 
 #: src/Settings/SubtitlesPage.qml:256
 msgctxt "@label:spinbox"
@@ -3255,7 +3174,7 @@ msgstr "Treknraksts"
 #: src/Settings/SubtitlesPage.qml:287
 msgctxt "@option:check"
 msgid "Italic"
-msgstr "Kursīvs"
+msgstr "Slīpraksts"
 
 #: src/Settings/SubtitlesPage.qml:296
 msgctxt "@label:textbox"
@@ -3275,7 +3194,7 @@ msgstr "Ēnas nobīde"
 #: src/Settings/SubtitlesPage.qml:434 src/Settings/SubtitlesPage.qml:519
 msgctxt "@info:tooltip"
 msgid "Set to 0 (zero) to disable."
-msgstr "Norādiet 0 (nulle), lai izslēgtu."
+msgstr "Iestatiet uz 0 (nulli), lai izslēgtu."
 
 #: src/Settings/SubtitlesPage.qml:442
 msgctxt "@label:textbox"
@@ -3288,27 +3207,24 @@ msgid "Border width"
 msgstr "Apmales platums"
 
 #: src/Settings/SubtitlesPage.qml:527
-#, fuzzy
-#| msgctxt "@label:spinbox"
-#| msgid "Footer style"
 msgctxt "@label:listbox"
 msgid "Border style"
-msgstr "Kājenes stils"
+msgstr "Apmales stils"
 
 #: src/Settings/SubtitlesPage.qml:539
 msgctxt "@item:listbox border style"
 msgid "Outline and Shadow"
-msgstr ""
+msgstr "Kontūra un ēna"
 
 #: src/Settings/SubtitlesPage.qml:545
 msgctxt "@item:listbox border style"
 msgid "Opaque Box"
-msgstr ""
+msgstr "Necaurspīdīgs lodziņš"
 
 #: src/Settings/SubtitlesPage.qml:551
 msgctxt "@item:listbox border style"
 msgid "Background Box"
-msgstr ""
+msgstr "Fona lodziņš"
 
 #: src/Settings/VideoPage.qml:30
 msgctxt "@label:listbox"
@@ -3326,8 +3242,8 @@ msgid ""
 "Used for music files that don’t have a video track, an embedded cover image "
 "or a cover/folder image in the same folder as the played file."
 msgstr ""
-"Izmantots mūzikas datnēm, kurām nav video celiņā ievietota vāciņa attēla vai "
-"vāciņa/mapes attēls tajā pašā mapē, kurā atrodas atskaņojamā datne."
+"Izmanto mūzikas datnēm, kurām nav ne video celiņa, ne iegulta vāciņa attēla, "
+"ne vāciņa/mapes attēla tajā pašā mapē, kurā atrodas atskaņotā datne."
 
 #: src/Settings/VideoPage.qml:88
 msgctxt "@title"
@@ -3378,43 +3294,41 @@ msgid ""
 "li><li><strong>%wT</strong> milliseconds (000–999)</li><li><strong>%%</"
 "strong> Replaced with the % character itself.</li></ul><br>"
 msgstr ""
-"Precizē datņu nosaukumu paraugu pēc kura programma saglabās ekrānattēlus. "
-"Paraugs nosaka datnes nosaukumu bez paplašinājuma un var saturēt "
-"formatēšanas vietturus, kas tiks aizvietoti, uzņemot ekrānattēlu. Pēc "
-"noklusējuma paraugs ir „%F-%n“.<br>Paraugs var sākties ar relatīvu vai "
-"absolūtu ceļu, lai norādītu mapi, kurā vēlaties saglabāt ekrānattēlus.<br>Ja "
-"beigās ekrānattēla datnes nosaukums norādīs uz jau pastāvošu datni, datne "
-"pārrakstīta netiks — ekrānattēls vai nu netiks saglabāts, vai, ja paraugs "
-"satur %n, programma jauno ekrānattēlu saglabās ar atšķirīgu (no jauna "
-"ģenerētu) nosaukumu.<br>Pilnu informāciju varat iegūt <a href='https://mpv."
+"Norādiet datnes nosaukuma veidni, ko izmantot ekrānattēlu saglabāšanai. "
+"Veidne nosaka datnes nosaukumu bez paplašinājuma un var saturēt formāta "
+"norādītājus, kas tiks aizstāti, uzņemot ekrānattēlu. Pēc noklusējuma veidne "
+"ir „%F-%n“.<br>Veidne var sākties ar relatīvu vai absolūtu ceļu, lai "
+"norādītu mapi, kurā saglabāt ekrānattēlus.<br>Ja galīgais ekrānattēla datnes "
+"nosaukums norāda uz jau esošu datni, datne netiks pārrakstīta. Ekrānattēls "
+"vai nu netiks saglabāts, vai, ja veidne satur %n, tiks saglabāts ar citu, no "
+"jauna ģenerētu nosaukumu.<br>Pilnu informāciju skatiet <a href='https://mpv."
 "io/manual/stable/#options-screenshot-template'>https://mpv.io/manual/stable/"
-"#options-screenshot-template</a><br><br><strong>Atļautie nosaukuma "
-"formatēšanas vietturi:</strong><br><ul><li><strong>%[#][0X]n</strong> "
-"secības skaitlis, kas papildināts ar nullēm līdz X garumam.<br><li><strong>"
-"%f</strong> atskaņotās video datnes nosaukums.<br><li><strong>%F</strong> "
-"tas pats, kas %f, bet bez datnes paplašinājuma.<br><li><strong>%x</strong> "
-"ceļš uz šobrīd atskaņoto video. Ja video neatrodas datņu sistēmā (http:// "
-"urls), tas paplašinās uz tukšu virkni.<br><li><strong>%X{fallback}</strong> "
-"tas pats, kas %x, bet, ja video datne neatrodas datņu sistēmā, atgriež "
-"rezerves virkni, kas norādāma iekavās — {…}.<br><li><strong>%p</strong> "
-"pašreizējās atskaņošanas vietas laiks. Rezultāts ir virkne formātā „HH:MM:"
-"SS“.<br><li><strong>%P</strong> līdzīgi %p, bet paplašināta ar atskaņošanas "
-"laiku milisekundēs „HH:MM:SS.mmm“.<br><li><strong>%wX</strong> norāda "
-"pašreizējās atskaņošanas vietas laiku, izmantojot X formāta virkni."
-"<br>Derīgi formatēšanas vietturi:<br><ul><li><strong>%wH</strong> stunda "
-"(papildināta ar nulli, lai iegūtu divciparu skaitli)</li><li><strong>%wh</"
-"strong> stunda (bez papildināšanas)</li><li><strong>%wM</strong> minūtes (00—"
-"59)</li><li><strong>%wm</strong> minūtes kopā (ieskaitot stundas, skatīt arī "
-"%wM)</li><li><strong>%wS</strong> sekundes (00—59)</li><li><strong>%ws</"
-"strong> sekundes kopā (ieskaitot stundas un minūtes)</li><li><strong>%wf</"
-"strong> kā %ws, bet kā peldoša vērtība</li><li><strong>%wT</strong> "
-"milisekundes (000—999)</li><li><strong>%%</strong> aizvietots ar % rakstzīmi."
-"</li></ul><br>"
+"#options-screenshot-template</a><br><br><strong>Atļautie formāta norādītāji:"
+"</strong><br><ul><li><strong>%[#][0X]n</strong> kārtas numurs, papildināts "
+"ar nullēm līdz garumam X.<br><li><strong>%f</strong> pašlaik atskaņotā video "
+"datnes nosaukums.<br><li><strong>%F</strong> tas pats, kas %f, bet bez "
+"datnes paplašinājuma.<br><li><strong>%x</strong> pašlaik atskaņotā video "
+"mapes ceļš. Ja video neatrodas datņu sistēmā (http:// URL), tas tiek "
+"izvērsts kā tukša virkne.<br><li><strong>%X{fallback}</strong> tas pats, kas "
+"%x, bet, ja video datne neatrodas datņu sistēmā, atgriež rezerves virkni, "
+"kas norādīta iekavās {…}.<br><li><strong>%p</strong> pašreizējais "
+"atskaņošanas laiks. Rezultāts ir virkne formātā „HH:MM:SS“.<br><li><strong>"
+"%P</strong> līdzīgi kā %p, bet papildināts ar atskaņošanas laiku "
+"milisekundēs „HH:MM:SS.mmm“.<br><li><strong>%wX</strong> norāda pašreizējo "
+"atskaņošanas laiku, izmantojot formāta virkni X.<br>Derīgie formāta "
+"norādītāji:<br><ul><li><strong>%wH</strong> stunda (papildināta ar 0 līdz "
+"diviem cipariem)</li><li><strong>%wh</strong> stunda (bez papildināšanas)</"
+"li><li><strong>%wM</strong> minūtes (00–59)</li><li><strong>%wm</strong> "
+"minūtes kopā (atšķirībā no %wM ietver stundas)</li><li><strong>%wS</strong> "
+"sekundes (00–59)</li><li><strong>%ws</strong> sekundes kopā (ietver stundas "
+"un minūtes)</li><li><strong>%wf</strong> kā %ws, bet kā peldošā komata "
+"skaitlis</li><li><strong>%wT</strong> milisekundes (000–999)</li><li><strong>"
+"%%</strong> tiek aizstāts ar pašu rakstzīmi %.</li></ul><br>"
 
 #: src/Settings/VideoPage.qml:200
 msgctxt "@title"
 msgid "Image adjustments"
-msgstr "Attēla korekcija"
+msgstr "Attēla korekcijas"
 
 #: src/Settings/VideoPage.qml:210
 msgctxt "@label:slider"
@@ -3424,7 +3338,7 @@ msgstr "Kontrasts"
 #: src/Settings/VideoPage.qml:229
 msgctxt "@label:slider"
 msgid "Brightness"
-msgstr "Gaišums"
+msgstr "Spilgtums"
 
 #: src/Settings/VideoPage.qml:248
 msgctxt "@label:slider"
@@ -3439,39 +3353,28 @@ msgstr "Piesātinājums"
 #: src/Settings/VideoPage.qml:283
 msgctxt "@info"
 msgid "Middle click on the sliders to reset them"
-msgstr "Lai atiestatītu, spiediet uz slīdņiem ar peles vidējo pogu"
+msgstr "Lai atiestatītu slīdņus, noklikšķiniet uz tiem ar peles vidējo pogu"
 
 #: src/Transcript/subtitleparser.cpp:96
-#, fuzzy, kde-format
-#| msgctxt "@action:inmenu all"
-#| msgid "All"
+#, kde-format
 msgctxt "@item:listbox combobox option to show all ASS subtitle styles"
 msgid "All"
 msgstr "Visi"
 
 #: src/Transcript/Transcript.qml:130
-#, fuzzy
-#| msgctxt "@title:window"
-#| msgid "Select Subtitles File"
 msgctxt "@info:tooltip"
 msgid "Select subtitle"
-msgstr "Atlasiet subtitru datni"
+msgstr "Atlasīt subtitrus"
 
 #: src/Transcript/Transcript.qml:191
-#, fuzzy
-#| msgctxt "@title"
-#| msgid "Load subtitles from"
 msgctxt "@info:tooltip"
 msgid "Follow active subtitle"
-msgstr "Ielādēt subtitrus no"
+msgstr "Sekot aktīvajiem subtitriem"
 
 #: src/Transcript/Transcript.qml:216
-#, fuzzy
-#| msgctxt "@action"
-#| msgid "Subtitle Cycle Up"
 msgctxt "@info:tooltip"
 msgid "ASS subtitle styles"
-msgstr "Ciklot subtitrus augšup"
+msgstr "ASS subtitru stili"
 
 #: src/Utilities/commandlineoptions.cpp:33
 #, kde-format
@@ -3486,106 +3389,86 @@ msgid ""
 "Allows to temporarily override the yt-dlp format selection setting. Will be "
 "overwritten if the setting is changed through the GUI"
 msgstr ""
-"Atļauj uz brīdi pārrakstīt „yt-dlp“ formāta atlases iestatījumu. Šis "
-"iestatījums nebūs spēkā, ja tiks izmainīts no lietotāja saskarnes."
+"Ļauj īslaicīgi pārdefinēt „yt-dlp“ formāta atlases iestatījumu. Tiks "
+"pārrakstīts, ja iestatījums tiks mainīts grafiskajā saskarnē"
 
 #: src/Utilities/osdutils.cpp:78
 #, kde-format
 msgctxt "@option:check"
 msgid "AB loop"
-msgstr ""
+msgstr "AB cikls"
 
 #: src/Utilities/osdutils.cpp:79
 #, kde-format
 msgctxt "@option:check"
 msgid "Image adjustments (contrast, brightness, gamma and saturation)"
-msgstr ""
+msgstr "Attēla korekcijas (kontrasts, spilgtums, gamma un piesātinājums)"
 
 #: src/Utilities/osdutils.cpp:80
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Playback Speed Increase"
+#, kde-format
 msgctxt "@option:check"
 msgid "Playback speed change"
-msgstr "Palielināt atskaņošanas ātrumu"
+msgstr "Atskaņošanas ātruma maiņa"
 
 #: src/Utilities/osdutils.cpp:81
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Play new file"
+#, kde-format
 msgctxt "@option:check"
 msgid "Playing new file"
-msgstr "Atskaņot jaunu datni"
+msgstr "Jaunas datnes atskaņošana"
 
 #: src/Utilities/osdutils.cpp:82
 #, kde-format
 msgctxt "@option:check"
 msgid "On seek"
-msgstr ""
+msgstr "Pārtīšanas laikā"
 
 #: src/Utilities/osdutils.cpp:83
-#, fuzzy, kde-format
-#| msgctxt "@option:check"
-#| msgid "Skip chapters"
+#, kde-format
 msgctxt "@option:check"
 msgid "Skip chapter"
-msgstr "Izlaist nodaļas"
+msgstr "Nodaļas izlaišana"
 
 #: src/Utilities/osdutils.cpp:84
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Subtitle scale: %1"
+#, kde-format
 msgctxt "@option:check"
 msgid "Subtitle scale change"
-msgstr "Subtitru mērogs: %1"
+msgstr "Subtitru mēroga maiņa"
 
 #: src/Utilities/osdutils.cpp:85
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Subtitle timing: %1 seconds"
+#, kde-format
 msgctxt "@option:check"
 msgid "Subtitle timing change"
-msgstr "Subtitru laiks: %1 sekundes"
+msgstr "Subtitru laika maiņa"
 
 #: src/Utilities/osdutils.cpp:86
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Screenshot"
+#, kde-format
 msgctxt "@option:check"
 msgid "Taking screenshot"
-msgstr "Ekrānattēls"
+msgstr "Ekrānattēla uzņemšana"
 
 #: src/Utilities/osdutils.cpp:87
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Toggle Deinterlacing"
+#, kde-format
 msgctxt "@option:check"
 msgid "Toggle deinterlace"
-msgstr "Iesl/izsl. rindpārleces noņemšanu"
+msgstr "Rindpārleces novēršanas pārslēgšana"
 
 #: src/Utilities/osdutils.cpp:88
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Toggle Subtitles"
+#, kde-format
 msgctxt "@option:check"
 msgid "Toggle subtitle"
-msgstr "Pārslēgt subtitrus"
+msgstr "Subtitru pārslēgšana"
 
 #: src/Utilities/osdutils.cpp:89
-#, fuzzy, kde-format
-#| msgctxt "@info:tooltip"
-#| msgid "Save changes"
+#, kde-format
 msgctxt "@option:check"
 msgid "Track change"
-msgstr "Saglabāt izmaiņas"
+msgstr "Celiņa maiņa"
 
 #: src/Utilities/osdutils.cpp:90
-#, fuzzy, kde-format
-#| msgctxt "@action"
-#| msgid "Volume Down"
+#, kde-format
 msgctxt "@option:check"
 msgid "Volume change"
-msgstr "Samazināt skaļumu"
+msgstr "Skaļuma maiņa"
 
 #: src/YouTube/youtube.cpp:80
 #, kde-format
@@ -3595,7 +3478,7 @@ msgid ""
 "\n"
 "%2"
 msgstr ""
-"Neizdevās izgūt repertuāru ar ID: %1\n"
+"Neizdevās izgūt atskaņošanas sarakstu ar ID: %1\n"
 "\n"
 "%2"
 
