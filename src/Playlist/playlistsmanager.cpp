@@ -298,9 +298,14 @@ void PlaylistsManager::initPlaylist(uint row, bool addItemsToPlaylist)
     }
 
     if (item.jsonData.contains(u"sortBy")) {
-        QJsonArray sortProperties = item.jsonData.value(u"sortBy").toArray();
-        std::sort(sortProperties.begin(), sortProperties.end(), sortJsonArray);
-        for (auto property : std::as_const(sortProperties)) {
+        const auto sortPreset = item.jsonData.value(u"sortBy").toString();
+        item.playlist->setSortPreset(PlaylistSortProxyModel::sortAndGroupFieldsFromString(sortPreset));
+    }
+
+    if (item.jsonData.contains(u"sortBy") && item.jsonData.value(u"sortBy") == u"Custom"_s && item.jsonData.contains(u"customSort")) {
+        QJsonArray customSortProperties = item.jsonData.value(u"customSort").toArray();
+        std::sort(customSortProperties.begin(), customSortProperties.end(), sortJsonArray);
+        for (auto property : std::as_const(customSortProperties)) {
             QJsonObject sortProperty = property.toObject();
             int index = sortProperty.value(u"index").toInt();
             SortAndGroupFields sort = PlaylistSortProxyModel::SortAndGroupFields::None;
@@ -311,8 +316,8 @@ void PlaylistsManager::initPlaylist(uint row, bool addItemsToPlaylist)
                 sort = static_cast<SortAndGroupFields>(sortInt);
             }
             int order = sortProperty.value(u"order").toInt();
-            item.playlist->addToActiveSortProperties(sort);
-            item.playlist->setSortPropertySortingOrder(index, order);
+            item.playlist->addCustomSortProperty(sort);
+            item.playlist->setCustomSortPropertySortOrder(index, order);
         }
     }
 
@@ -331,8 +336,8 @@ void PlaylistsManager::initPlaylist(uint row, bool addItemsToPlaylist)
             }
 
             bool hideBlank = groupProperty.value(u"hideBlank").toBool();
-            item.playlist->addToActiveGroup(group);
-            item.playlist->setGroupHideBlank(index, hideBlank);
+            item.playlist->addCustomGroupProperty(group);
+            item.playlist->setCustomGroupPropertyHideBlank(index, hideBlank);
         }
     }
 
@@ -635,9 +640,10 @@ QJsonObject PlaylistsManager::playlistToJson(uint i)
     json.insert(u"isActive", isActive);
     json.insert(u"currentItem", currentItem);
     json.insert(u"showSections", item.playlist->showSections());
+    json.insert(u"sortBy", PlaylistSortProxyModel::sortAndGroupFieldsToString(item.playlist->sortPreset()));
 
     // Save sorting and grouping for non-default playlists
-    QJsonArray sortProperties;
+    QJsonArray customSortProperties;
     QJsonArray groups;
     int index = 0;
     const auto activeSortProperties = item.playlist->activeSortPropertiesModel()->properties();
@@ -648,12 +654,12 @@ QJsonObject PlaylistsManager::playlistToJson(uint i)
         propertyStruct.insert(u"sort", PlaylistSortProxyModel::sortAndGroupFieldsToString(sortField));
         propertyStruct.insert(u"order", property.order);
 
-        sortProperties.append(propertyStruct);
+        customSortProperties.append(propertyStruct);
         index++;
     }
 
     index = 0;
-    const auto activeGroupProperties = item.playlist->activeGroupModel()->properties();
+    const auto activeGroupProperties = item.playlist->activeGroupPropertiesModel()->properties();
     for (const auto &property : activeGroupProperties) {
         QJsonObject groupStruct;
         groupStruct.insert(u"index", index);
@@ -668,7 +674,7 @@ QJsonObject PlaylistsManager::playlistToJson(uint i)
     const auto sortOrder = m_data.at(i).playlist->sortOrder();
     const auto sortDirection = sortOrder == Qt::AscendingOrder ? u"Ascending"_s : u"Descending"_s;
     json.insert(u"sortDirection", sortDirection);
-    json.insert(u"sortBy", sortProperties);
+    json.insert(u"customSort", customSortProperties);
     json.insert(u"groupBy", groups);
 
     return json;

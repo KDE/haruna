@@ -376,8 +376,8 @@ ResizeablePage {
                             text: KI18n.i18nc("@action:button", "Custom…")
 
                             onTriggered: {
+                                root.manager.visiblePlaylist.sortPreset = PlaylistSortProxyModel.Custom
                                 root.advancedSortWindow.open()
-                                root.manager.visiblePlaylist.itemsSorted()
                             }
                             ActionGroup.group: sortPresetGroup
                         }

@@ -98,15 +98,15 @@ public:
 
     // PlaylistSortProxyModel
     Q_INVOKABLE PlaylistSortPropertyModel *activeSortPropertiesModel();
-    Q_INVOKABLE PlaylistSortPropertyModel *activeGroupModel();
+    Q_INVOKABLE PlaylistSortPropertyModel *activeGroupPropertiesModel();
     Q_INVOKABLE PlaylistSortPropertyProxyModel *availableSortPropertiesProxyModel();
-    Q_INVOKABLE PlaylistSortPropertyProxyModel *availableGroupProxyModel();
-    Q_INVOKABLE void addToActiveSortProperties(SortAndGroupFields sort);
-    Q_INVOKABLE void addToActiveGroup(SortAndGroupFields group) const;
-    Q_INVOKABLE void removeFromActiveSortProperties(uint index);
-    Q_INVOKABLE void removeFromActiveGroup(uint index) const;
-    Q_INVOKABLE void setGroupHideBlank(uint index, bool hide) const;
-    Q_INVOKABLE void setSortPropertySortingOrder(uint index, int order) const;
+    Q_INVOKABLE PlaylistSortPropertyProxyModel *availableGroupPropertiesProxyModel();
+    Q_INVOKABLE void addCustomSortProperty(SortAndGroupFields sort);
+    Q_INVOKABLE void addCustomGroupProperty(SortAndGroupFields group) const;
+    Q_INVOKABLE void removeCustomSortProperty(uint index);
+    Q_INVOKABLE void removeCustomGroupProperty(uint index) const;
+    Q_INVOKABLE void setCustomGroupPropertyHideBlank(uint index, bool hide) const;
+    Q_INVOKABLE void setCustomSortPropertySortOrder(uint index, int order) const;
     Q_INVOKABLE QStringList getSectionList(const QString &sectionKey) const;
     Q_INVOKABLE QString playlistName() const;
     Q_INVOKABLE void setIsPlaying(bool newIsPlaying);

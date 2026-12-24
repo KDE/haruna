@@ -17,188 +17,189 @@ using namespace Qt::StringLiterals;
 
 PlaylistSortProxyModel::PlaylistSortProxyModel(QObject *parent)
     : QSortFilterProxyModel(parent)
-    , m_activeSortProperties{std::make_unique<PlaylistSortPropertyModel>(this)}
-    , m_availableSortProperties{std::make_unique<PlaylistSortPropertyModel>(this)}
-    , m_availableSortPropertiesProxy{std::make_unique<PlaylistSortPropertyProxyModel>(this)}
-    , m_activeGroups{std::make_unique<PlaylistSortPropertyModel>(this)}
-    , m_availableGroups{std::make_unique<PlaylistSortPropertyModel>(this)}
-    , m_availableGroupsProxy{std::make_unique<PlaylistSortPropertyProxyModel>(this)}
 {
+    m_customSort.activeSortProperties = std::make_unique<PlaylistSortPropertyModel>(this);
+    m_customSort.availableSortProperties = std::make_unique<PlaylistSortPropertyModel>(this);
+    m_customSort.availableSortPropertiesProxy = std::make_unique<PlaylistSortPropertyProxyModel>(this);
+    m_customSort.activeGroupProperties = std::make_unique<PlaylistSortPropertyModel>(this);
+    m_customSort.availableGroupProperties = std::make_unique<PlaylistSortPropertyModel>(this);
+    m_customSort.availableGroupPropertiesProxy = std::make_unique<PlaylistSortPropertyProxyModel>(this);
+
     setDynamicSortFilter(true);
-    m_availableSortPropertiesProxy->setSourceModel(m_availableSortProperties.get());
-    m_availableGroupsProxy->setSourceModel(m_availableGroups.get());
+    m_customSort.availableSortPropertiesProxy->setSourceModel(m_customSort.availableSortProperties.get());
+    m_customSort.availableGroupPropertiesProxy->setSourceModel(m_customSort.availableGroupProperties.get());
 
     SortProperty sortProperty;
     // Set available sorting properties
     sortProperty.text = i18nc("@label:button file name", "File Name");
     sortProperty.sort = static_cast<int>(SortAndGroupFields::FileName);
     sortProperty.category = Category::FileCategory;
-    sortProperty.type = SortProperty::Type::StringType;
-    m_availableSortProperties->appendSortProperty(sortProperty);
+    sortProperty.type = QMetaType::QString;
+    m_customSort.availableSortProperties->appendSortProperty(sortProperty);
 
     sortProperty.text = i18nc("@label:button duration", "Duration");
     sortProperty.sort = static_cast<int>(SortAndGroupFields::Duration);
     sortProperty.category = Category::FileCategory;
-    sortProperty.type = SortProperty::Type::StringType; // formattedDuration is a QString
-    m_availableSortProperties->appendSortProperty(sortProperty);
+    sortProperty.type = QMetaType::QString; // formattedDuration is a QString
+    m_customSort.availableSortProperties->appendSortProperty(sortProperty);
 
     sortProperty.text = i18nc("@label:button date", "Date");
     sortProperty.sort = static_cast<int>(SortAndGroupFields::Date);
     sortProperty.category = Category::FileCategory;
-    sortProperty.type = SortProperty::Type::DateType;
-    m_availableSortProperties->appendSortProperty(sortProperty);
+    sortProperty.type = QMetaType::QDateTime;
+    m_customSort.availableSortProperties->appendSortProperty(sortProperty);
 
     sortProperty.text = i18nc("@label:button file size", "File Size");
     sortProperty.sort = static_cast<int>(SortAndGroupFields::FileSize);
     sortProperty.category = Category::FileCategory;
-    sortProperty.type = SortProperty::Type::IntType;
-    m_availableSortProperties->appendSortProperty(sortProperty);
+    sortProperty.type = QMetaType::LongLong;
+    m_customSort.availableSortProperties->appendSortProperty(sortProperty);
 
     sortProperty.text = i18nc("@label:button title", "Title");
     sortProperty.sort = static_cast<int>(SortAndGroupFields::Title);
     sortProperty.category = Category::FileCategory;
-    sortProperty.type = SortProperty::Type::StringType;
-    m_availableSortProperties->appendSortProperty(sortProperty);
+    sortProperty.type = QMetaType::QString;
+    m_customSort.availableSortProperties->appendSortProperty(sortProperty);
 
     sortProperty.text = i18nc("@label:button, as in 'Track no on a Audio CD', not 'subtitle track'", "Track No");
     sortProperty.sort = static_cast<int>(SortAndGroupFields::TrackNo);
     sortProperty.category = Category::AudioCategory;
-    sortProperty.type = SortProperty::Type::IntType;
-    m_availableSortProperties->appendSortProperty(sortProperty);
+    sortProperty.type = QMetaType::Int;
+    m_customSort.availableSortProperties->appendSortProperty(sortProperty);
 
     sortProperty.text = i18nc("@label:button sample rate", "Sample Rate");
     sortProperty.sort = static_cast<int>(SortAndGroupFields::SampleRate);
     sortProperty.category = Category::AudioCategory;
-    sortProperty.type = SortProperty::Type::IntType;
-    m_availableSortProperties->appendSortProperty(sortProperty);
+    sortProperty.type = QMetaType::Int;
+    m_customSort.availableSortProperties->appendSortProperty(sortProperty);
 
     sortProperty.text = i18nc("@label:button bitrate", "Bitrate");
     sortProperty.sort = static_cast<int>(SortAndGroupFields::Bitrate);
     sortProperty.category = Category::AudioCategory;
-    sortProperty.type = SortProperty::Type::IntType;
-    m_availableSortProperties->appendSortProperty(sortProperty);
+    sortProperty.type = QMetaType::LongLong;
+    m_customSort.availableSortProperties->appendSortProperty(sortProperty);
 
     // Set available grouping properties
     sortProperty.text = i18nc("@label:button folder", "Folder");
     sortProperty.sort = static_cast<int>(SortAndGroupFields::Folder);
     sortProperty.category = Category::FileCategory;
-    sortProperty.type = SortProperty::Type::StringType;
-    m_availableSortProperties->appendSortProperty(sortProperty);
-    m_availableGroups->appendSortProperty(sortProperty);
+    sortProperty.type = QMetaType::QString;
+    m_customSort.availableSortProperties->appendSortProperty(sortProperty);
+    m_customSort.availableGroupProperties->appendSortProperty(sortProperty);
 
     sortProperty.text = i18nc("@label:button file type", "Type");
     sortProperty.sort = static_cast<int>(SortAndGroupFields::FileType);
     sortProperty.category = Category::FileCategory;
-    sortProperty.type = SortProperty::Type::StringType;
-    m_availableSortProperties->appendSortProperty(sortProperty);
-    m_availableGroups->appendSortProperty(sortProperty);
+    sortProperty.type = QMetaType::QString;
+    m_customSort.availableSortProperties->appendSortProperty(sortProperty);
+    m_customSort.availableGroupProperties->appendSortProperty(sortProperty);
 
     sortProperty.text = i18nc("@label:button file extension", "Extension");
     sortProperty.sort = static_cast<int>(SortAndGroupFields::Extension);
     sortProperty.category = Category::FileCategory;
-    sortProperty.type = SortProperty::Type::StringType;
-    m_availableSortProperties->appendSortProperty(sortProperty);
-    m_availableGroups->appendSortProperty(sortProperty);
+    sortProperty.type = QMetaType::QString;
+    m_customSort.availableSortProperties->appendSortProperty(sortProperty);
+    m_customSort.availableGroupProperties->appendSortProperty(sortProperty);
 
     sortProperty.text = i18nc("@label:button disc no", "Disc No");
     sortProperty.sort = static_cast<int>(SortAndGroupFields::DiscNo);
     sortProperty.category = Category::AudioCategory;
-    sortProperty.type = SortProperty::Type::IntType;
-    m_availableSortProperties->appendSortProperty(sortProperty);
-    m_availableGroups->appendSortProperty(sortProperty);
+    sortProperty.type = QMetaType::Int;
+    m_customSort.availableSortProperties->appendSortProperty(sortProperty);
+    m_customSort.availableGroupProperties->appendSortProperty(sortProperty);
 
     sortProperty.text = i18nc("@label:button release year", "Release Year");
     sortProperty.sort = static_cast<int>(SortAndGroupFields::ReleaseYear);
     sortProperty.category = Category::AudioCategory;
-    sortProperty.type = SortProperty::Type::IntType;
-    m_availableSortProperties->appendSortProperty(sortProperty);
-    m_availableGroups->appendSortProperty(sortProperty);
+    sortProperty.type = QMetaType::Int;
+    m_customSort.availableSortProperties->appendSortProperty(sortProperty);
+    m_customSort.availableGroupProperties->appendSortProperty(sortProperty);
 
     sortProperty.text = i18nc("@label:button genre", "Genre");
     sortProperty.sort = static_cast<int>(SortAndGroupFields::Genre);
     sortProperty.category = Category::AudioCategory;
-    sortProperty.type = SortProperty::Type::StringType;
-    m_availableSortProperties->appendSortProperty(sortProperty);
-    m_availableGroups->appendSortProperty(sortProperty);
+    sortProperty.type = QMetaType::QString;
+    m_customSort.availableSortProperties->appendSortProperty(sortProperty);
+    m_customSort.availableGroupProperties->appendSortProperty(sortProperty);
 
     sortProperty.text = i18nc("@label:button album", "Album");
     sortProperty.sort = static_cast<int>(SortAndGroupFields::Album);
     sortProperty.category = Category::AudioCategory;
-    sortProperty.type = SortProperty::Type::StringType;
-    m_availableSortProperties->appendSortProperty(sortProperty);
-    m_availableGroups->appendSortProperty(sortProperty);
+    sortProperty.type = QMetaType::QString;
+    m_customSort.availableSortProperties->appendSortProperty(sortProperty);
+    m_customSort.availableGroupProperties->appendSortProperty(sortProperty);
 
     sortProperty.text = i18nc("@label:button artist", "Artist");
     sortProperty.sort = static_cast<int>(SortAndGroupFields::Artist);
     sortProperty.category = Category::AudioCategory;
-    sortProperty.type = SortProperty::Type::StringType;
-    m_availableSortProperties->appendSortProperty(sortProperty);
-    m_availableGroups->appendSortProperty(sortProperty);
+    sortProperty.type = QMetaType::QString;
+    m_customSort.availableSortProperties->appendSortProperty(sortProperty);
+    m_customSort.availableGroupProperties->appendSortProperty(sortProperty);
 
     sortProperty.text = i18nc("@label:button album artist", "Album Artist");
     sortProperty.sort = static_cast<int>(SortAndGroupFields::AlbumArtist);
     sortProperty.category = Category::AudioCategory;
-    sortProperty.type = SortProperty::Type::StringType;
-    m_availableSortProperties->appendSortProperty(sortProperty);
-    m_availableGroups->appendSortProperty(sortProperty);
+    sortProperty.type = QMetaType::QString;
+    m_customSort.availableSortProperties->appendSortProperty(sortProperty);
+    m_customSort.availableGroupProperties->appendSortProperty(sortProperty);
 
     sortProperty.text = i18nc("@label:button composer", "Composer");
     sortProperty.sort = static_cast<int>(SortAndGroupFields::Composer);
     sortProperty.category = Category::AudioCategory;
-    sortProperty.type = SortProperty::Type::StringType;
-    m_availableSortProperties->appendSortProperty(sortProperty);
-    m_availableGroups->appendSortProperty(sortProperty);
+    sortProperty.type = QMetaType::QString;
+    m_customSort.availableSortProperties->appendSortProperty(sortProperty);
+    m_customSort.availableGroupProperties->appendSortProperty(sortProperty);
 
     sortProperty.text = i18nc("@label:button lyricist", "Lyricist");
     sortProperty.sort = static_cast<int>(SortAndGroupFields::Lyricist);
     sortProperty.category = Category::AudioCategory;
-    sortProperty.type = SortProperty::Type::StringType;
-    m_availableSortProperties->appendSortProperty(sortProperty);
-    m_availableGroups->appendSortProperty(sortProperty);
+    sortProperty.type = QMetaType::QString;
+    m_customSort.availableSortProperties->appendSortProperty(sortProperty);
+    m_customSort.availableGroupProperties->appendSortProperty(sortProperty);
 
     sortProperty.text = i18nc("@label:button audio codec", "Audio Codec");
     sortProperty.sort = static_cast<int>(SortAndGroupFields::AudioCodec);
     sortProperty.category = Category::AudioCategory;
-    sortProperty.type = SortProperty::Type::StringType;
-    m_availableSortProperties->appendSortProperty(sortProperty);
-    m_availableGroups->appendSortProperty(sortProperty);
+    sortProperty.type = QMetaType::QString;
+    m_customSort.availableSortProperties->appendSortProperty(sortProperty);
+    m_customSort.availableGroupProperties->appendSortProperty(sortProperty);
 
     sortProperty.text = i18nc("@label:button framerate", "Framerate");
     sortProperty.sort = static_cast<int>(SortAndGroupFields::Framerate);
     sortProperty.category = Category::VideoCategory;
-    sortProperty.type = SortProperty::Type::RealType;
-    m_availableSortProperties->appendSortProperty(sortProperty);
-    m_availableGroups->appendSortProperty(sortProperty);
+    sortProperty.type = QMetaType::Double;
+    m_customSort.availableSortProperties->appendSortProperty(sortProperty);
+    m_customSort.availableGroupProperties->appendSortProperty(sortProperty);
 
     sortProperty.text = i18nc("@label:button video codec", "Video Codec");
     sortProperty.sort = static_cast<int>(SortAndGroupFields::VideoCodec);
     sortProperty.category = Category::VideoCategory;
-    sortProperty.type = SortProperty::Type::StringType;
-    m_availableSortProperties->appendSortProperty(sortProperty);
-    m_availableGroups->appendSortProperty(sortProperty);
+    sortProperty.type = QMetaType::QString;
+    m_customSort.availableSortProperties->appendSortProperty(sortProperty);
+    m_customSort.availableGroupProperties->appendSortProperty(sortProperty);
 
     sortProperty.text = i18nc("@label:button video orientation", "Orientation");
     sortProperty.sort = static_cast<int>(SortAndGroupFields::Orientation);
     sortProperty.category = Category::VideoCategory;
-    sortProperty.type = SortProperty::Type::IntType;
-    m_availableSortProperties->appendSortProperty(sortProperty);
-    m_availableGroups->appendSortProperty(sortProperty);
+    sortProperty.type = QMetaType::Int;
+    m_customSort.availableSortProperties->appendSortProperty(sortProperty);
+    m_customSort.availableGroupProperties->appendSortProperty(sortProperty);
 
     sortProperty.text = i18nc("@label:button resolution", "Resolution");
     sortProperty.sort = static_cast<int>(SortAndGroupFields::Resolution);
     sortProperty.category = Category::VideoCategory;
-    sortProperty.type = SortProperty::Type::StringType;
-    m_availableSortProperties->appendSortProperty(sortProperty);
-    m_availableGroups->appendSortProperty(sortProperty);
+    sortProperty.type = QMetaType::QString;
+    m_customSort.availableSortProperties->appendSortProperty(sortProperty);
+    m_customSort.availableGroupProperties->appendSortProperty(sortProperty);
 
-    sortProperty.text = i18nc("@label:button manual sorting", "Manual");
-    sortProperty.sort = static_cast<int>(SortAndGroupFields::Manual);
-    sortProperty.category = Category::All;
-    sortProperty.type = SortProperty::Type::IntType;
-    m_availableSortProperties->appendSortProperty(sortProperty);
-
-    connect(m_activeGroups.get(), &PlaylistSortPropertyModel::propertiesChanged, this, &PlaylistSortProxyModel::onActiveGroupsChanged);
-    connect(m_activeSortProperties.get(), &PlaylistSortPropertyModel::propertiesChanged, this, &PlaylistSortProxyModel::onActiveSortPropertiesChanged);
+    connect(m_customSort.activeGroupProperties.get(),
+            &PlaylistSortPropertyModel::propertiesChanged,
+            this,
+            &PlaylistSortProxyModel::onActiveCustomGroupPropertiesChanged);
+    connect(m_customSort.activeSortProperties.get(),
+            &PlaylistSortPropertyModel::propertiesChanged,
+            this,
+            &PlaylistSortProxyModel::onActiveCustomSortPropertiesChanged);
 }
 
 QVariant PlaylistSortProxyModel::data(const QModelIndex &index, int role) const
@@ -209,12 +210,12 @@ QVariant PlaylistSortProxyModel::data(const QModelIndex &index, int role) const
 
     // Only handle Section role here
     if (role == PlaylistModel::Roles::SectionRole) {
-        if (m_indexToSection.empty()) {
+        if (m_customSort.indexToSection.empty()) {
             return {};
         }
 
-        QSharedPointer sectionPtr = m_indexToSection.value(index.row());
-        if (!m_showSections || sectionPtr.isNull()) {
+        QSharedPointer sectionPtr = m_customSort.indexToSection.value(index.row());
+        if (!m_customSort.showSections || sectionPtr.isNull()) {
             return {};
         }
         return *sectionPtr.data();
@@ -225,62 +226,54 @@ QVariant PlaylistSortProxyModel::data(const QModelIndex &index, int role) const
 
 bool PlaylistSortProxyModel::lessThan(const QModelIndex &source_left, const QModelIndex &source_right) const
 {
-    // Compare each group role in order
-    const auto &properties = m_activeSortProperties->properties();
-    for (const auto &sortProperty : properties) {
-        int compare = 0;
-
-        // Handle special comparison cases
-        if (sortProperty.sort == static_cast<int>(SortAndGroupFields::Resolution)) {
-            // Sort by width first, then height
-            auto leftH = sourceModel()->data(source_left, PlaylistModel::DisplayedHeightRole);
-            auto leftW = sourceModel()->data(source_left, PlaylistModel::DisplayedWidthRole);
-
-            auto rightH = sourceModel()->data(source_right, PlaylistModel::DisplayedHeightRole);
-            auto rightW = sourceModel()->data(source_right, PlaylistModel::DisplayedWidthRole);
-
-            compare = compareVariants(leftH, rightH, SortProperty::Type::IntType);
-            if (compare == 0) {
-                compare = compareVariants(leftW, rightW, SortProperty::Type::IntType);
-            }
-
-        } else {
-            // Common basic comparison cases
-            QVariant left = sourceModel()->data(source_left, sortProperty.sort);
-            QVariant right = sourceModel()->data(source_right, sortProperty.sort);
-            compare = compareVariants(left, right, sortProperty.type);
-        }
-
-        if (compare != 0) {
-            auto order = PlaylistSortPropertyModel::SortOrder(sortProperty.order);
-            switch (order) {
-            case PlaylistSortPropertyModel::SameAsPrimary:
-                switch (m_sortingOrder) {
-                case Qt::AscendingOrder:
-                    return compare < 0;
-                case Qt::DescendingOrder:
-                    return compare > 0;
-                }
-                return compare < 0;
-            case PlaylistSortPropertyModel::Ascending: {
-                return compare < 0;
-            }
-            case PlaylistSortPropertyModel::Descending: {
-                return compare > 0;
-            }
+    if (m_sortPreset == SortAndGroupFields::Custom) {
+        const auto &properties = m_customSort.activeSortProperties->properties();
+        for (const auto &sortProperty : properties) {
+            const int result = compareByProperty(source_left, source_right, sortProperty);
+            if (result != 0) {
+                return result < 0;
             }
         }
-    }
-
-    if (m_sortPreset == SortAndGroupFields::None) {
-        switch (m_sortingOrder) {
-        case Qt::AscendingOrder:
-            return source_left.row() < source_right.row();
-        case Qt::DescendingOrder:
+        if (m_sortPreset == SortAndGroupFields::None && m_sortingOrder == Qt::DescendingOrder) {
             return source_left.row() > source_right.row();
         }
+        return source_left.row() < source_right.row();
+    } else {
+        const auto sortProperty = m_customSort.availableSortProperties->findSortProperty(static_cast<int>(m_sortPreset));
+        const int result = compareByProperty(source_left, source_right, sortProperty);
+        if (result != 0) {
+            return result < 0;
+        }
+
+        if (m_sortPreset == SortAndGroupFields::None && m_sortingOrder == Qt::DescendingOrder) {
+            return source_left.row() > source_right.row();
+        }
+        return source_left.row() < source_right.row();
     }
-    return source_left.row() < source_right.row(); // fallback
+}
+
+int PlaylistSortProxyModel::compareByProperty(const QModelIndex &source_left, const QModelIndex &source_right, const SortProperty &sortProperty) const
+{
+    const auto compareRole = [&](int role, QMetaType::Type type) {
+        return compareVariants(sourceModel()->data(source_left, role), sourceModel()->data(source_right, role), type);
+    };
+
+    int compare = 0;
+    if (sortProperty.sort == static_cast<int>(SortAndGroupFields::Resolution)) {
+        // Sort by height first, then width
+        compare = compareRole(PlaylistModel::DisplayedHeightRole, QMetaType::Int);
+        if (compare == 0) {
+            compare = compareRole(PlaylistModel::DisplayedWidthRole, QMetaType::Int);
+        }
+    } else {
+        compare = compareRole(sortProperty.sort, sortProperty.type);
+    }
+
+    const auto order = PlaylistSortPropertyModel::SortOrder(sortProperty.order);
+    const bool isDescending =
+        order == PlaylistSortPropertyModel::Descending || (order == PlaylistSortPropertyModel::SameAsPrimary && m_sortingOrder == Qt::DescendingOrder);
+
+    return isDescending ? -compare : compare;
 }
 
 void PlaylistSortProxyModel::setSourceModel(QAbstractItemModel *sourceModel)
@@ -302,15 +295,11 @@ PlaylistSortProxyModel::SortAndGroupFields PlaylistSortProxyModel::sortPreset() 
 void PlaylistSortProxyModel::setSortPreset(SortAndGroupFields preset)
 {
     m_sortPreset = preset;
-    qsizetype size = m_activeSortProperties->properties().size();
-    for (auto i = 0; i < size; ++i) {
-        removeFromActiveSortProperties(0);
-    }
-
-    if (preset != SortAndGroupFields::None) {
-        addToActiveSortProperties(preset);
+    if (preset == SortAndGroupFields::Manual) {
+        return;
     }
     sortItems();
+    recreateSections();
 }
 
 void PlaylistSortProxyModel::setSortOrder(Qt::SortOrder order)
@@ -333,95 +322,64 @@ Qt::SortOrder PlaylistSortProxyModel::sortingOrder() const
     return m_sortingOrder;
 }
 
-void PlaylistSortProxyModel::addToActiveSortProperties(SortAndGroupFields sort)
+void PlaylistSortProxyModel::addCustomSortProperty(SortAndGroupFields sort)
 {
-    SortProperty property = m_availableSortProperties->takeSortProperty(static_cast<int>(sort));
-    m_activeSortProperties->appendSortProperty(property);
+    SortProperty property = m_customSort.availableSortProperties->takeSortProperty(static_cast<int>(sort));
+    m_customSort.activeSortProperties->appendSortProperty(property);
 }
 
-void PlaylistSortProxyModel::addToActiveGroup(SortAndGroupFields group)
+void PlaylistSortProxyModel::removeCustomSortProperty(uint index)
+{
+    SortProperty property = m_customSort.activeSortProperties->properties().at(index);
+    m_customSort.activeSortProperties->removeProperty(index);
+    m_customSort.availableSortProperties->appendSortProperty(property);
+}
+
+void PlaylistSortProxyModel::addCustomGroupProperty(SortAndGroupFields group)
 {
     if (group == SortAndGroupFields::Separator) {
         SortProperty sortProperty;
         sortProperty.text = i18nc("@label:button put new line", "New Line");
         sortProperty.category = Category::SeparatorCategory;
         sortProperty.sort = static_cast<int>(SortAndGroupFields::Separator);
-        m_activeGroups->appendSortProperty(sortProperty);
+        m_customSort.activeGroupProperties->appendSortProperty(sortProperty);
         return;
     }
-    SortProperty property = m_availableGroups->takeSortProperty(static_cast<int>(group));
-    m_activeGroups->appendSortProperty(property);
+    SortProperty property = m_customSort.availableGroupProperties->takeSortProperty(static_cast<int>(group));
+    m_customSort.activeGroupProperties->appendSortProperty(property);
 }
 
-void PlaylistSortProxyModel::removeFromActiveSortProperties(uint index)
+void PlaylistSortProxyModel::removeCustomGroupProperty(uint index)
 {
-    SortProperty property = m_activeSortProperties->properties().at(index);
-    m_activeSortProperties->removeProperty(index);
-    m_availableSortProperties->appendSortProperty(property);
-}
-
-void PlaylistSortProxyModel::removeFromActiveGroup(uint index)
-{
-    SortProperty property = m_activeGroups->properties().at(index);
-    m_activeGroups->removeProperty(index);
+    SortProperty property = m_customSort.activeGroupProperties->properties().at(index);
+    m_customSort.activeGroupProperties->removeProperty(index);
     if (property.sort == static_cast<int>(SortAndGroupFields::Separator)) {
         return;
     }
-    m_availableGroups->appendSortProperty(property);
+    m_customSort.availableGroupProperties->appendSortProperty(property);
 }
 
-void PlaylistSortProxyModel::onActiveSortPropertiesChanged()
+void PlaylistSortProxyModel::onActiveCustomSortPropertiesChanged()
 {
-    const auto properties = m_activeSortProperties->properties();
-    if (properties.isEmpty()) {
-        m_sortPreset = SortAndGroupFields::None;
-        sortItems();
-        recreateSections();
-        return;
-    }
-    // Check if the change is a preset
-    if (properties.size() == 1) {
-        int preset = properties.first().sort;
-
-        switch (static_cast<SortAndGroupFields>(preset)) {
-        case SortAndGroupFields::FileName:
-        case SortAndGroupFields::Duration:
-        case SortAndGroupFields::Date:
-        case SortAndGroupFields::FileSize:
-        case SortAndGroupFields::Title:
-        case SortAndGroupFields::TrackNo:
-        case SortAndGroupFields::SampleRate:
-        case SortAndGroupFields::Bitrate:
-        case SortAndGroupFields::Manual:
-            m_sortPreset = static_cast<SortAndGroupFields>(preset);
-            break;
-        default:
-            m_sortPreset = SortAndGroupFields::Custom;
-            break;
-        }
-    } else {
-        m_sortPreset = SortAndGroupFields::Custom;
-    }
-
     sortItems();
     recreateSections();
 }
 
-void PlaylistSortProxyModel::onActiveGroupsChanged()
+void PlaylistSortProxyModel::onActiveCustomGroupPropertiesChanged()
 {
     recreateSections();
 }
 
-void PlaylistSortProxyModel::setGroupHideBlank(uint index, bool hide)
+void PlaylistSortProxyModel::setCustomGroupPropertyHideBlank(uint index, bool hide)
 {
-    m_activeGroups->setHideBlank(index, hide);
-    onActiveGroupsChanged();
+    m_customSort.activeGroupProperties->setHideBlank(index, hide);
+    onActiveCustomGroupPropertiesChanged();
 }
 
-void PlaylistSortProxyModel::setSortPropertySortingOrder(uint index, int order)
+void PlaylistSortProxyModel::setCustomSortPropertySortOrder(uint index, int order)
 {
-    m_activeSortProperties->setOrder(index, order);
-    onActiveSortPropertiesChanged();
+    m_customSort.activeSortProperties->setOrder(index, order);
+    onActiveCustomSortPropertiesChanged();
 }
 
 QString PlaylistSortProxyModel::sortAndGroupFieldsToString(SortAndGroupFields value)
@@ -445,45 +403,33 @@ PlaylistSortProxyModel::SortAndGroupFields PlaylistSortProxyModel::sortAndGroupF
     return static_cast<SortAndGroupFields>(value);
 }
 
-int PlaylistSortProxyModel::compareVariants(const QVariant &l, const QVariant &r, SortProperty::Type type) const
+int PlaylistSortProxyModel::compareVariants(const QVariant &l, const QVariant &r, QMetaType::Type type) const
 {
+    const auto threeWay = [](const auto &a, const auto &b) {
+        if (a < b) {
+            return -1;
+        }
+        if (a > b) {
+            return 1;
+        }
+        return 0;
+    };
+
     switch (type) {
-    case SortProperty::StringType: {
+    case QMetaType::QString: {
         return QString::compare(l.toString(), r.toString(), Qt::CaseInsensitive);
     }
-    case SortProperty::IntType: {
-        int a = l.toInt();
-        int b = r.toInt();
-
-        if (a < b) {
-            return -1;
-        }
-        if (a > b) {
-            return 1;
-        }
-        return 0;
+    case QMetaType::Int: {
+        return threeWay(l.toInt(), r.toInt());
     }
-    case SortProperty::RealType: {
-        double a = l.toDouble();
-        double b = r.toDouble();
-        if (a < b) {
-            return -1;
-        }
-        if (a > b) {
-            return 1;
-        }
-        return 0;
+    case QMetaType::LongLong: {
+        return threeWay(l.toLongLong(), r.toLongLong());
     }
-    case SortProperty::DateType: {
-        QDateTime a = l.toDateTime();
-        QDateTime b = r.toDateTime();
-        if (a < b) {
-            return -1;
-        }
-        if (a > b) {
-            return 1;
-        }
-        return 0;
+    case QMetaType::Double: {
+        return threeWay(l.toInt(), r.toInt());
+    }
+    case QMetaType::QDateTime: {
+        return threeWay(l.toInt(), r.toInt());
     }
     default: {
         return 0;
@@ -494,11 +440,18 @@ int PlaylistSortProxyModel::compareVariants(const QVariant &l, const QVariant &r
 void PlaylistSortProxyModel::recreateSections()
 {
     // After sorting is done, re-evaluate the sections and store them
-    m_sectionMap.clear();
-    m_sectionToPtr.clear();
-    m_indexToSection.clear();
+    m_customSort.sectionMap.clear();
+    m_customSort.sectionToPtr.clear();
+    m_customSort.indexToSection.clear();
 
-    if (!m_showSections || m_activeGroups->properties().isEmpty()) {
+    if (m_sortPreset != SortAndGroupFields::Custom) {
+        // sections are shown only for custom sorting
+        Q_EMIT dataChanged(index(0, 0), index(rowCount() - 1, 0));
+        Q_EMIT groupingChanged();
+        return;
+    }
+
+    if (!m_customSort.showSections || m_customSort.activeGroupProperties->properties().isEmpty()) {
         Q_EMIT dataChanged(index(0, 0), index(rowCount() - 1, 0));
         Q_EMIT groupingChanged();
         return;
@@ -506,16 +459,16 @@ void PlaylistSortProxyModel::recreateSections()
 
     for (int i = 0; i < rowCount(); ++i) {
         QStringList sectionList = getSectionLists(index(i, 0));
-        QString section = sectionList.join(u" · "); // Join with Centered Dot
+        QString section = sectionList.join(u" · ");
 
-        if (!m_sectionMap.contains(section)) {
-            m_sectionMap.insert(section, sectionList);
+        if (!m_customSort.sectionMap.contains(section)) {
+            m_customSort.sectionMap.insert(section, sectionList);
             auto ptr = QSharedPointer<QString>::create(section);
-            m_sectionToPtr.insert(section, ptr);
-            m_indexToSection.insert(i, ptr);
+            m_customSort.sectionToPtr.insert(section, ptr);
+            m_customSort.indexToSection.insert(i, ptr);
         } else {
             // Same section string, find the instance of it an point to it
-            m_indexToSection.insert(i, m_sectionToPtr.value(section));
+            m_customSort.indexToSection.insert(i, m_customSort.sectionToPtr.value(section));
         }
     }
     Q_EMIT dataChanged(index(0, 0), index(rowCount() - 1, 0));
@@ -565,7 +518,7 @@ QStringList PlaylistSortProxyModel::getSectionLists(const QModelIndex &index)
     };
     // clang-format on
 
-    const auto properties = m_activeGroups->properties();
+    const auto properties = m_customSort.activeGroupProperties->properties();
     for (const auto &sortProperty : properties) {
         bool hideBlank = sortProperty.hideBlank; // show in the section if and only if it exists
 
@@ -736,6 +689,7 @@ QStringList PlaylistSortProxyModel::getSectionLists(const QModelIndex &index)
         case SortAndGroupFields::TrackNo:
         case SortAndGroupFields::SampleRate:
         case SortAndGroupFields::Bitrate:
+        case SortAndGroupFields::Manual:
             return {};
         }
     }
@@ -749,37 +703,38 @@ QStringList PlaylistSortProxyModel::getSectionLists(const QModelIndex &index)
 
 const QHash<QString, QStringList> &PlaylistSortProxyModel::sectionMap() const
 {
-    return m_sectionMap;
+    return m_customSort.sectionMap;
 }
 
-PlaylistSortPropertyProxyModel *PlaylistSortProxyModel::availableGroupsProxy() const
+PlaylistSortPropertyProxyModel *PlaylistSortProxyModel::availableGroupPropertiesProxyModel() const
 {
-    return m_availableGroupsProxy.get();
+    return m_customSort.availableGroupPropertiesProxy.get();
 }
 
 PlaylistSortPropertyProxyModel *PlaylistSortProxyModel::availableSortPropertiesProxy() const
 {
-    return m_availableSortPropertiesProxy.get();
+    return m_customSort.availableSortPropertiesProxy.get();
 }
 
-PlaylistSortPropertyModel *PlaylistSortProxyModel::activeGroups() const
+PlaylistSortPropertyModel *PlaylistSortProxyModel::activeGroupPropertiesModel() const
 {
-    return m_activeGroups.get();
+    return m_customSort.activeGroupProperties.get();
 }
 
-PlaylistSortPropertyModel *PlaylistSortProxyModel::activeSortProperties() const
+PlaylistSortPropertyModel *PlaylistSortProxyModel::activeSortPropertiesModel() const
 {
-    return m_activeSortProperties.get();
+    return m_customSort.activeSortProperties.get();
 }
 
 bool PlaylistSortProxyModel::showSections() const
 {
-    return m_showSections;
+    return m_customSort.showSections;
 }
 
 void PlaylistSortProxyModel::setShowSections(bool newShowSections)
 {
-    m_showSections = newShowSections;
+    m_customSort.showSections = newShowSections;
+    recreateSections();
 }
 
 #include "moc_playlistsortproxymodel.cpp"

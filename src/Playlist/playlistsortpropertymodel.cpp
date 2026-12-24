@@ -99,6 +99,17 @@ SortProperty PlaylistSortPropertyModel::takeSortProperty(const int sort)
     return {};
 }
 
+SortProperty PlaylistSortPropertyModel::findSortProperty(const int sort)
+{
+    for (qsizetype i = 0; i < m_properties.size(); ++i) {
+        SortProperty property = m_properties.at(i);
+        if (property.sort == sort) {
+            return property;
+        }
+    }
+    return {};
+}
+
 void PlaylistSortPropertyModel::appendSortProperty(const SortProperty &property)
 {
     beginInsertRows(QModelIndex(), m_properties.size(), m_properties.size());
@@ -127,10 +138,10 @@ void PlaylistSortPropertyModel::setHideBlank(uint row, bool hide)
     Q_EMIT dataChanged(index(row, 0), index(row, 0), {HideBlankRole});
 }
 
-bool PlaylistSortPropertyModel::hasProperty(const int sort)
+bool PlaylistSortPropertyModel::hasProperty(const int property)
 {
-    return std::any_of(m_properties.constBegin(), m_properties.constEnd(), [sort](const SortProperty &sortProperty) {
-        return sortProperty.sort == sort;
+    return std::any_of(m_properties.constBegin(), m_properties.constEnd(), [property](const SortProperty &sortProperty) {
+        return sortProperty.sort == property;
     });
 }
 

@@ -11,19 +11,12 @@
 #include <QtQml/qqmlregistration.h>
 
 struct SortProperty {
-    enum Type {
-        StringType,
-        IntType,
-        RealType,
-        DateType,
-    };
-
     QString text;
     int sort{0};
     int category{0};
     int order{0};
     bool hideBlank{false};
-    Type type{Type::StringType};
+    QMetaType::Type type{QMetaType::QString};
 };
 
 class PlaylistSortPropertyModel : public QAbstractListModel
@@ -64,13 +57,14 @@ public:
     QHash<int, QByteArray> roleNames() const override;
     bool moveRows(const QModelIndex &sourceParent, int sourceRow, int count, const QModelIndex &destinationParent, int destinationChild) override;
 
-    SortProperty takeSortProperty(const int group);
+    SortProperty takeSortProperty(const int sort);
+    SortProperty findSortProperty(const int sort);
     void appendSortProperty(const SortProperty &property);
     void removeProperty(uint index);
     void setOrder(uint row, int order);
     void setHideBlank(uint row, bool hide);
 
-    Q_INVOKABLE bool hasProperty(const int group);
+    Q_INVOKABLE bool hasProperty(const int property);
     Q_INVOKABLE void moveSortProperty(int sourceRow, int destinationRow);
 
     const QList<SortProperty> &properties() const;

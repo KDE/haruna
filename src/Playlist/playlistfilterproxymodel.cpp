@@ -105,8 +105,6 @@ SortAndGroupFields PlaylistFilterProxyModel::sortPreset()
 void PlaylistFilterProxyModel::setSortPreset(PlaylistSortProxyModel::SortAndGroupFields pSortRole)
 {
     if (sortPreset() == pSortRole) {
-        // Reset custom ordering
-        playlistProxyModel()->onLayoutAboutToBeChanged();
         return;
     }
     playlistSortProxyModel()->setSortPreset(pSortRole);
@@ -121,8 +119,6 @@ Qt::SortOrder PlaylistFilterProxyModel::sortOrder()
 void PlaylistFilterProxyModel::changeSortOrder(Qt::SortOrder order)
 {
     if (sortOrder() == order) {
-        // Reset custom ordering
-        playlistProxyModel()->onLayoutAboutToBeChanged();
         return;
     }
     playlistSortProxyModel()->setSortOrder(order);
@@ -137,11 +133,10 @@ bool PlaylistFilterProxyModel::showSections()
 
 void PlaylistFilterProxyModel::setShowSections(bool split)
 {
-    if (playlistSortProxyModel()->showSections() == split) {
+    if (showSections() == split) {
         return;
     }
     playlistSortProxyModel()->setShowSections(split);
-    playlistSortProxyModel()->recreateSections();
     Q_EMIT showSectionsChanged();
 }
 
@@ -662,13 +657,13 @@ void PlaylistFilterProxyModel::addFilesAndFolders(const QList<QUrl> &urls, Playl
 PlaylistSortPropertyModel *PlaylistFilterProxyModel::activeSortPropertiesModel()
 {
     auto *sortModel = playlistSortProxyModel();
-    return sortModel->activeSortProperties();
+    return sortModel->activeSortPropertiesModel();
 }
 
-PlaylistSortPropertyModel *PlaylistFilterProxyModel::activeGroupModel()
+PlaylistSortPropertyModel *PlaylistFilterProxyModel::activeGroupPropertiesModel()
 {
     auto *sortModel = playlistSortProxyModel();
-    return sortModel->activeGroups();
+    return sortModel->activeGroupPropertiesModel();
 }
 
 PlaylistSortPropertyProxyModel *PlaylistFilterProxyModel::availableSortPropertiesProxyModel()
@@ -677,43 +672,43 @@ PlaylistSortPropertyProxyModel *PlaylistFilterProxyModel::availableSortPropertie
     return sortModel->availableSortPropertiesProxy();
 }
 
-PlaylistSortPropertyProxyModel *PlaylistFilterProxyModel::availableGroupProxyModel()
+PlaylistSortPropertyProxyModel *PlaylistFilterProxyModel::availableGroupPropertiesProxyModel()
 {
     auto *sortModel = playlistSortProxyModel();
-    return sortModel->availableGroupsProxy();
+    return sortModel->availableGroupPropertiesProxyModel();
 }
 
-void PlaylistFilterProxyModel::addToActiveSortProperties(SortAndGroupFields sort)
+void PlaylistFilterProxyModel::addCustomSortProperty(SortAndGroupFields sort)
 {
-    playlistSortProxyModel()->addToActiveSortProperties(sort);
+    playlistSortProxyModel()->addCustomSortProperty(sort);
     Q_EMIT itemsSorted();
 }
 
-void PlaylistFilterProxyModel::addToActiveGroup(SortAndGroupFields group) const
+void PlaylistFilterProxyModel::addCustomGroupProperty(SortAndGroupFields group) const
 {
-    playlistSortProxyModel()->addToActiveGroup(group);
+    playlistSortProxyModel()->addCustomGroupProperty(group);
 }
 
-void PlaylistFilterProxyModel::removeFromActiveSortProperties(uint index)
+void PlaylistFilterProxyModel::removeCustomSortProperty(uint index)
 {
-    playlistSortProxyModel()->removeFromActiveSortProperties(index);
+    playlistSortProxyModel()->removeCustomSortProperty(index);
     Q_EMIT itemsSorted();
 }
 
-void PlaylistFilterProxyModel::removeFromActiveGroup(uint index) const
+void PlaylistFilterProxyModel::removeCustomGroupProperty(uint index) const
 {
-    playlistSortProxyModel()->removeFromActiveGroup(index);
+    playlistSortProxyModel()->removeCustomGroupProperty(index);
 }
 
-void PlaylistFilterProxyModel::setGroupHideBlank(uint index, bool hide) const
+void PlaylistFilterProxyModel::setCustomGroupPropertyHideBlank(uint index, bool hide) const
 {
-    playlistSortProxyModel()->setGroupHideBlank(index, hide);
+    playlistSortProxyModel()->setCustomGroupPropertyHideBlank(index, hide);
 }
 
-void PlaylistFilterProxyModel::setSortPropertySortingOrder(uint index, int order) const
+void PlaylistFilterProxyModel::setCustomSortPropertySortOrder(uint index, int order) const
 {
     // no need to map the index, active group properties are not sorted by a proxy
-    playlistSortProxyModel()->setSortPropertySortingOrder(index, order);
+    playlistSortProxyModel()->setCustomSortPropertySortOrder(index, order);
 }
 
 QStringList PlaylistFilterProxyModel::getSectionList(const QString &sectionKey) const

@@ -238,7 +238,7 @@ Loader {
 
             FilterField {
                 id: availableGroupSearch
-                model: root.playlistsManager.visiblePlaylist.availableGroupProxyModel()
+                model: root.playlistsManager.visiblePlaylist.availableGroupPropertiesProxyModel()
             }
 
             RowLayout {
@@ -291,7 +291,7 @@ Loader {
                     isActiveModel: false
                     isGroup: true
 
-                    model: root.playlistsManager.visiblePlaylist.availableGroupProxyModel()
+                    model: root.playlistsManager.visiblePlaylist.availableGroupPropertiesProxyModel()
                     delegate: PropertyDelegate {}
 
                     displaced: Transition {
@@ -339,7 +339,7 @@ Loader {
                         isActiveModel: true
                         isGroup: true
 
-                        model: root.playlistsManager.visiblePlaylist.activeGroupModel()
+                        model: root.playlistsManager.visiblePlaylist.activeGroupPropertiesModel()
                         delegate: PropertyDelegate {}
 
                         displaced: Transition {
@@ -490,9 +490,9 @@ Loader {
 
             const playlist = root.playlistsManager.visiblePlaylist
             if (propertyDelegate.isGroup) {
-                playlist.removeFromActiveGroup(propertyDelegate.index)
+                playlist.removeCustomGroupProperty(propertyDelegate.index)
             } else {
-                playlist.removeFromActiveSortProperties(propertyDelegate.index)
+                playlist.removeCustomSortProperty(propertyDelegate.index)
             }
         }
 
@@ -503,9 +503,9 @@ Loader {
 
             const playlist = root.playlistsManager.visiblePlaylist
             if (propertyDelegate.isGroup) {
-                playlist.addToActiveGroup(propertyDelegate.sort)
+                playlist.addCustomGroupProperty(propertyDelegate.sort)
             } else {
-                playlist.addToActiveSortProperties(propertyDelegate.sort)
+                playlist.addCustomSortProperty(propertyDelegate.sort)
             }
         }
 
@@ -556,7 +556,7 @@ Loader {
                     onMoveRequested: function(oldIndex, newIndex) {
                         let model
                         if (propertyDelegate.isGroup) {
-                            model = root.playlistsManager.visiblePlaylist.activeGroupModel()
+                            model = root.playlistsManager.visiblePlaylist.activeGroupPropertiesModel()
                         }
                         else {
                             model = root.playlistsManager.visiblePlaylist.activeSortPropertiesModel()
@@ -607,7 +607,7 @@ Loader {
                         const playlist = root.playlistsManager.visiblePlaylist
                         const row = propertyDelegate.index
                         if (propertyDelegate.isGroup) {
-                            playlist.setGroupHideBlank(row, !propertyDelegate.hideBlank)
+                            playlist.setCustomGroupPropertyHideBlank(row, !propertyDelegate.hideBlank)
                             return
                         } else {
                             let sortOrder = PlaylistSortPropertyModel.Ascending
@@ -625,7 +625,7 @@ Loader {
                                 sortOrder = PlaylistSortPropertyModel.Ascending
                                 break
                             }
-                            playlist.setSortPropertySortingOrder(row, sortOrder)
+                            playlist.setCustomSortPropertySortOrder(row, sortOrder)
                         }
                     }
 
