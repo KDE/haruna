@@ -271,7 +271,7 @@ int PlaylistSortProxyModel::compareByProperty(const QModelIndex &source_left, co
 
     const auto order = PlaylistSortPropertyModel::SortOrder(sortProperty.order);
     const bool isDescending =
-        order == PlaylistSortPropertyModel::Descending || (order == PlaylistSortPropertyModel::SameAsPrimary && m_sortingOrder == Qt::DescendingOrder);
+        order == PlaylistSortPropertyModel::Descending || (order == PlaylistSortPropertyModel::Inherit && m_sortingOrder == Qt::DescendingOrder);
 
     return isDescending ? -compare : compare;
 }

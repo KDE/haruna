@@ -596,7 +596,7 @@ Loader {
                                 return "view-sort-ascending-name"
                             case (PlaylistSortPropertyModel.Descending):
                                 return "view-sort-descending-name"
-                            case (PlaylistSortPropertyModel.SameAsPrimary):
+                            case (PlaylistSortPropertyModel.Inherit):
                                 return "view-sort"
                             default:
                                 return ""
@@ -616,9 +616,9 @@ Loader {
                                 sortOrder = PlaylistSortPropertyModel.Descending
                                 break
                             case (PlaylistSortPropertyModel.Descending):
-                                sortOrder = PlaylistSortPropertyModel.SameAsPrimary
+                                sortOrder = PlaylistSortPropertyModel.Inherit
                                 break
-                            case (PlaylistSortPropertyModel.SameAsPrimary):
+                            case (PlaylistSortPropertyModel.Inherit):
                                 sortOrder = PlaylistSortPropertyModel.Ascending
                                 break
                             default:
@@ -644,7 +644,7 @@ Loader {
                                 return KI18n.i18nc("@info:tooltip group order", "Sort ascending")
                             case (PlaylistSortPropertyModel.Descending):
                                 return KI18n.i18nc("@info:tooltip group order", "Sort descending")
-                            case (PlaylistSortPropertyModel.SameAsPrimary):
+                            case (PlaylistSortPropertyModel.Inherit):
                                 return KI18n.i18nc("@info:tooltip group order", "Same as primary sort order")
                             default:
                                 return ""

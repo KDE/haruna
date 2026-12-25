@@ -119,10 +119,10 @@ QString PathUtils::configFilePath(ConfigFile configFile)
 
         QDir dir(path);
         if (dir.exists()) {
-            return path.append(u"playlist.json"_s);
+            return path.append(u"playlists.json"_s);
         }
         if (dir.mkpath(path)) {
-            return path.append(u"playlist.json"_s);
+            return path.append(u"playlists.json"_s);
         }
 
         return {};

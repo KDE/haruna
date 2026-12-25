@@ -37,7 +37,7 @@ public:
     Q_ENUM(Roles)
 
     enum SortOrder {
-        SameAsPrimary,
+        Inherit,
         Ascending,
         Descending,
     };
