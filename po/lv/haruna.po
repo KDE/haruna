@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: haruna\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-12-19 00:58+0000\n"
-"PO-Revision-Date: 2026-12-20 12:40+0200\n"
+"POT-Creation-Date: 2026-12-26 01:08+0000\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
 "2);\n"
-"X-Generator: Lokalize 25.12.2\n"
+"X-Generator: Poedit 3.10\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -453,7 +453,7 @@ msgstr "Pārslēgt subtitrus lejup"
 #, kde-format
 msgctxt "@action"
 msgid "Toggle Deinterlacing"
-msgstr "Pārslēgt rindpārleces novēršanu"
+msgstr "Pārslēgt rindpārlēces novēršanu"
 
 #: src/models/actionsmodel.cpp:512
 #, kde-format
@@ -1243,259 +1243,253 @@ msgctxt "@action:inmenu"
 msgid "Move Selected Files to Trash"
 msgstr "Pārvietot atlasītās datnes uz atkritni"
 
-#: src/Playlist/playlistsmanager.cpp:215
+#: src/Playlist/playlistsmanager.cpp:213
 #, kde-format
 msgctxt "@info:tooltip; %1 playlist with same name"
 msgid "Playlists with same name is not allowed: %1"
 msgstr "Atskaņošanas sarakstiem nedrīkst būt vienādi nosaukumi: %1"
 
-#: src/Playlist/playlistsortproxymodel.cpp:33
+#: src/Playlist/playlistsortproxymodel.cpp:34
 #, kde-format
 msgctxt "@label:button file name"
 msgid "File Name"
 msgstr "Datnes nosaukums"
 
-#: src/Playlist/playlistsortproxymodel.cpp:39
+#: src/Playlist/playlistsortproxymodel.cpp:40
 #, kde-format
 msgctxt "@label:button duration"
 msgid "Duration"
 msgstr "Ilgums"
 
-#: src/Playlist/playlistsortproxymodel.cpp:45
+#: src/Playlist/playlistsortproxymodel.cpp:46
 #, kde-format
 msgctxt "@label:button date"
 msgid "Date"
 msgstr "Datums"
 
-#: src/Playlist/playlistsortproxymodel.cpp:51
+#: src/Playlist/playlistsortproxymodel.cpp:52
 #, kde-format
 msgctxt "@label:button file size"
 msgid "File Size"
 msgstr "Datnes izmērs"
 
-#: src/Playlist/playlistsortproxymodel.cpp:57
+#: src/Playlist/playlistsortproxymodel.cpp:58
 #, kde-format
 msgctxt "@label:button title"
 msgid "Title"
 msgstr "Nosaukums"
 
-#: src/Playlist/playlistsortproxymodel.cpp:63
+#: src/Playlist/playlistsortproxymodel.cpp:64
 #, kde-format
 msgctxt "@label:button, as in 'Track no on a Audio CD', not 'subtitle track'"
 msgid "Track No"
 msgstr "Celiņa Nr."
 
-#: src/Playlist/playlistsortproxymodel.cpp:69
+#: src/Playlist/playlistsortproxymodel.cpp:70
 #, kde-format
 msgctxt "@label:button sample rate"
 msgid "Sample Rate"
 msgstr "Diskretizācijas ātrums"
 
-#: src/Playlist/playlistsortproxymodel.cpp:75
+#: src/Playlist/playlistsortproxymodel.cpp:76
 #, kde-format
 msgctxt "@label:button bitrate"
 msgid "Bitrate"
 msgstr "Bitātrums"
 
-#: src/Playlist/playlistsortproxymodel.cpp:82
+#: src/Playlist/playlistsortproxymodel.cpp:83
 #, kde-format
 msgctxt "@label:button folder"
 msgid "Folder"
 msgstr "Mape"
 
-#: src/Playlist/playlistsortproxymodel.cpp:89
+#: src/Playlist/playlistsortproxymodel.cpp:90
 #, kde-format
 msgctxt "@label:button file type"
 msgid "Type"
 msgstr "Tips"
 
-#: src/Playlist/playlistsortproxymodel.cpp:96
+#: src/Playlist/playlistsortproxymodel.cpp:97
 #, kde-format
 msgctxt "@label:button file extension"
 msgid "Extension"
 msgstr "Paplašinājums"
 
-#: src/Playlist/playlistsortproxymodel.cpp:103
+#: src/Playlist/playlistsortproxymodel.cpp:104
 #, kde-format
 msgctxt "@label:button disc no"
 msgid "Disc No"
 msgstr "Diska Nr."
 
-#: src/Playlist/playlistsortproxymodel.cpp:110
+#: src/Playlist/playlistsortproxymodel.cpp:111
 #, kde-format
 msgctxt "@label:button release year"
 msgid "Release Year"
 msgstr "Izdošanas gads"
 
-#: src/Playlist/playlistsortproxymodel.cpp:117
+#: src/Playlist/playlistsortproxymodel.cpp:118
 #, kde-format
 msgctxt "@label:button genre"
 msgid "Genre"
 msgstr "Žanrs"
 
-#: src/Playlist/playlistsortproxymodel.cpp:124
+#: src/Playlist/playlistsortproxymodel.cpp:125
 #, kde-format
 msgctxt "@label:button album"
 msgid "Album"
 msgstr "Albums"
 
-#: src/Playlist/playlistsortproxymodel.cpp:131
+#: src/Playlist/playlistsortproxymodel.cpp:132
 #, kde-format
 msgctxt "@label:button artist"
 msgid "Artist"
 msgstr "Izpildītājs"
 
-#: src/Playlist/playlistsortproxymodel.cpp:138
+#: src/Playlist/playlistsortproxymodel.cpp:139
 #, kde-format
 msgctxt "@label:button album artist"
 msgid "Album Artist"
 msgstr "Albuma izpildītājs"
 
-#: src/Playlist/playlistsortproxymodel.cpp:145
+#: src/Playlist/playlistsortproxymodel.cpp:146
 #, kde-format
 msgctxt "@label:button composer"
 msgid "Composer"
 msgstr "Komponists"
 
-#: src/Playlist/playlistsortproxymodel.cpp:152
+#: src/Playlist/playlistsortproxymodel.cpp:153
 #, kde-format
 msgctxt "@label:button lyricist"
 msgid "Lyricist"
 msgstr "Vārdu autors"
 
-#: src/Playlist/playlistsortproxymodel.cpp:159
+#: src/Playlist/playlistsortproxymodel.cpp:160
 #, kde-format
 msgctxt "@label:button audio codec"
 msgid "Audio Codec"
 msgstr "Audio kodeks"
 
-#: src/Playlist/playlistsortproxymodel.cpp:166
+#: src/Playlist/playlistsortproxymodel.cpp:167
 #, kde-format
 msgctxt "@label:button framerate"
 msgid "Framerate"
 msgstr "Kadru ātrums"
 
-#: src/Playlist/playlistsortproxymodel.cpp:173
+#: src/Playlist/playlistsortproxymodel.cpp:174
 #, kde-format
 msgctxt "@label:button video codec"
 msgid "Video Codec"
 msgstr "Video kodeks"
 
-#: src/Playlist/playlistsortproxymodel.cpp:180
+#: src/Playlist/playlistsortproxymodel.cpp:181
 #, kde-format
 msgctxt "@label:button video orientation"
 msgid "Orientation"
 msgstr "Orientācija"
 
-#: src/Playlist/playlistsortproxymodel.cpp:187
+#: src/Playlist/playlistsortproxymodel.cpp:188
 #, kde-format
 msgctxt "@label:button resolution"
 msgid "Resolution"
 msgstr "Izšķirtspēja"
 
-#: src/Playlist/playlistsortproxymodel.cpp:194
-#, kde-format
-msgctxt "@label:button manual sorting"
-msgid "Manual"
-msgstr "Manuāli"
-
-#: src/Playlist/playlistsortproxymodel.cpp:346
+#: src/Playlist/playlistsortproxymodel.cpp:342
 #, kde-format
 msgctxt "@label:button put new line"
 msgid "New Line"
 msgstr "Jauna rinda"
 
-#: src/Playlist/playlistsortproxymodel.cpp:555
+#: src/Playlist/playlistsortproxymodel.cpp:508
 #, kde-format
 msgctxt "@title:group"
 msgid "No Genre"
 msgstr "Bez žanra"
 
-#: src/Playlist/playlistsortproxymodel.cpp:556
+#: src/Playlist/playlistsortproxymodel.cpp:509
 #, kde-format
 msgctxt "@title:group"
 msgid "No Album"
 msgstr "Bez albuma"
 
-#: src/Playlist/playlistsortproxymodel.cpp:557
+#: src/Playlist/playlistsortproxymodel.cpp:510
 #, kde-format
 msgctxt "@title:group"
 msgid "No Artist"
 msgstr "Bez izpildītāja"
 
-#: src/Playlist/playlistsortproxymodel.cpp:558
+#: src/Playlist/playlistsortproxymodel.cpp:511
 #, kde-format
 msgctxt "@title:group"
 msgid "No Album Artist"
 msgstr "Bez albuma izpildītāja"
 
-#: src/Playlist/playlistsortproxymodel.cpp:559
+#: src/Playlist/playlistsortproxymodel.cpp:512
 #, kde-format
 msgctxt "@title:group"
 msgid "No Composer"
 msgstr "Bez komponista"
 
-#: src/Playlist/playlistsortproxymodel.cpp:560
+#: src/Playlist/playlistsortproxymodel.cpp:513
 #, kde-format
 msgctxt "@title:group"
 msgid "No Lyricist"
 msgstr "Bez vārdu autora"
 
-#: src/Playlist/playlistsortproxymodel.cpp:561
+#: src/Playlist/playlistsortproxymodel.cpp:514
 #, kde-format
 msgctxt "@title:group"
 msgid "No Release Year"
 msgstr "Bez izdošanas gada"
 
-#: src/Playlist/playlistsortproxymodel.cpp:562
+#: src/Playlist/playlistsortproxymodel.cpp:515
 #, kde-format
 msgctxt "@title:group"
 msgid "Not a Video"
 msgstr "Nav video"
 
-#: src/Playlist/playlistsortproxymodel.cpp:563
+#: src/Playlist/playlistsortproxymodel.cpp:516
 #, kde-format
 msgctxt "@title:group"
 msgid "No Audio Codec"
 msgstr "Bez audio kodeka"
 
-#: src/Playlist/playlistsortproxymodel.cpp:564
+#: src/Playlist/playlistsortproxymodel.cpp:517
 #, kde-format
 msgctxt "@title:group"
 msgid "No Video Codec"
 msgstr "Bez video kodeka"
 
-#: src/Playlist/playlistsortproxymodel.cpp:587
+#: src/Playlist/playlistsortproxymodel.cpp:540
 #, kde-format
 msgctxt "@title:group disc"
 msgid "Disc"
 msgstr "Disks"
 
-#: src/Playlist/playlistsortproxymodel.cpp:642
+#: src/Playlist/playlistsortproxymodel.cpp:595
 #, kde-format
 msgctxt "@title:group"
 msgid "Video File"
 msgstr "Video datne"
 
-#: src/Playlist/playlistsortproxymodel.cpp:645
+#: src/Playlist/playlistsortproxymodel.cpp:598
 #, kde-format
 msgctxt "@title:group"
 msgid "Audio File"
 msgstr "Audio datne"
 
-#: src/Playlist/playlistsortproxymodel.cpp:669
+#: src/Playlist/playlistsortproxymodel.cpp:622
 #, kde-format
 msgctxt "@title:group"
 msgid "Landscape"
 msgstr "Ainava"
 
-#: src/Playlist/playlistsortproxymodel.cpp:673
+#: src/Playlist/playlistsortproxymodel.cpp:626
 #, kde-format
 msgctxt "@title:group"
 msgid "Portrait"
 msgstr "Portrets"
 
-#: src/Playlist/playlistsortproxymodel.cpp:677
+#: src/Playlist/playlistsortproxymodel.cpp:630
 #, kde-format
 msgctxt "@title:group"
 msgid "Square"
@@ -1566,7 +1560,7 @@ msgstr "Subtitru mērogs: %1"
 #: src/qml/Actions.qml:402
 msgctxt "@info:tooltip"
 msgid "Deinterlace: %1"
-msgstr "Rindpārleces novēršana: %1"
+msgstr "Rindpārlēces novēršana: %1"
 
 #: src/qml/Actions.qml:476 src/qml/Actions.qml:483
 msgctxt "@info:tooltip"
@@ -2583,12 +2577,12 @@ msgstr "Ritināt lejup"
 #: src/Settings/MousePage.qml:245
 msgctxt "@label:listbox"
 msgid "Modifier key"
-msgstr "Modifikatora taustiņš"
+msgstr "Modificētājtaustiņš"
 
 #: src/Settings/MousePage.qml:263
 msgctxt "@item:listbox no modifier key"
 msgid "No modifier"
-msgstr "Bez modifikatora taustiņa"
+msgstr "Bez modificētājtaustiņa"
 
 #: src/Settings/MousePage.qml:269
 msgctxt "@item:listbox control modifier key"
@@ -3229,7 +3223,7 @@ msgstr "Fona lodziņš"
 #: src/Settings/VideoPage.qml:30
 msgctxt "@label:listbox"
 msgid "Default cover"
-msgstr "Noklusējuma vāciņš"
+msgstr "Noklusējuma vāks"
 
 #: src/Settings/VideoPage.qml:39
 msgctxt "placeholder text"
@@ -3242,8 +3236,8 @@ msgid ""
 "Used for music files that don’t have a video track, an embedded cover image "
 "or a cover/folder image in the same folder as the played file."
 msgstr ""
-"Izmanto mūzikas datnēm, kurām nav ne video celiņa, ne iegulta vāciņa attēla, "
-"ne vāciņa/mapes attēla tajā pašā mapē, kurā atrodas atskaņotā datne."
+"Izmanto mūzikas datnēm, kurām nav ne video celiņa, ne iegulta vāka attēla, "
+"ne vāka/mapes attēla tajā pašā mapē, kurā atrodas atskaņotā datne."
 
 #: src/Settings/VideoPage.qml:88
 msgctxt "@title"
@@ -3450,7 +3444,7 @@ msgstr "Ekrānattēla uzņemšana"
 #, kde-format
 msgctxt "@option:check"
 msgid "Toggle deinterlace"
-msgstr "Rindpārleces novēršanas pārslēgšana"
+msgstr "Rindpārlēces novēršanas pārslēgšana"
 
 #: src/Utilities/osdutils.cpp:88
 #, kde-format
@@ -3481,6 +3475,10 @@ msgstr ""
 "Neizdevās izgūt atskaņošanas sarakstu ar ID: %1\n"
 "\n"
 "%2"
+
+#~ msgctxt "@label:button manual sorting"
+#~ msgid "Manual"
+#~ msgstr "Manuāli"
 
 #~ msgctxt "@action:inmenu"
 #~ msgid "About"
@@ -3514,45 +3512,31 @@ msgstr ""
 #~ msgstr "Pozīciju attālām datnēm saglabā, neskatoties uz to ilgumu."
 
 #, fuzzy
-#~| msgctxt "@item:listbox replay gain"
-#~| msgid "Track"
 #~ msgctxt "@label:button track no"
 #~ msgid "Track No"
 #~ msgstr "Celiņš"
 
 #, fuzzy
-#~| msgctxt ""
-#~| "@action The \"None\" subtitle track is used to clear/unset selected track"
-#~| msgid "None"
 #~ msgctxt "@action:inmenu"
 #~ msgid "None"
 #~ msgstr "Nav"
 
 #, fuzzy
-#~| msgctxt ""
-#~| "placeholder text; %1 is an example of how to display an mpv property"
-#~| msgid "Filename: %1"
 #~ msgctxt "@action:inmenu"
 #~ msgid "File Name"
 #~ msgstr "Datnes nosaukums: %1"
 
 #, fuzzy
-#~| msgctxt "@label:slider"
-#~| msgid "Saturation"
 #~ msgctxt "@action:inmenu"
 #~ msgid "Duration"
 #~ msgstr "Piesātinājums"
 
 #, fuzzy
-#~| msgctxt "@label:listbox"
-#~| msgid "Modifier key"
 #~ msgctxt "@action:inmenu"
 #~ msgid "Modified Date"
 #~ msgstr "Modifikatora taustiņš"
 
 #, fuzzy
-#~| msgctxt "@item:listbox replay gain"
-#~| msgid "Track"
 #~ msgctxt "@action:inmenu"
 #~ msgid "Track No"
 #~ msgstr "Celiņš"
@@ -3578,8 +3562,6 @@ msgstr ""
 #~ msgstr "Noņemt peles pogas darbību"
 
 #, fuzzy
-#~| msgctxt "@title:window"
-#~| msgid "Add mouse button action"
 #~ msgctxt "@title:window"
 #~ msgid "Edit mouse button action"
 #~ msgstr "Pievienot peles pogas darbību"
@@ -3613,8 +3595,6 @@ msgstr ""
 #~ "lodziņš atcerēsies iepriekšējo atvēršanas vietu."
 
 #, fuzzy
-#~| msgctxt "@info:tooltip"
-#~| msgid "Select a color"
 #~ msgctxt "@title:window select mouse button action"
 #~ msgid "Select action"
 #~ msgstr "Atlasīt krāsu"
